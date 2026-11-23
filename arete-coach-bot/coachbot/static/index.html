@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARETE CoachBot</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3e1dc;--acc:#a4161a;--acc2:#2b4c7e;--warn:#9a6700}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--ink:#ececec;--mute:#9b9ba1;--line:#303035;--acc:#e5484d;--acc2:#7ea6e0;--warn:#e3b341}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Segoe UI",Arial,sans-serif}
+header{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header b{font-size:18px;letter-spacing:.5px}header span{color:var(--mute);font-size:14px}
+main{max-width:980px;margin:0 auto;padding:16px;display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+textarea{width:100%;min-height:70px;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+label.chip{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px;cursor:pointer;user-select:none}
+label.chip input{margin-inline-end:5px}
+button{font:inherit;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:8px 18px;cursor:pointer}
+button.ghost{background:transparent;color:var(--acc2);border:1px solid var(--line)}
+.ans h3{margin:16px 0 4px;font-size:17px}.ans blockquote{margin:4px 0 8px;padding:4px 10px;border-inline-start:3px solid var(--line);color:var(--mute);direction:ltr;text-align:left;font-size:14px}
+.ans a{color:var(--acc2)}.ans code{font-size:13px;background:var(--bg);padding:1px 4px;border-radius:4px}
+.src{border-top:1px solid var(--line);padding:8px 0;font-size:14px}.src:first-child{border-top:0}
+.meta{color:var(--mute);font-size:13px}.warn{color:var(--warn)}
+dialog{max-width:860px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+dialog pre{white-space:pre-wrap;direction:ltr;text-align:left;font-size:13px;max-height:55vh;overflow:auto}
+.report{white-space:pre-wrap;font-size:13px;overflow:auto;max-height:70vh}
+</style>
+</head>
+<body>
+<header><b>ARETE · בוט ידע למאמנים</b><span>כוח · פיתוח גוף · תזונה. תשובות מתוך מקורות בלבד</span>
+<button class="ghost" id="rep" style="margin-inline-start:auto">דוח כיסוי</button></header>
+<main>
+<div class="card">
+  <textarea id="q" placeholder="למשל: מה ההבדל בין גישת מדוז ל-FST-7 של רמבוד?"></textarea>
+  <div class="row" id="coaches"><span class="meta">מאמנים (ריק = כל המאגר / זיהוי מהשאלה):</span></div>
+  <div class="row">
+    <label class="chip"><input type="checkbox" id="llm">סינתזה עם Claude (בתשלום, לפי תקציב)</label>
+    <select id="type"><option value="">כל סוגי המקורות</option><option>video</option><option>short</option><option>podcast</option><option>article</option><option>study</option><option>manual</option></select>
+    <input type="text" id="from" placeholder="משנה (YYYY)" size="10">
+    <button id="go">שאל</button>
+  </div>
+</div>
+<div class="card ans" id="out" hidden></div>
+<div class="card" id="srcs" hidden></div>
+</main>
+<dialog id="dlg"><div id="dlgBody"></div><form method="dialog"><button>סגור</button></form></dialog>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u)?u:"#";
+function md(t){ // minimal, escape-first markdown
+  let h=esc(t);
+  h=h.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,(m,a,u)=>`<a href="${safeUrl(u.replace(/&amp;/g,"&"))}" target="_blank" rel="noopener">${a}</a>`);
+  h=h.replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/`([^`]+)`/g,"<code>$1</code>").replace(/(^|\n)_(.+?)_(?=\n|$)/g,"$1<i>$2</i>");
+  h=h.replace(/^### (.*)$/gm,"<h3>$1</h3>").replace(/^\s*&gt; (.*)$/gm,"<blockquote>$1</blockquote>").replace(/^- (.*)$/gm,"<div>• $1</div>");
+  return h.replace(/\n/g,"<br>").replace(/<br>(<h3|<blockquote|<div)/g,"$1").replace(/(<\/h3>|<\/blockquote>|<\/div>)<br>/g,"$1");
+}
+fetch("/api/coaches").then(r=>r.json()).then(cs=>cs.forEach(c=>{
+  const l=document.createElement("label");l.className="chip";l.innerHTML=`<input type="checkbox" value="${esc(c.id)}">${esc(c.name_he)}`;$("#coaches").append(l);}));
+async function ask(){
+  const q=$("#q").value.trim(); if(!q) return;
+  $("#out").hidden=false; $("#out").textContent="מחפש…"; $("#srcs").hidden=true;
+  const body={q,coaches:[...document.querySelectorAll("#coaches input:checked")].map(i=>i.value),llm:$("#llm").checked,
+    types:$("#type").value?[$("#type").value]:null,from:$("#from").value||null};
+  const r=await (await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)})).json();
+  $("#out").innerHTML=md(r.answer_md||"")+(r.cost_usd?`<p class="meta">עלות: $${r.cost_usd}</p>`:"")+(r.invalid_citations?.length?`<p class="warn">הוסרו הפניות לא קיימות: ${esc(r.invalid_citations.join(", "))}</p>`:"")
+    +`<p class="meta">מונחי חיפוש: ${esc((r.terms||[]).join(", "))} · מצב: ${esc(r.mode)}</p>`;
+  const S=$("#srcs"); S.hidden=false;
+  S.innerHTML="<b>תצוגת מקורות</b>"+(r.sources||[]).map(s=>`<div class="src"><b>[${esc(s.sid)}]</b> <a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+   <div class="meta">${esc(s.coach_name)} · ${esc(s.publisher||"")} · ${esc(s.date||"תאריך לא ידוע")} · ${esc(s.loc)} · ראיה: ${esc(s.evidence)} · ${esc(s.attribution_he)}${s.promo?' · <span class="warn">קידום מוצר</span>':""}</div>
+   <button class="ghost" onclick="openItem(${Number(s.item_id)})">פתח פריט</button></div>`).join("")
+   +((r.metadata_hits||[]).length?"<p class='meta'>פריטים שטרם עובדו (כותרת בלבד):</p>"+r.metadata_hits.map(m=>`<div class="src"><a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a><div class="meta">${esc(m.publisher||"")} · ${esc(m.date||"")} · ${esc(m.status)}/${esc(m.access)} · ${esc(m.attribution_he)}</div></div>`).join(""):"");
+}
+async function openItem(id){
+  const d=await (await fetch("/api/item/"+id)).json();
+  $("#dlgBody").innerHTML=`<h3>${esc(d.title)}</h3><p class="meta">${esc(d.coach)} · ${esc(d.publisher||"")} · ${esc(d.published_at||"")} · ${esc(d.source_type)} · ${esc(d.attribution_he)}<br>ראיה לייחוס: ${esc(d.attribution_evidence||"")}<br>
+   <a href="${safeUrl(d.canonical_url)}" target="_blank" rel="noopener">פתח את המקור המקורי ↗</a></p>`+
+   d.chunks.map(c=>`<p class="meta">#${c.seq} ${c.start_sec!=null?Math.floor(c.start_sec/60)+":"+String(Math.floor(c.start_sec%60)).padStart(2,"0"):esc(c.locator||"")} · ${esc(c.evidence_he||"")}</p><pre>${esc(c.text)}</pre>`).join("");
+  $("#dlg").showModal();
+}
+$("#go").onclick=ask; $("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey))ask();});
+$("#rep").onclick=async()=>{const r=await (await fetch("/api/report")).json();$("#dlgBody").innerHTML=`<div class="report">${esc(r.markdown)}</div>`;$("#dlg").showModal();};
+</script>
+</body>
+</html>

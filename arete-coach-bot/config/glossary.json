@@ -1,0 +1,29 @@
+{
+  "_note": "Map from a Hebrew term or transliteration to English search terms. Used for query expansion; it does not translate content.",
+  "terms": {
+    "דדליפט": ["deadlift", "deadlifts"], "דד ליפט": ["deadlift"], "מתה": ["deadlift"], "הרמה מתה": ["deadlift"],
+    "סקוואט": ["squat", "squats"], "סקווט": ["squat"], "כפיפות ברכיים": ["squat"],
+    "לחיצת חזה": ["bench press", "bench"], "בנץ'": ["bench"], "בנץ׳": ["bench"], "לחיצת כתפיים": ["overhead press", "shoulder press"],
+    "חתירה": ["row", "rows"], "מתח": ["pull-up", "pullup", "chin-up"],
+    "סט-אפ": ["setup", "set up", "set-up", "starting position"], "סטאפ": ["setup"], "סט־אפ": ["setup", "set up", "set-up"], "עמידה": ["stance"], "אחיזה": ["grip"],
+    "טכניקה": ["technique", "form", "cues"], "דגשים": ["cues", "tips"],
+    "תדירות": ["frequency", "times per week", "per week"], "נפח": ["volume", "sets per week", "weekly sets"],
+    "עצימות": ["intensity", "load", "%1rm"], "עומס": ["load", "intensity", "weight"],
+    "כשל": ["failure", "to failure", "rir", "reps in reserve"], "קרבה לכשל": ["proximity to failure", "rir", "rpe"],
+    "חזרות": ["reps", "repetitions", "rep range"], "סטים": ["sets"], "מנוחה": ["rest", "rest interval", "rest periods"],
+    "התקדמות": ["progression", "progressive overload"], "פריודיזציה": ["periodization", "periodisation"], "דילואד": ["deload"],
+    "היפרטרופיה": ["hypertrophy", "muscle growth"], "בניית שריר": ["hypertrophy", "muscle growth", "build muscle"], "מסת שריר": ["muscle mass", "hypertrophy"],
+    "כוח": ["strength", "powerlifting"], "פאוורליפטינג": ["powerlifting"],
+    "התאוששות": ["recovery", "fatigue"], "עייפות": ["fatigue"], "שינה": ["sleep"],
+    "פאשיה": ["fascia"], "מתיחת פאשיה": ["fascia stretch", "fst-7"], "פאמפ": ["pump"],
+    "תזונה": ["nutrition", "diet"], "דיאטה": ["diet", "dieting"], "חלבון": ["protein"], "פחמימות": ["carbs", "carbohydrates"],
+    "שומן": ["fat", "fats"], "קלוריות": ["calories", "caloric"], "גירעון": ["deficit", "caloric deficit"], "עודף": ["surplus"],
+    "הכנה לתחרות": ["contest prep", "prep", "competition prep"], "תחרות": ["contest", "competition", "show"],
+    "פיק וויק": ["peak week"], "שבוע שיא": ["peak week"], "טעינת פחמימות": ["carb load", "carb loading"],
+    "חיטוב": ["cut", "cutting", "fat loss"], "מסה": ["bulk", "bulking", "off-season", "offseason"], "אוף סיזן": ["off-season", "offseason"],
+    "אירובי": ["cardio"], "קרדיו": ["cardio"], "תוספים": ["supplements"],
+    "ספרינג": ["sparring", "conditioning"], "ספארינג": ["sparring"], "MMA": ["mma", "fighter", "combat sports", "concurrent training"],
+    "אמנויות לחימה": ["martial arts", "combat sports"], "אימון משולב": ["concurrent training", "interference effect"], "הפרעה": ["interference effect"],
+    "מתחילים": ["beginner", "novice"], "מתקדמים": ["advanced", "intermediate"], "טבעי": ["natural", "drug-free"]
+  }
+}

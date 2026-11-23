@@ -1,0 +1,6 @@
+yt-dlp>=2026.10.26
+requests>=2.31
+beautifulsoup4>=4.12
+anthropic>=2.13   # optional: only for synthesis mode (llm.enabled)
+# pypdf>=5        # optional: for PDF import
+# faster-whisper  # optional: local transcription of audio without captions

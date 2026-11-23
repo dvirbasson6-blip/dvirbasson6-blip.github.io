@@ -1,0 +1,283 @@
+{
+  "_note": "Search handles are hypotheses. 'verified' = confirmed by data in the pilot run (see evidence). Do not mark verified without evidence.",
+  "coaches": [
+    {
+      "id": "meadows",
+      "name": "John Meadows",
+      "name_he": "ג׳ון מדוז",
+      "aliases": [
+        "john meadows",
+        "meadows",
+        "mountain dog",
+        "mountaindog",
+        "mountaindog1",
+        "mountain dog 1",
+        "מדוז",
+        "ג'ון מדוז",
+        "ג׳ון מדוז",
+        "מאונטן דוג"
+      ],
+      "domain": "bodybuilding_hypertrophy",
+      "notes": "Died August 2021. Uploads to his channels after 2021-08 are posthumous: archival footage or other presenters. Verify per item.",
+      "posthumous_after": "2021-08-08",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@mountaindog1",
+          "channel_id": "UCmSEdfW3LpEKyLiCDWBDdVQ",
+          "ownership": "own_or_brand",
+          "verified": true,
+          "evidence": "Channel name 'mountaindog1', ~904K subscribers, titles such as 'What is Mountain Dog Training' and 'John Meadows Take on Training Intensity (Unseen)'. Brand channel: from 2021-08 onward the speaker must be checked."
+        }
+      ],
+      "youtube_queries": [
+        "John Meadows",
+        "Mountain Dog training John Meadows",
+        "John Meadows interview",
+        "John Meadows podcast",
+        "John Meadows seminar"
+      ],
+      "web_seeds": [
+        "https://www.t-nation.com/author/johnmeadows/",
+        "https://mountaindogdiet.com/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "mountain dog",
+        "pump",
+        "intensity",
+        "volume",
+        "exercise order"
+      ]
+    },
+    {
+      "id": "rambod",
+      "name": "Hany Rambod",
+      "name_he": "האני רמבוד",
+      "aliases": [
+        "hany rambod",
+        "rambod",
+        "fst-7",
+        "fst7",
+        "fst 7",
+        "the truth podcast",
+        "evogen",
+        "רמבוד",
+        "האני רמבוד",
+        "האני"
+      ],
+      "domain": "bodybuilding_contest_prep",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@hanyrambod_FST7",
+          "channel_id": "UCILtJghd5UNT5fOF4zq8uJg",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Channel name 'Hany Rambod'. Hosts 'The Truth™ Podcast' and the 'FST-7 DEFINED' series."
+        },
+        {
+          "platform": "youtube",
+          "handle": "@EvogenNutrition",
+          "channel_id": "UCVL-Ek0HyIDtcCb0AvnpapA",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "Evogen is the supplement brand he co-founded. Commercial content. Not every video features Rambod, so check per item and flag promotion."
+        }
+      ],
+      "youtube_queries": [
+        "Hany Rambod FST-7",
+        "Hany Rambod explains",
+        "Hany Rambod interview",
+        "Hany Rambod Bodybuilding.com FST-7 guide"
+      ],
+      "web_seeds": [
+        "https://hanyrambod.com/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "fst-7",
+        "fascia",
+        "pump",
+        "stretch",
+        "volume"
+      ]
+    },
+    {
+      "id": "aceto",
+      "name": "Chris Aceto",
+      "name_he": "כריס אצטו",
+      "aliases": [
+        "chris aceto",
+        "aceto",
+        "אצטו",
+        "כריס אצטו"
+      ],
+      "domain": "bodybuilding_nutrition_contest_prep",
+      "notes": "No YouTube channel of his own was found. He mostly appears as co-host of Heavy Muscle Radio (HMR) on RxMuscle, alongside other speakers. Do not assign a statement to him without identifying the speaker. 'Farid Aceto' is his son, not him.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@rxmuscle",
+          "channel_id": "UCKL0xpOE1oYZytV2_och_jQ",
+          "ownership": "host_show",
+          "verified": true,
+          "evidence": "RxMuscle: 'CHRIS ACETO: CONFESSIONS OF A DIET GURU', and HMR episodes with 'Palumbo & Aceto' in the title. A multi-speaker show."
+        }
+      ],
+      "channel_title_filter": [
+        "aceto",
+        "hmr",
+        "heavy muscle radio"
+      ],
+      "youtube_queries": [
+        "Chris Aceto",
+        "Chris Aceto contest prep",
+        "Chris Aceto nutrition interview",
+        "Chris Aceto podcast"
+      ],
+      "web_seeds": [
+        "https://rxmuscle.com/articles/bios-a-interviews/9637-chris-aceto-meet-the-technician.html"
+      ],
+      "exclude_title_patterns": [
+        "farid aceto"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "contest prep",
+        "carbs",
+        "diet",
+        "peak week",
+        "protein"
+      ],
+      "transcript_name_check": [
+        "aceto",
+        "chris"
+      ]
+    },
+    {
+      "id": "coan",
+      "name": "Ed Coan",
+      "name_he": "אד כהן",
+      "aliases": [
+        "ed coan",
+        "edward coan",
+        "coan",
+        "כהן",
+        "אד כהן",
+        "אד קואן",
+        "קואן"
+      ],
+      "domain": "powerlifting_strength",
+      "notes": "No verified YouTube channel of his own. Mostly appears on other channels (EliteFTS, Mark Bell, seminars). Programs credited to him (such as the Coan/Phillipi deadlift) need a check of who wrote them.",
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@edcoan",
+          "channel_id": "UCDcQznysU47ZugTvJbfsS-w",
+          "reason": "Channel named 'Mr. Vitruvio' with 3 subscribers and one video titled 'powerlifting'. Not Ed Coan."
+        }
+      ],
+      "channels": [],
+      "youtube_queries": [
+        "Ed Coan",
+        "Ed Coan deadlift setup",
+        "Ed Coan seminar",
+        "Ed Coan interview",
+        "Ed Coan squat technique",
+        "Ed Coan elitefts"
+      ],
+      "web_seeds": [
+        "https://elitefts.com/author/ed-coan",
+        "https://strengthinc.com/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "technique",
+        "setup",
+        "programming",
+        "deadlift",
+        "squat"
+      ]
+    },
+    {
+      "id": "nuckols",
+      "name": "Greg Nuckols",
+      "name_he": "גרג נוקולס",
+      "aliases": [
+        "greg nuckols",
+        "nuckols",
+        "stronger by science",
+        "strongerbyscience",
+        "sbs",
+        "נוקולס",
+        "גרג נוקולס"
+      ],
+      "domain": "strength_programming_research",
+      "notes": "The SBS podcast is co-hosted (with Eric Trexler and others). Identify the speaker in each segment. 'Final Q&A (Episode 144)' points to the end of the podcast.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@strongerbyscience",
+          "channel_id": "UC_9SjsqyO87d4aZkEqNuHBA",
+          "ownership": "brand_cohosted",
+          "verified": true,
+          "evidence": "Channel 'Stronger By Science', ~97K subscribers. Brand co-founded by Nuckols. Not every video is his."
+        }
+      ],
+      "youtube_queries": [
+        "Greg Nuckols",
+        "Greg Nuckols training frequency",
+        "Greg Nuckols interview",
+        "Greg Nuckols podcast"
+      ],
+      "web_seeds": [
+        "https://www.strongerbyscience.com/author/gregnuckols/"
+      ],
+      "feeds": [
+        {
+          "url": "https://www.strongerbyscience.com/feed/",
+          "kind": "articles",
+          "ownership": "brand_multi_author"
+        },
+        {
+          "url": "https://feeds.simplecast.com/x0Y0_z_f",
+          "kind": "podcast",
+          "ownership": "own",
+          "title": "Stronger By Science Subscriber Q&A"
+        }
+      ],
+      "itunes_ids": [
+        "1463054544"
+      ],
+      "research_author": {
+        "pubmed": "Nuckols G[Author]",
+        "crossref_name": "Greg Nuckols",
+        "affiliation_hint": [
+          "stronger by science",
+          "ball state",
+          "university of north carolina"
+        ]
+      },
+      "method_terms": [
+        "frequency",
+        "volume",
+        "research",
+        "hypertrophy",
+        "strength"
+      ]
+    }
+  ],
+  "replacement_candidates": [
+    {
+      "name": "Mike Israetel",
+      "domain": "hypertrophy",
+      "status": "not_evaluated"
+    },
+    {
+      "name": "Josh Bryant",
+      "domain": "strength",
+      "status": "not_evaluated"
+    }
+  ]
+}

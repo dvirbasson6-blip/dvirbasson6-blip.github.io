@@ -1,0 +1,40 @@
+{
+  "db_path": "data/coachbot.sqlite",
+  "request_delay_seconds": 1.5,
+  "user_agent": "ARETE-CoachBot/0.1 (personal research tool)",
+  "discovery": {
+    "youtube_tabs": ["videos", "shorts", "streams", "playlists"],
+    "youtube_max_items_per_tab": 0,
+    "youtube_search_results_per_query": 40,
+    "pilot_items_per_source": 15
+  },
+  "processing": {
+    "max_items_per_run": 50,
+    "max_attempts_per_item": 3,
+    "transcript_langs": ["en", "en-US", "en-GB", "he"],
+    "chunk_seconds": 75,
+    "chunk_chars": 1200,
+    "allow_local_transcription": false,
+    "local_whisper_model": "small"
+  },
+  "llm": {
+    "enabled": false,
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "max_output_tokens": 4000,
+    "max_passages": 14,
+    "price_per_mtok_input": 4.0,
+    "price_per_mtok_output": 20.0,
+    "monthly_budget_usd": 0,
+    "_note": "enabled=false by default. Spending only happens after monthly_budget_usd > 0 is set and enabled=true. This is the approval that the spec requires."
+  },
+  "user_profile": {
+    "_note": "Fill in to get tailored answers. Empty = the bot asks.",
+    "mma_sessions_per_week": null,
+    "sparring_days": [],
+    "strength_days_per_week": null,
+    "equipment": null,
+    "goal": null,
+    "training_age_years": null
+  }
+}
