@@ -1,5 +1,5 @@
 # דוח כיסוי: בוט הידע של ARETE
-_נוצר: 2026-11-23T23:10:14Z_
+_נוצר: 2026-11-25T00:08:05Z_
 
 מקרא: **אותרו**: פריטים בקטלוג (כולל כפילויות וחסומים). **מעובד**: יש תמליל או טקסט מאונדקס. **ממתין**: טרם עובד. **חסום**: הגישה נכשלה (הסיבה מופיעה בטבלה). **מטא בלבד**: יש כותרת וקישור בלבד. **חלש**: המאמן רק מוזכר, לא נכלל בתשובות.
 
@@ -7,11 +7,11 @@ _נוצר: 2026-11-23T23:10:14Z_
 
 | מאמן | אותרו | ייחוס ראשוני/מותג | אורח/מופיע | משני | חלש/נדחה | מעובד | ממתין | חסום | ללא תמליל | מטא בלבד | כפילויות | מקטעים |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ג׳ון מדוז (John Meadows) | 110 | 81 | 25 | 2 | 2 | 0 | 93 | 2 | 0 | 15 | 0 | 0 |
-| האני רמבוד (Hany Rambod) | 128 | 66 | 16 | 0 | 46 | 0 | 101 | 6 | 0 | 21 | 0 | 0 |
-| כריס אצטו (Chris Aceto) | 94 | 23 | 14 | 3 | 54 | 0 | 78 | 1 | 0 | 15 | 0 | 0 |
-| אד כהן (Ed Coan) | 72 | 0 | 63 | 2 | 7 | 0 | 70 | 2 | 0 | 0 | 0 | 0 |
-| גרג נוקולס (Greg Nuckols) | 96 | 54 | 30 | 5 | 7 | 0 | 87 | 1 | 0 | 8 | 0 | 0 |
+| ג׳ון מדוז (John Meadows) | 3928 | 3864 | 57 | 4 | 3 | 0 | 3799 | 2 | 0 | 127 | 0 | 0 |
+| האני רמבוד (Hany Rambod) | 3431 | 2508 | 25 | 0 | 898 | 0 | 3390 | 6 | 0 | 35 | 0 | 0 |
+| כריס אצטו (Chris Aceto) | 9642 | 696 | 40 | 7 | 8899 | 0 | 9585 | 1 | 0 | 56 | 0 | 0 |
+| אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 138 | 2 | 0 | 0 | 0 | 0 |
+| גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 0 | 550 | 1 | 0 | 8 | 0 | 0 |
 
 ## ג׳ון מדוז (John Meadows)
 
@@ -23,10 +23,10 @@ _נוצר: 2026-11-23T23:10:14Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 63 | 0 | 0 | 63 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 15 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 15 | 0 | 0 | 15 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 15 | 0 | 0 | 15 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 1948 | 0 | 0 | 1948 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 1833 | 0 | 0 | 1833 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 127 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 17 | 0 | 0 | 17 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 2 | 0 | 2 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
 **בדיקות מקור אחרונות:**
@@ -36,22 +36,22 @@ _נוצר: 2026-11-23T23:10:14Z_
 | `research` | 2026-11-23T23:05 | skipped | 0 | 0 | לא ידוע | no research author configured for this coach |
 | `web:https://mountaindogdiet.com/` | 2026-11-23T23:05 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
 | `web:https://www.t-nation.com/author/johnmeadows/` | 2026-11-23T23:05 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
-| `youtube-search:John Meadows` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:John Meadows interview` | 2026-11-23T23:05 | partial | 15 | 11 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:John Meadows podcast` | 2026-11-23T23:05 | partial | 15 | 5 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:John Meadows seminar` | 2026-11-23T23:05 | partial | 15 | 7 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Mountain Dog training John Meadows` | 2026-11-23T23:05 | partial | 15 | 10 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube:@mountaindog1/playlists` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@mountaindog1/shorts` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@mountaindog1/streams` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@mountaindog1/videos` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
+| `youtube-search:John Meadows` | 2026-11-25T00:04 | partial | 40 | 4 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:John Meadows interview` | 2026-11-25T00:04 | partial | 40 | 12 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:John Meadows podcast` | 2026-11-25T00:04 | partial | 40 | 10 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:John Meadows seminar` | 2026-11-25T00:04 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mountain Dog training John Meadows` | 2026-11-25T00:04 | partial | 40 | 1 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@mountaindog1/playlists` | 2026-11-25T00:04 | ok | 127 | 112 | 127 (yt-dlp playlist_count) | full pagination |
+| `youtube:@mountaindog1/shorts` | 2026-11-25T00:04 | ok | 1948 | 1933 | 1948 (yt-dlp playlist_count) | full pagination |
+| `youtube:@mountaindog1/streams` | 2026-11-25T00:04 | ok | 19 | 2 | 19 (yt-dlp playlist_count) | full pagination |
+| `youtube:@mountaindog1/videos` | 2026-11-25T00:03 | ok | 1770 | 1736 | 1770 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 93 × `pending` / טרם נבדק: טרם עובד
-- 15 × `metadata_only` / טרם נבדק: טרם עובד
+- 3798 × `pending` / טרם נבדק: טרם עובד
+- 127 × `metadata_only` / טרם נבדק: טרם עובד
 - 2 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 81 · קידום מוצר: 3
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 3864 · קידום מוצר: 6
 
 ## האני רמבוד (Hany Rambod)
 
@@ -62,9 +62,9 @@ _נוצר: 2026-11-23T23:10:14Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 58 | 0 | 5 | 53 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 15 | 0 | 0 | 15 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 7 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 2006 | 0 | 0 | 2006 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 517 | 0 | 5 | 512 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | stream | 2 | 0 | 0 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 1 | 0 | 1 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
@@ -74,26 +74,26 @@ _נוצר: 2026-11-23T23:10:14Z_
 |---|---|---|---|---|---|---|
 | `research` | 2026-11-23T23:06 | skipped | 0 | 0 | לא ידוע | no research author configured for this coach |
 | `web:https://hanyrambod.com/` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
-| `youtube-search:Hany Rambod Bodybuilding.com FST-7 guide` | 2026-11-23T23:06 | partial | 15 | 8 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Hany Rambod FST-7` | 2026-11-23T23:05 | partial | 15 | 14 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Hany Rambod explains` | 2026-11-23T23:05 | partial | 15 | 13 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Hany Rambod interview` | 2026-11-23T23:06 | partial | 15 | 9 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube:@EvogenNutrition/playlists` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@EvogenNutrition/shorts` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@EvogenNutrition/streams` | 2026-11-23T23:05 | partial | 1 | 1 | 1 (yt-dlp playlist_count) | limited to first 15 items (pilot) |
-| `youtube:@EvogenNutrition/videos` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@hanyrambod_FST7/playlists` | 2026-11-23T23:05 | partial | 6 | 6 | 6 (yt-dlp playlist_count) | limited to first 15 items (pilot) |
-| `youtube:@hanyrambod_FST7/shorts` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@hanyrambod_FST7/streams` | 2026-11-23T23:05 | partial | 1 | 1 | 1 (yt-dlp playlist_count) | limited to first 15 items (pilot) |
-| `youtube:@hanyrambod_FST7/videos` | 2026-11-23T23:05 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
+| `youtube-search:Hany Rambod Bodybuilding.com FST-7 guide` | 2026-11-25T00:05 | partial | 40 | 1 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Hany Rambod FST-7` | 2026-11-25T00:05 | partial | 40 | 1 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Hany Rambod explains` | 2026-11-25T00:05 | partial | 40 | 6 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Hany Rambod interview` | 2026-11-25T00:05 | partial | 40 | 3 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@EvogenNutrition/playlists` | 2026-11-25T00:05 | ok | 29 | 14 | 29 (yt-dlp playlist_count) | full pagination |
+| `youtube:@EvogenNutrition/shorts` | 2026-11-25T00:05 | ok | 516 | 501 | 516 (yt-dlp playlist_count) | full pagination |
+| `youtube:@EvogenNutrition/streams` | 2026-11-25T00:05 | ok | 1 | 0 | 1 (yt-dlp playlist_count) | full pagination |
+| `youtube:@EvogenNutrition/videos` | 2026-11-25T00:04 | ok | 571 | 552 | 571 (yt-dlp playlist_count) | full pagination |
+| `youtube:@hanyrambod_FST7/playlists` | 2026-11-25T00:04 | ok | 6 | 0 | 6 (yt-dlp playlist_count) | full pagination |
+| `youtube:@hanyrambod_FST7/shorts` | 2026-11-25T00:04 | ok | 1960 | 1945 | 1960 (yt-dlp playlist_count) | full pagination |
+| `youtube:@hanyrambod_FST7/streams` | 2026-11-25T00:04 | ok | 1 | 0 | 1 (yt-dlp playlist_count) | full pagination |
+| `youtube:@hanyrambod_FST7/videos` | 2026-11-25T00:04 | ok | 318 | 280 | 318 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 70 × `pending` / טרם נבדק: טרם עובד
-- 7 × `metadata_only` / טרם נבדק: טרם עובד
+- 2520 × `pending` / טרם נבדק: טרם עובד
+- 8 × `metadata_only` / טרם נבדק: טרם עובד
 - 5 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 7 · קידום מוצר: 20
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 223 · קידום מוצר: 183
 
 ## כריס אצטו (Chris Aceto)
 
@@ -105,9 +105,10 @@ _נוצר: 2026-11-23T23:10:14Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 32 | 0 | 0 | 32 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 7 | 0 | 0 | 7 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 490 | 0 | 0 | 490 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 251 | 0 | 0 | 251 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 1 | 0 | 1 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 1 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | short | 1 | 0 | 0 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
 **בדיקות מקור אחרונות:**
@@ -116,20 +117,21 @@ _נוצר: 2026-11-23T23:10:14Z_
 |---|---|---|---|---|---|---|
 | `research` | 2026-11-23T23:06 | skipped | 0 | 0 | לא ידוע | no research author configured for this coach |
 | `web:https://rxmuscle.com/articles/bios-a-interviews/9637-chris-aceto-meet-the-technician.html` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
-| `youtube-search:Chris Aceto` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Chris Aceto contest prep` | 2026-11-23T23:06 | partial | 15 | 10 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Chris Aceto nutrition interview` | 2026-11-23T23:06 | partial | 15 | 5 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Chris Aceto podcast` | 2026-11-23T23:06 | partial | 15 | 3 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube:@rxmuscle/playlists` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@rxmuscle/shorts` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@rxmuscle/streams` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@rxmuscle/videos` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
+| `youtube-search:Chris Aceto` | 2026-11-25T00:07 | partial | 40 | 15 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chris Aceto contest prep` | 2026-11-25T00:07 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chris Aceto nutrition interview` | 2026-11-25T00:07 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chris Aceto podcast` | 2026-11-25T00:07 | partial | 40 | 1 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@rxmuscle/playlists` | 2026-11-25T00:07 | ok | 56 | 41 | 56 (yt-dlp playlist_count) | full pagination |
+| `youtube:@rxmuscle/shorts` | 2026-11-25T00:07 | ok | 30 | 15 | 30 (yt-dlp playlist_count) | full pagination |
+| `youtube:@rxmuscle/streams` | 2026-11-25T00:07 | ok | 739 | 716 | 739 (yt-dlp playlist_count) | full pagination |
+| `youtube:@rxmuscle/videos` | 2026-11-25T00:07 | ok | 8756 | 8735 | 8756 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 40 × `pending` / טרם נבדק: טרם עובד
+- 742 × `pending` / טרם נבדק: טרם עובד
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
+- 1 × `metadata_only` / טרם נבדק: טרם עובד
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 23 · קידום מוצר: 0
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 696 · קידום מוצר: 10
 
 ## אד כהן (Ed Coan)
 
@@ -141,7 +143,7 @@ _נוצר: 2026-11-23T23:10:14Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 65 | 0 | 0 | 65 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 124 | 0 | 0 | 124 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 2 | 0 | 2 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
 **בדיקות מקור אחרונות:**
@@ -151,15 +153,15 @@ _נוצר: 2026-11-23T23:10:14Z_
 | `research` | 2026-11-23T23:06 | skipped | 0 | 0 | לא ידוע | no research author configured for this coach |
 | `web:https://elitefts.com/author/ed-coan` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
 | `web:https://strengthinc.com/` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
-| `youtube-search:Ed Coan` | 2026-11-23T23:09 | partial | 15 | 0 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Ed Coan deadlift setup` | 2026-11-23T23:09 | partial | 15 | 3 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Ed Coan elitefts` | 2026-11-23T23:09 | partial | 15 | 1 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Ed Coan interview` | 2026-11-23T23:09 | partial | 15 | 0 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Ed Coan seminar` | 2026-11-23T23:09 | partial | 15 | 1 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Ed Coan squat technique` | 2026-11-23T23:09 | partial | 15 | 1 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
+| `youtube-search:Ed Coan` | 2026-11-25T00:07 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Ed Coan deadlift setup` | 2026-11-25T00:07 | partial | 40 | 15 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Ed Coan elitefts` | 2026-11-25T00:07 | partial | 40 | 5 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Ed Coan interview` | 2026-11-25T00:07 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Ed Coan seminar` | 2026-11-25T00:07 | partial | 40 | 6 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Ed Coan squat technique` | 2026-11-25T00:07 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
 
 **סיבות לחוסר כיסוי:**
-- 65 × `pending` / טרם נבדק: טרם עובד
+- 124 × `pending` / טרם נבדק: טרם עובד
 - 2 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 0
@@ -174,8 +176,8 @@ _נוצר: 2026-11-23T23:10:14Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 54 | 0 | 0 | 54 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 15 | 0 | 0 | 15 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 476 | 0 | 0 | 476 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 47 | 0 | 0 | 47 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | stream | 12 | 0 | 0 | 12 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 1 | 0 | 1 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
@@ -190,21 +192,21 @@ _נוצר: 2026-11-23T23:10:14Z_
 | `rss:https://feeds.simplecast.com/x0Y0_z_f` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
 | `rss:https://www.strongerbyscience.com/feed/` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
 | `web:https://www.strongerbyscience.com/author/gregnuckols/` | 2026-11-23T23:06 | חסום: רשת | 0 | 0 | לא ידוע | host not reachable from this environment (network policy / DNS) |
-| `youtube-search:Greg Nuckols` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Greg Nuckols interview` | 2026-11-23T23:06 | partial | 15 | 14 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Greg Nuckols podcast` | 2026-11-23T23:06 | partial | 15 | 4 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube-search:Greg Nuckols training frequency` | 2026-11-23T23:06 | partial | 15 | 12 | לא ידוע | YouTube search returns a ranked sample (top 15), not a complete list |
-| `youtube:@strongerbyscience/playlists` | 2026-11-23T23:06 | partial | 8 | 8 | 8 (yt-dlp playlist_count) | limited to first 15 items (pilot) |
-| `youtube:@strongerbyscience/shorts` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
-| `youtube:@strongerbyscience/streams` | 2026-11-23T23:06 | partial | 12 | 12 | 12 (yt-dlp playlist_count) | limited to first 15 items (pilot) |
-| `youtube:@strongerbyscience/videos` | 2026-11-23T23:06 | partial | 15 | 15 | לא ידוע | limited to first 15 items (pilot) |
+| `youtube-search:Greg Nuckols` | 2026-11-25T00:07 | partial | 40 | 21 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Greg Nuckols interview` | 2026-11-25T00:08 | partial | 40 | 14 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Greg Nuckols podcast` | 2026-11-25T00:08 | partial | 40 | 6 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Greg Nuckols training frequency` | 2026-11-25T00:08 | partial | 40 | 12 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@strongerbyscience/playlists` | 2026-11-25T00:07 | ok | 8 | 0 | 8 (yt-dlp playlist_count) | full pagination |
+| `youtube:@strongerbyscience/shorts` | 2026-11-25T00:07 | ok | 47 | 32 | 47 (yt-dlp playlist_count) | full pagination |
+| `youtube:@strongerbyscience/streams` | 2026-11-25T00:07 | ok | 12 | 0 | 12 (yt-dlp playlist_count) | full pagination |
+| `youtube:@strongerbyscience/videos` | 2026-11-25T00:07 | ok | 397 | 378 | 397 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 81 × `pending` / טרם נבדק: טרם עובד
+- 535 × `pending` / טרם נבדק: טרם עובד
 - 8 × `metadata_only` / טרם נבדק: טרם עובד
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 54 · קידום מוצר: 0
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 464 · קידום מוצר: 1
 
 ## פלטפורמות שלא נסרקו אוטומטית
 

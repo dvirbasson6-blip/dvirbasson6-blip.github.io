@@ -261,7 +261,7 @@ def run(con, coach_ids=None, limit=None, include_weak=False) -> dict:
         q += " AND attribution NOT IN ('mentioned','rejected')"
     if coach_ids:
         q += f" AND coach IN ({','.join('?' * len(coach_ids))})"; args += coach_ids
-    q += " ORDER BY CASE attribution WHEN 'primary_author' THEN 0 WHEN 'brand_channel' THEN 1 WHEN 'guest' THEN 2 WHEN 'appears' THEN 3 ELSE 4 END, published_at DESC LIMIT ?"
+    q += " ORDER BY CASE attribution WHEN 'primary_author' THEN 0 WHEN 'brand_channel' THEN 1 WHEN 'guest' THEN 2 WHEN 'appears' THEN 3 ELSE 4 END, CASE source_type WHEN 'short' THEN 1 ELSE 0 END, COALESCE(duration_sec, 0) DESC, published_at DESC LIMIT ?"
     args.append(limit or p["max_items_per_run"])
     items = con.execute(q, args).fetchall()
     stats: dict[str, int] = {}
