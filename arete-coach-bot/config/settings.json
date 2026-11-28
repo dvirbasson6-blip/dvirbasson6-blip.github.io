@@ -3,7 +3,12 @@
   "request_delay_seconds": 1.5,
   "user_agent": "ARETE-CoachBot/0.1 (personal research tool)",
   "discovery": {
-    "youtube_tabs": ["videos", "shorts", "streams", "playlists"],
+    "youtube_tabs": [
+      "videos",
+      "shorts",
+      "streams",
+      "playlists"
+    ],
     "youtube_max_items_per_tab": 0,
     "youtube_search_results_per_query": 40,
     "pilot_items_per_source": 15
@@ -11,11 +16,17 @@
   "processing": {
     "max_items_per_run": 50,
     "max_attempts_per_item": 3,
-    "transcript_langs": ["en", "en-US", "en-GB", "he"],
+    "transcript_langs": [
+      "en",
+      "en-US",
+      "en-GB",
+      "he"
+    ],
     "chunk_seconds": 75,
     "chunk_chars": 1200,
     "allow_local_transcription": false,
-    "local_whisper_model": "small"
+    "local_whisper_model": "small",
+    "youtube_delay_seconds": 8
   },
   "llm": {
     "enabled": false,

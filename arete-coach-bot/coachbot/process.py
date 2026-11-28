@@ -265,10 +265,19 @@ def run(con, coach_ids=None, limit=None, include_weak=False) -> dict:
     args.append(limit or p["max_items_per_run"])
     items = con.execute(q, args).fetchall()
     stats: dict[str, int] = {}
+    import time
+    delay = p.get("youtube_delay_seconds", 8)
+    consecutive_429 = 0
     for it in items:
+        if it["platform"] == "youtube":
+            time.sleep(delay)
         # same video under two coaches: the second one is served from data/cache (no re-download)
         res = process_item(con, it)
         stats[res] = stats.get(res, 0) + 1
+        consecutive_429 = consecutive_429 + 1 if res == "rate_limited" else 0
+        if consecutive_429 >= 3:
+            print("[process] 3 rate-limits in a row. Stopping this batch (resume later, nothing lost)", flush=True)
+            break
         print(f"[process] {it['coach']:8} {res:18} {it['platform']}:{it['platform_id'] or ''} {(it['title'] or '')[:70]}", flush=True)
         con.commit()
     return stats

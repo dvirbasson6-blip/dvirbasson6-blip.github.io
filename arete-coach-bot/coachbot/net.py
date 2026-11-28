@@ -29,6 +29,8 @@ def classify_exception(e: Exception) -> AccessError:
         return AccessError("blocked_network", "host not reachable from this environment (network policy / DNS)")
     if "Sign in to confirm" in s or "/sorry/" in s or "not a bot" in s:
         return AccessError("blocked_bot_check", "YouTube bot check (common from cloud/datacenter IPs)")
+    if "429" in s or "Too Many Requests" in s:
+        return AccessError("rate_limited", "HTTP 429 from YouTube. Retry later at a slower pace")
     if "Private video" in s or "members-only" in s.lower() or "login" in s.lower():
         return AccessError("login_required", s[:200])
     if "Video unavailable" in s or "has been removed" in s or "404" in s:
