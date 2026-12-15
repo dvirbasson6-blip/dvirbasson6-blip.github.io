@@ -854,6 +854,49 @@
       "added": "coaches_circle"
     },
     {
+      "id": "tate",
+      "name": "Dave Tate",
+      "name_he": "דייב טייט",
+      "seat": "strength",
+      "aliases": [
+        "dave tate",
+        "tate",
+        "elitefts",
+        "elite fts",
+        "table talk",
+        "דייב טייט",
+        "טייט"
+      ],
+      "domain": "strength_powerlifting_conjugate",
+      "notes": "Added 2026-12-15 at Dvir's request, on condition of enough citable material. Profile from 5 primary transcripts of Tate on the elitefts channel. elitefts is his company and also hosts other presenters, so the channel is brand_affiliated (name must be in the title).",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@eliteftsofficial",
+          "channel_id": "UCSo2azieL7E7uzkXGvEeMSw",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "yt-dlp search: channel 'elitefts' (id UCSo2azieL7E7uzkXGvEeMSw) hosts Dave Tate's Table Talk and many Tate videos, plus sponsored lifters and other coaches"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "dave tate",
+        "dave tate conjugate",
+        "dave tate table talk"
+      ],
+      "web_seeds": [],
+      "feeds": [],
+      "method_terms": [
+        "conjugate",
+        "max effort",
+        "dynamic effort",
+        "repetition method",
+        "accessories"
+      ],
+      "added": "coaches_circle"
+    },
+    {
       "id": "sullivan",
       "name": "Jordan Sullivan (The Fight Dietitian)",
       "name_he": "ג'ורדן סאליבן",
