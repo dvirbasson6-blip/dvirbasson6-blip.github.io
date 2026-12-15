@@ -977,6 +977,71 @@
         "reps in reserve"
       ],
       "added": "coaches_circle"
+    },
+    {
+      "id": "oreb",
+      "name": "Sebastian Oreb",
+      "name_he": "סבסטיאן אורב",
+      "seat": "strength",
+      "aliases": [
+        "australian strength coach",
+        "base gym",
+        "oreb",
+        "sebastian oreb",
+        "strength system",
+        "אורב",
+        "סבסטיאן אורב"
+      ],
+      "domain": "strength_powerlifting_strongman",
+      "notes": "User spelling 'Orb' resolved to Sebastian Oreb (Sydney-based 'Australian Strength Coach', coach of Hafthor Bjornsson for the 501kg deadlift). Much coverage is BarBend summaries and Clean Health (his course/education partner) promotional pages; career claims (industry since 2002, former Australian powerlifting champion level) are self-reported/partner-sourced. Nutrition positions not found in reliable sources. Do not confuse with the Project 100 podcast channel (Mark Bouris) on which he guests.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@AustralianStrengthCoach",
+          "channel_id": "UCJR97A5CK2PQwzw359erDrA",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Sebastian Oreb', uploader_id @AustralianStrengthCoach, id UCJR97A5CK2PQwzw359erDrA; follower count not returned by yt-dlp; sample titles: 'Stop Training to Failure. Do This Instead.', 'How I Write Programs | Exercise Selection & Order', 'Why You Plateau on Bench Press (And the Periodised Effort Method That Fixes It)'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCX661gJ3GJ7Z-XgmT5aOUjg",
+          "reason": "Project 100 with Mark Bouris: third-party podcast where Oreb is a guest, not his channel"
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UC27_8bjdiPj1xLfKXC4xxrg",
+          "reason": "No Small Talk with Alex Simon: third-party channel discussing Oreb"
+        }
+      ],
+      "youtube_queries": [
+        "sebastian oreb",
+        "sebastian oreb interview",
+        "sebastian oreb podcast",
+        "sebastian oreb training to failure",
+        "sebastian oreb periodisation",
+        "australian strength coach hafthor"
+      ],
+      "web_seeds": [
+        "https://cleanhealth.edu.au/online-courses/expert-coaches/sebastian-oreb-courses/",
+        "https://cdn.cleanhealth.edu.au/wp-content/uploads/2025/05/23171326/Sebastian-Oreb-Top-20-Commandments-2025.pdf",
+        "https://barbend.com/sebastian-oreb-podcast/",
+        "https://www.youtube.com/@AustralianStrengthCoach"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "load is king",
+        "reps in reserve",
+        "periodisation",
+        "structural balance",
+        "squat-centric programming",
+        "undulating periodization"
+      ],
+      "added": "coaches_circle"
     }
   ],
   "replacement_candidates": [
