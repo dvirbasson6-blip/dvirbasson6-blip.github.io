@@ -1,5 +1,5 @@
 # דוח כיסוי: בוט הידע של ARETE
-_נוצר: 2026-12-15T00:38:49Z_
+_נוצר: 2026-12-15T00:40:53Z_
 
 מקרא: **אותרו**: פריטים בקטלוג (כולל כפילויות וחסומים). **מעובד**: יש תמליל או טקסט מאונדקס. **ממתין**: טרם עובד. **חסום**: הגישה נכשלה (הסיבה מופיעה בטבלה). **מטא בלבד**: יש כותרת וקישור בלבד. **חלש**: המאמן רק מוזכר, לא נכלל בתשובות.
 
@@ -11,7 +11,7 @@ _נוצר: 2026-12-15T00:38:49Z_
 | האני רמבוד (Hany Rambod) | 3431 | 2508 | 25 | 0 | 898 | 0 | 3390 | 6 | 0 | 35 | 0 | 0 |
 | כריס אצטו (Chris Aceto) | 9642 | 696 | 40 | 7 | 8899 | 0 | 9585 | 1 | 0 | 56 | 0 | 0 |
 | אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 133 | 7 | 0 | 0 | 0 | 0 |
-| גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 0 | 550 | 1 | 0 | 8 | 0 | 0 |
+| גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 0 | 549 | 2 | 0 | 8 | 0 | 0 |
 | אלן אראגון (Alan Aragon) | 117 | 0 | 83 | 1 | 33 | 0 | 117 | 0 | 0 | 0 | 0 | 0 |
 | ג'וש בראיינט (Josh Bryant) | 1136 | 1077 | 34 | 1 | 24 | 0 | 1109 | 0 | 0 | 27 | 0 | 0 |
 | צ'אד ווסלי סמית' (Chad Wesley Smith) | 1975 | 888 | 39 | 1 | 1047 | 0 | 1916 | 0 | 0 | 59 | 0 | 0 |
@@ -20,9 +20,7 @@ _נוצר: 2026-12-15T00:38:49Z_
 | אנדי גלפין (Andy Galpin) | 327 | 233 | 59 | 1 | 34 | 0 | 322 | 0 | 0 | 5 | 0 | 0 |
 | אריק הלמס (Eric Helms) | 1986 | 1845 | 85 | 3 | 53 | 0 | 1950 | 0 | 0 | 36 | 0 | 0 |
 | מנו הנסלמנס (Menno Henselmans) | 474 | 383 | 43 | 2 | 46 | 0 | 471 | 0 | 0 | 3 | 0 | 0 |
-| מייק ישראטל (Mike Israetel) | 4302 | 4175 | 81 | 1 | 45 | 0 | 4245 | 0 | 0 | 57 | 0 | 0 |
 | ג'ואל ג'יימיסון (Joel Jamieson) | 156 | 49 | 80 | 3 | 24 | 0 | 148 | 0 | 0 | 8 | 0 | 0 |
-| ליין נורטון (Layne Norton) | 1462 | 1330 | 55 | 0 | 77 | 0 | 1431 | 0 | 0 | 31 | 0 | 0 |
 | בראד שונפלד (Brad Schoenfeld) | 111 | 0 | 85 | 1 | 25 | 0 | 111 | 0 | 0 | 0 | 0 | 0 |
 | מייק טושרר (Mike Tuchscherer) | 1160 | 1081 | 50 | 7 | 22 | 0 | 1143 | 0 | 0 | 17 | 0 | 0 |
 
@@ -190,7 +188,7 @@ _נוצר: 2026-12-15T00:38:49Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 476 | 0 | 0 | 476 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 476 | 0 | 1 | 475 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | short | 47 | 0 | 0 | 47 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | stream | 12 | 0 | 0 | 12 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
@@ -216,8 +214,9 @@ _נוצר: 2026-12-15T00:38:49Z_
 | `youtube:@strongerbyscience/videos` | 2026-11-25T00:07 | ok | 397 | 378 | 397 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 535 × `pending` / טרם נבדק: טרם עובד
+- 534 × `pending` / טרם נבדק: טרם עובד
 - 8 × `metadata_only` / טרם נבדק: טרם עובד
+- 1 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 464 · קידום מוצר: 1
@@ -511,44 +510,6 @@ _נוצר: 2026-12-15T00:38:49Z_
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 0
 
-## מייק ישראטל (Mike Israetel)
-
-> Main YouTube presence is the Renaissance Periodization brand channel (@RenaissancePeriodization): Israetel is its main face, but other RP staff also present (e.g. 'RP Webinar with Mike and James'), so treat as brand_cohosted and attribute per video. No separate personal channel was confirmed (@DrMikeIsraetel did not resolve). Name collision: 'Doctor Mike' (Mikhail Varshavski) is a different person; collab uploads show as 'Doctor Mike and Renaissance Periodization'. Many third-party podcasts host him (Diary of a CEO, Chris Williamson, Jeff Nippard). Public criticism exists (doctoral thesis, BJJ credentials; see bjjdoc) - keep claims sourced. Exact per-muscle volume landmark numbers circulate in unofficial spreadsheets; cite rpstrength.com only.
-
-- ❌ זהות שנדחתה: ``: channel name Doctor Mike (handle not checked); 'Doctor Mike' = Dr. Mikhail Varshavski, a different person; only hosts Israetel as a guest
-- ❌ זהות שנדחתה: `@DrMikeIsraetel`: handle did not resolve via yt-dlp; no personal channel confirmed
-- ✅ `@RenaissancePeriodization` (brand_cohosted): yt-dlp: channel 'Renaissance Periodization', id UCfQgsKhHjSyRLOp9mnffqVg, uploader_id @RenaissancePeriodization, ~3.9M followers; recent titles 'Can You Build Great Abs Without Ab Workouts?', 'We Tested Budget Protein Products Vs. Luxury Brands'; search hits 'Determining YOUR Hypertrophy Volume', 'Why You Should be STRENGTH TRAINING For Grappling and Brazilian Jiu-jitsu'
-
-**לפי פלטפורמה וסוג:**
-
-| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
-|---|---|---|---|---|---|---|
-| youtube | short | 2201 | 0 | 0 | 2201 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | video | 1994 | 0 | 0 | 1994 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 57 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 5 | 0 | 0 | 5 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-
-**בדיקות מקור אחרונות:**
-
-| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
-|---|---|---|---|---|---|---|
-| `youtube-search:Mike Israetel` | 2026-12-15T00:37 | partial | 40 | 28 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Mike Israetel interview` | 2026-12-15T00:37 | partial | 40 | 30 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Mike Israetel jiu jitsu strength training` | 2026-12-15T00:37 | partial | 40 | 31 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Mike Israetel podcast` | 2026-12-15T00:37 | partial | 40 | 7 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Mike Israetel volume landmarks` | 2026-12-15T00:37 | partial | 40 | 31 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Renaissance Periodization hypertrophy` | 2026-12-15T00:37 | partial | 40 | 0 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube:@RenaissancePeriodization/playlists` | 2026-12-15T00:36 | ok | 57 | 57 | 57 (yt-dlp playlist_count) | full pagination |
-| `youtube:@RenaissancePeriodization/shorts` | 2026-12-15T00:36 | ok | 2201 | 2201 | 2201 (yt-dlp playlist_count) | full pagination |
-| `youtube:@RenaissancePeriodization/streams` | 2026-12-15T00:36 | ok | 5 | 5 | 5 (yt-dlp playlist_count) | full pagination |
-| `youtube:@RenaissancePeriodization/videos` | 2026-12-15T00:36 | ok | 1912 | 1912 | 1912 (yt-dlp playlist_count) | full pagination |
-
-**סיבות לחוסר כיסוי:**
-- 4200 × `pending` / טרם נבדק: טרם עובד
-- 57 × `metadata_only` / טרם נבדק: טרם עובד
-
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 4175 · קידום מוצר: 8
-
 ## ג'ואל ג'יימיסון (Joel Jamieson)
 
 > Main YouTube presence is the brand channel '8WeeksOut TV' (@8WOTV), not a channel under his personal name; Jamieson is its main presenter (titles like 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson'), but some videos feature athletes/guests (e.g. Bibiano Fernandes), so attribute per video. Much recent long-form material is on other people's podcasts (Peter Attia Drive, The Ready State, Joe DeFranco, Power Project, Extend), increasingly on HRV/longevity rather than MMA. He also founded Morpheus (HRV/recovery product) - product claims are his own side. A third-party elitefts article spells him 'Jamison'. A Dailymotion account joel8weeksout exists (not YouTube). Many 8weeksout.com article snippets do not show author bylines; treat site articles as brand content unless byline confirmed. No nutrition/weight-cut material of his was found.
@@ -584,44 +545,6 @@ _נוצר: 2026-12-15T00:38:49Z_
 - 8 × `metadata_only` / טרם נבדק: טרם עובד
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 49 · קידום מוצר: 1
-
-## ליין נורטון (Layne Norton)
-
-> Own channel confirmed: 'Dr. Layne Norton' (@biolayne1), branded BioLayne; series include 'What the Fitness'. Content is often debunking/commentary on other influencers - treat critiques as his opinion. Also founder of Outwork Nutrition (supplement company) - commercial interest. 'Norton' is a very common surname (Edward Norton, Norton antivirus): require 'layne' or 'biolayne' in matches. 'PHAT'/'PH3' are short generic tokens - use only with 'layne'.
-
-- ❌ זהות שנדחתה: `@Solomon_Nelson`: Third-party commentary channel ('Layne Norton Just Debunked... Himself'); not Norton
-- ❌ זהות שנדחתה: `@TheDiaryOfACEO`: Steven Bartlett's show; Norton is a guest only
-- ✅ `@biolayne1` (own): yt-dlp: channel 'Dr. Layne Norton', id UCqMBA83S0TnfTlTeE5j1mgQ, 439,000 followers; recent titles: 'Road to Nationals Chasing #6 | Layne Norton PhD', 'Does Soreness Equal Muscle Growth? | Educational Video | Biolayne', 'What the Energy Drink Heart Study Really Found | What the Fitness | Biolayne'
-
-**לפי פלטפורמה וסוג:**
-
-| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
-|---|---|---|---|---|---|---|
-| youtube | video | 1273 | 0 | 0 | 1273 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 80 | 0 | 0 | 80 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 31 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 1 | 0 | 0 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-
-**בדיקות מקור אחרונות:**
-
-| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
-|---|---|---|---|---|---|---|
-| `youtube-search:Layne Norton` | 2026-12-15T00:37 | partial | 40 | 16 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Layne Norton interview` | 2026-12-15T00:37 | partial | 40 | 28 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Layne Norton metabolic adaptation` | 2026-12-15T00:37 | partial | 40 | 18 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Layne Norton podcast` | 2026-12-15T00:37 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Layne Norton protein leucine` | 2026-12-15T00:37 | partial | 40 | 21 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Layne Norton reverse dieting` | 2026-12-15T00:37 | partial | 40 | 32 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube:@biolayne1/playlists` | 2026-12-15T00:37 | ok | 31 | 31 | 31 (yt-dlp playlist_count) | full pagination |
-| `youtube:@biolayne1/shorts` | 2026-12-15T00:37 | ok | 80 | 80 | 80 (yt-dlp playlist_count) | full pagination |
-| `youtube:@biolayne1/streams` | 2026-12-15T00:37 | ok | 1 | 1 | 1 (yt-dlp playlist_count) | full pagination |
-| `youtube:@biolayne1/videos` | 2026-12-15T00:37 | ok | 1218 | 1218 | 1218 (yt-dlp playlist_count) | full pagination |
-
-**סיבות לחוסר כיסוי:**
-- 1354 × `pending` / טרם נבדק: טרם עובד
-- 31 × `metadata_only` / טרם נבדק: טרם עובד
-
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 7
 
 ## בראד שונפלד (Brad Schoenfeld)
 

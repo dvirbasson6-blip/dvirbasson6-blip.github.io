@@ -22,7 +22,7 @@ BARE_URL = re.compile(r"https?://[^\s)\]]+")
 SRC_RX = re.compile(r"\[מקור:\s*(https?://[^\]\s]+)\s*\]")
 APPLICATION_SECTION = "רלוונטיות ל-MMA"
 SEATS_HE = {"hypertrophy": "היפרטרופיה", "strength": "כוח", "nutrition": "תזונה",
-            "combat_conditioning": "כושר ללחימה", "contest_prep": "הכנה לתחרות", "evidence": "מבוסס מחקר"}
+            "combat_conditioning": "כושר ללחימה", "fight_nutrition": "תזונת לוחמים והורדת משקל", "contest_prep": "הכנה לתחרות", "evidence": "מבוסס מחקר"}
 HE_PREFIX = re.compile(r"^[ובלהמשכ](?=[א-ת]{3,})")
 HE_STOP = set("""של על את עם בין או גם זה זו הוא היא יש אין כל לי לו לה הם הן כמו אם כי אבל רק עוד מה איך למה מי
 אני אתה אנחנו שלי שלו כדי צריך צריכה צריכים אפשר רוצה רוצים הכי מאוד יותר פחות אחד אחת שני שתי היה היו

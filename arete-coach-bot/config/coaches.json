@@ -801,74 +801,6 @@
       "added": "coaches_circle"
     },
     {
-      "id": "israetel",
-      "name": "Mike Israetel",
-      "name_he": "מייק ישראטל",
-      "seat": "hypertrophy",
-      "aliases": [
-        "dr mike israetel",
-        "israetel",
-        "michael israetel",
-        "mike israetel",
-        "renaissance periodization",
-        "rp hypertrophy",
-        "rp strength",
-        "ישראטל",
-        "מייק ישראטל"
-      ],
-      "domain": "hypertrophy_periodization",
-      "notes": "Main YouTube presence is the Renaissance Periodization brand channel (@RenaissancePeriodization): Israetel is its main face, but other RP staff also present (e.g. 'RP Webinar with Mike and James'), so treat as brand_cohosted and attribute per video. No separate personal channel was confirmed (@DrMikeIsraetel did not resolve). Name collision: 'Doctor Mike' (Mikhail Varshavski) is a different person; collab uploads show as 'Doctor Mike and Renaissance Periodization'. Many third-party podcasts host him (Diary of a CEO, Chris Williamson, Jeff Nippard). Public criticism exists (doctoral thesis, BJJ credentials; see bjjdoc) - keep claims sourced. Exact per-muscle volume landmark numbers circulate in unofficial spreadsheets; cite rpstrength.com only.",
-      "channels": [
-        {
-          "platform": "youtube",
-          "handle": "@RenaissancePeriodization",
-          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
-          "ownership": "brand_cohosted",
-          "verified": true,
-          "evidence": "yt-dlp: channel 'Renaissance Periodization', id UCfQgsKhHjSyRLOp9mnffqVg, uploader_id @RenaissancePeriodization, ~3.9M followers; recent titles 'Can You Build Great Abs Without Ab Workouts?', 'We Tested Budget Protein Products Vs. Luxury Brands'; search hits 'Determining YOUR Hypertrophy Volume', 'Why You Should be STRENGTH TRAINING For Grappling and Brazilian Jiu-jitsu'"
-        }
-      ],
-      "rejected_identities": [
-        {
-          "platform": "youtube",
-          "handle": "",
-          "channel_id": "UC0QHWhjbe5fGJEPz3sVb6nw",
-          "reason": "channel name Doctor Mike (handle not checked); 'Doctor Mike' = Dr. Mikhail Varshavski, a different person; only hosts Israetel as a guest"
-        },
-        {
-          "platform": "youtube",
-          "handle": "@DrMikeIsraetel",
-          "channel_id": "",
-          "reason": "handle did not resolve via yt-dlp; no personal channel confirmed"
-        }
-      ],
-      "youtube_queries": [
-        "Mike Israetel",
-        "Mike Israetel interview",
-        "Mike Israetel podcast",
-        "Mike Israetel volume landmarks",
-        "Renaissance Periodization hypertrophy",
-        "Mike Israetel jiu jitsu strength training"
-      ],
-      "web_seeds": [
-        "https://rpstrength.com/pages/team/michael-israetel",
-        "https://rpstrength.com/training-volume-landmarks-muscle-growth/",
-        "https://rpstrength.com/blogs/video-guides/how-to-estimate-reps-in-reserve-for-muscle-growth",
-        "https://rpstrength.com/pages/science",
-        "https://nsca.com/author/bio/19296/0"
-      ],
-      "feeds": [],
-      "method_terms": [
-        "volume landmarks",
-        "minimum effective volume",
-        "maximum recoverable volume",
-        "reps in reserve",
-        "mesocycle",
-        "stimulus to fatigue ratio"
-      ],
-      "added": "coaches_circle"
-    },
-    {
       "id": "jamieson",
       "name": "Joel Jamieson",
       "name_he": "ג'ואל ג'יימיסון",
@@ -923,78 +855,6 @@
         "high resistance intervals",
         "aerobic base",
         "heart rate variability"
-      ],
-      "added": "coaches_circle"
-    },
-    {
-      "id": "norton",
-      "name": "Layne Norton",
-      "name_he": "ליין נורטון",
-      "seat": "evidence",
-      "aliases": [
-        "biolayne",
-        "dr layne norton",
-        "dr. layne norton",
-        "fat loss forever",
-        "layne norton",
-        "norton",
-        "ph3",
-        "phat",
-        "physique science radio",
-        "what the fitness",
-        "ליין נורטון",
-        "נורטון"
-      ],
-      "domain": "nutrition_science_powerlifting",
-      "notes": "Own channel confirmed: 'Dr. Layne Norton' (@biolayne1), branded BioLayne; series include 'What the Fitness'. Content is often debunking/commentary on other influencers - treat critiques as his opinion. Also founder of Outwork Nutrition (supplement company) - commercial interest. 'Norton' is a very common surname (Edward Norton, Norton antivirus): require 'layne' or 'biolayne' in matches. 'PHAT'/'PH3' are short generic tokens - use only with 'layne'.",
-      "channels": [
-        {
-          "platform": "youtube",
-          "handle": "@biolayne1",
-          "channel_id": "UCqMBA83S0TnfTlTeE5j1mgQ",
-          "ownership": "own",
-          "verified": true,
-          "evidence": "yt-dlp: channel 'Dr. Layne Norton', id UCqMBA83S0TnfTlTeE5j1mgQ, 439,000 followers; recent titles: 'Road to Nationals Chasing #6 | Layne Norton PhD', 'Does Soreness Equal Muscle Growth? | Educational Video | Biolayne', 'What the Energy Drink Heart Study Really Found | What the Fitness | Biolayne'"
-        }
-      ],
-      "rejected_identities": [
-        {
-          "platform": "youtube",
-          "handle": "@Solomon_Nelson",
-          "channel_id": "UCkpuhUWOy_bL7B6yaz-CzvA",
-          "reason": "Third-party commentary channel ('Layne Norton Just Debunked... Himself'); not Norton"
-        },
-        {
-          "platform": "youtube",
-          "handle": "@TheDiaryOfACEO",
-          "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-          "reason": "Steven Bartlett's show; Norton is a guest only"
-        }
-      ],
-      "youtube_queries": [
-        "Layne Norton",
-        "Layne Norton interview",
-        "Layne Norton podcast",
-        "Layne Norton reverse dieting",
-        "Layne Norton protein leucine",
-        "Layne Norton metabolic adaptation"
-      ],
-      "web_seeds": [
-        "https://www.biolayne.com/about/",
-        "https://biolayne.com/articles/contest-prep/metabolic-adaptation-reverse-dieting-part-1/",
-        "https://biolayne.com/articles/contest-prep/metabolic-adaptation-reverse-dieting-part-2/",
-        "https://biolayne.com/podcasts/dr-layne-norton-podcast/protein-deep-dive-episode-29/",
-        "https://biolayne.com/podcasts/dr-layne-norton-podcast/keys-to-building-muscle-part-1-training-episode-17/",
-        "https://www.hubermanlab.com/episode/dr-layne-norton-the-science-of-eating-for-health-fat-loss-and-lean-muscle"
-      ],
-      "feeds": [],
-      "method_terms": [
-        "leucine threshold",
-        "reverse dieting",
-        "metabolic adaptation",
-        "energy balance",
-        "power hypertrophy",
-        "hard sets"
       ],
       "added": "coaches_circle"
     },
@@ -1129,6 +989,158 @@
       "name": "Josh Bryant",
       "domain": "strength",
       "status": "not_evaluated"
+    }
+  ],
+  "removed": [
+    {
+      "id": "israetel",
+      "name": "Mike Israetel",
+      "name_he": "מייק ישראטל",
+      "seat": "hypertrophy",
+      "aliases": [
+        "dr mike israetel",
+        "israetel",
+        "michael israetel",
+        "mike israetel",
+        "renaissance periodization",
+        "rp hypertrophy",
+        "rp strength",
+        "ישראטל",
+        "מייק ישראטל"
+      ],
+      "domain": "hypertrophy_periodization",
+      "notes": "Main YouTube presence is the Renaissance Periodization brand channel (@RenaissancePeriodization): Israetel is its main face, but other RP staff also present (e.g. 'RP Webinar with Mike and James'), so treat as brand_cohosted and attribute per video. No separate personal channel was confirmed (@DrMikeIsraetel did not resolve). Name collision: 'Doctor Mike' (Mikhail Varshavski) is a different person; collab uploads show as 'Doctor Mike and Renaissance Periodization'. Many third-party podcasts host him (Diary of a CEO, Chris Williamson, Jeff Nippard). Public criticism exists (doctoral thesis, BJJ credentials; see bjjdoc) - keep claims sourced. Exact per-muscle volume landmark numbers circulate in unofficial spreadsheets; cite rpstrength.com only.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@RenaissancePeriodization",
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "ownership": "brand_cohosted",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Renaissance Periodization', id UCfQgsKhHjSyRLOp9mnffqVg, uploader_id @RenaissancePeriodization, ~3.9M followers; recent titles 'Can You Build Great Abs Without Ab Workouts?', 'We Tested Budget Protein Products Vs. Luxury Brands'; search hits 'Determining YOUR Hypertrophy Volume', 'Why You Should be STRENGTH TRAINING For Grappling and Brazilian Jiu-jitsu'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UC0QHWhjbe5fGJEPz3sVb6nw",
+          "reason": "channel name Doctor Mike (handle not checked); 'Doctor Mike' = Dr. Mikhail Varshavski, a different person; only hosts Israetel as a guest"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@DrMikeIsraetel",
+          "channel_id": "",
+          "reason": "handle did not resolve via yt-dlp; no personal channel confirmed"
+        }
+      ],
+      "youtube_queries": [
+        "Mike Israetel",
+        "Mike Israetel interview",
+        "Mike Israetel podcast",
+        "Mike Israetel volume landmarks",
+        "Renaissance Periodization hypertrophy",
+        "Mike Israetel jiu jitsu strength training"
+      ],
+      "web_seeds": [
+        "https://rpstrength.com/pages/team/michael-israetel",
+        "https://rpstrength.com/training-volume-landmarks-muscle-growth/",
+        "https://rpstrength.com/blogs/video-guides/how-to-estimate-reps-in-reserve-for-muscle-growth",
+        "https://rpstrength.com/pages/science",
+        "https://nsca.com/author/bio/19296/0"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "volume landmarks",
+        "minimum effective volume",
+        "maximum recoverable volume",
+        "reps in reserve",
+        "mesocycle",
+        "stimulus to fatigue ratio"
+      ],
+      "added": "coaches_circle",
+      "removed": {
+        "at": "2026-12-15",
+        "by": "Dvir (request on a call)",
+        "note": "excluded from the cabinet, answers, scans and processing. Catalog rows kept in the DB, filtered out. Move back to 'coaches' to restore."
+      }
+    },
+    {
+      "id": "norton",
+      "name": "Layne Norton",
+      "name_he": "ליין נורטון",
+      "seat": "evidence",
+      "aliases": [
+        "biolayne",
+        "dr layne norton",
+        "dr. layne norton",
+        "fat loss forever",
+        "layne norton",
+        "norton",
+        "ph3",
+        "phat",
+        "physique science radio",
+        "what the fitness",
+        "ליין נורטון",
+        "נורטון"
+      ],
+      "domain": "nutrition_science_powerlifting",
+      "notes": "Own channel confirmed: 'Dr. Layne Norton' (@biolayne1), branded BioLayne; series include 'What the Fitness'. Content is often debunking/commentary on other influencers - treat critiques as his opinion. Also founder of Outwork Nutrition (supplement company) - commercial interest. 'Norton' is a very common surname (Edward Norton, Norton antivirus): require 'layne' or 'biolayne' in matches. 'PHAT'/'PH3' are short generic tokens - use only with 'layne'.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@biolayne1",
+          "channel_id": "UCqMBA83S0TnfTlTeE5j1mgQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Dr. Layne Norton', id UCqMBA83S0TnfTlTeE5j1mgQ, 439,000 followers; recent titles: 'Road to Nationals Chasing #6 | Layne Norton PhD', 'Does Soreness Equal Muscle Growth? | Educational Video | Biolayne', 'What the Energy Drink Heart Study Really Found | What the Fitness | Biolayne'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@Solomon_Nelson",
+          "channel_id": "UCkpuhUWOy_bL7B6yaz-CzvA",
+          "reason": "Third-party commentary channel ('Layne Norton Just Debunked... Himself'); not Norton"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@TheDiaryOfACEO",
+          "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
+          "reason": "Steven Bartlett's show; Norton is a guest only"
+        }
+      ],
+      "youtube_queries": [
+        "Layne Norton",
+        "Layne Norton interview",
+        "Layne Norton podcast",
+        "Layne Norton reverse dieting",
+        "Layne Norton protein leucine",
+        "Layne Norton metabolic adaptation"
+      ],
+      "web_seeds": [
+        "https://www.biolayne.com/about/",
+        "https://biolayne.com/articles/contest-prep/metabolic-adaptation-reverse-dieting-part-1/",
+        "https://biolayne.com/articles/contest-prep/metabolic-adaptation-reverse-dieting-part-2/",
+        "https://biolayne.com/podcasts/dr-layne-norton-podcast/protein-deep-dive-episode-29/",
+        "https://biolayne.com/podcasts/dr-layne-norton-podcast/keys-to-building-muscle-part-1-training-episode-17/",
+        "https://www.hubermanlab.com/episode/dr-layne-norton-the-science-of-eating-for-health-fat-loss-and-lean-muscle"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "leucine threshold",
+        "reverse dieting",
+        "metabolic adaptation",
+        "energy balance",
+        "power hypertrophy",
+        "hard sets"
+      ],
+      "added": "coaches_circle",
+      "removed": {
+        "at": "2026-12-15",
+        "by": "Dvir (request on a call)",
+        "note": "excluded from the cabinet, answers, scans and processing. Catalog rows kept in the DB, filtered out. Move back to 'coaches' to restore."
+      }
     }
   ]
 }

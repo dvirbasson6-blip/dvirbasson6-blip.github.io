@@ -77,7 +77,9 @@ def search(con, q: str, coach_ids=None, k: int = 12, source_types=None, date_fro
     if not terms:
         return res
     fq = _fts_query(terms)
-    filt, args = [], []
+    from .config import active_ids
+    act = active_ids()
+    filt, args = [f"i.coach IN ({','.join('?' * len(act))})"], list(act)
     if coach_ids:
         filt.append(f"i.coach IN ({','.join('?' * len(coach_ids))})"); args += coach_ids
     if source_types:

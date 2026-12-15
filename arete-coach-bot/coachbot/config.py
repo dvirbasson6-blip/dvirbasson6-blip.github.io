@@ -41,3 +41,8 @@ def coach(cid: str) -> dict:
 @lru_cache
 def glossary() -> dict[str, list[str]]:
     return json.loads((ROOT / "config/glossary.json").read_text(encoding="utf-8"))["terms"]
+
+
+def active_ids() -> list[str]:
+    """Coaches currently in the cabinet. Items of removed coaches stay in the DB but are never served or processed."""
+    return [c["id"] for c in coaches()]

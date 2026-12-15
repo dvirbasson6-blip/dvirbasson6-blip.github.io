@@ -238,7 +238,11 @@ def process_item(con, item) -> str:
         return e.status
 
 
-def estimate(con, where: str = "1=1", params=()) -> dict:
+def estimate(con, where: str | None = None, params=()) -> dict:
+    if where is None:
+        from .config import active_ids
+        act = active_ids()
+        where, params = f"coach IN ({','.join('?' * len(act))})", tuple(act)
     rows = con.execute(f"SELECT platform, source_type, COUNT(*) n, SUM(COALESCE(duration_sec,0)) secs FROM items WHERE process_status IN ('pending','failed') AND duplicate_of IS NULL AND attribution NOT IN ('mentioned','rejected') AND {where} GROUP BY 1,2", params).fetchall()
     est = {"items": 0, "video_hours": 0.0, "est_minutes": 0.0, "paid_usd": 0.0, "breakdown": []}
     for r in rows:
@@ -259,8 +263,9 @@ def run(con, coach_ids=None, limit=None, include_weak=False) -> dict:
     args = [p["max_attempts_per_item"]]
     if not include_weak:
         q += " AND attribution NOT IN ('mentioned','rejected')"
-    if coach_ids:
-        q += f" AND coach IN ({','.join('?' * len(coach_ids))})"; args += coach_ids
+    from .config import active_ids
+    coach_ids = [c for c in (coach_ids or active_ids()) if c in active_ids()]
+    q += f" AND coach IN ({','.join('?' * len(coach_ids))})"; args += coach_ids
     q += " ORDER BY CASE attribution WHEN 'primary_author' THEN 0 WHEN 'brand_channel' THEN 1 WHEN 'guest' THEN 2 WHEN 'appears' THEN 3 ELSE 4 END, CASE source_type WHEN 'short' THEN 1 ELSE 0 END, COALESCE(duration_sec, 0) DESC, published_at DESC LIMIT ?"
     args.append(limit or p["max_items_per_run"])
     items = con.execute(q, args).fetchall()
