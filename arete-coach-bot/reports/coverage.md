@@ -1,5 +1,5 @@
 # דוח כיסוי: בוט הידע של ARETE
-_נוצר: 2026-12-15T00:40:53Z_
+_נוצר: 2026-12-15T00:46:45Z_
 
 מקרא: **אותרו**: פריטים בקטלוג (כולל כפילויות וחסומים). **מעובד**: יש תמליל או טקסט מאונדקס. **ממתין**: טרם עובד. **חסום**: הגישה נכשלה (הסיבה מופיעה בטבלה). **מטא בלבד**: יש כותרת וקישור בלבד. **חלש**: המאמן רק מוזכר, לא נכלל בתשובות.
 
@@ -7,11 +7,11 @@ _נוצר: 2026-12-15T00:40:53Z_
 
 | מאמן | אותרו | ייחוס ראשוני/מותג | אורח/מופיע | משני | חלש/נדחה | מעובד | ממתין | חסום | ללא תמליל | מטא בלבד | כפילויות | מקטעים |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ג׳ון מדוז (John Meadows) | 3928 | 3864 | 57 | 4 | 3 | 0 | 3799 | 2 | 0 | 127 | 0 | 0 |
+| ג׳ון מדוז (John Meadows) | 3928 | 3864 | 57 | 4 | 3 | 0 | 3784 | 17 | 0 | 127 | 0 | 0 |
 | האני רמבוד (Hany Rambod) | 3431 | 2508 | 25 | 0 | 898 | 0 | 3390 | 6 | 0 | 35 | 0 | 0 |
 | כריס אצטו (Chris Aceto) | 9642 | 696 | 40 | 7 | 8899 | 0 | 9585 | 1 | 0 | 56 | 0 | 0 |
 | אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 133 | 7 | 0 | 0 | 0 | 0 |
-| גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 0 | 549 | 2 | 0 | 8 | 0 | 0 |
+| גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 3 | 535 | 13 | 0 | 8 | 0 | 551 |
 | אלן אראגון (Alan Aragon) | 117 | 0 | 83 | 1 | 33 | 0 | 117 | 0 | 0 | 0 | 0 | 0 |
 | ג'וש בראיינט (Josh Bryant) | 1136 | 1077 | 34 | 1 | 24 | 0 | 1109 | 0 | 0 | 27 | 0 | 0 |
 | צ'אד ווסלי סמית' (Chad Wesley Smith) | 1975 | 888 | 39 | 1 | 1047 | 0 | 1916 | 0 | 0 | 59 | 0 | 0 |
@@ -23,6 +23,8 @@ _נוצר: 2026-12-15T00:40:53Z_
 | ג'ואל ג'יימיסון (Joel Jamieson) | 156 | 49 | 80 | 3 | 24 | 0 | 148 | 0 | 0 | 8 | 0 | 0 |
 | בראד שונפלד (Brad Schoenfeld) | 111 | 0 | 85 | 1 | 25 | 0 | 111 | 0 | 0 | 0 | 0 | 0 |
 | מייק טושרר (Mike Tuchscherer) | 1160 | 1081 | 50 | 7 | 22 | 0 | 1143 | 0 | 0 | 17 | 0 | 0 |
+| סבסטיאן אורב (Sebastian Oreb) | 354 | 298 | 34 | 1 | 21 | 0 | 346 | 0 | 0 | 8 | 0 | 0 |
+| ג'ורדן סאליבן (Jordan Sullivan (The Fight Dietitian)) | 406 | 338 | 39 | 1 | 28 | 0 | 391 | 0 | 0 | 15 | 0 | 0 |
 
 ## ג׳ון מדוז (John Meadows)
 
@@ -35,9 +37,9 @@ _נוצר: 2026-12-15T00:40:53Z_
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
 | youtube | short | 1948 | 0 | 0 | 1948 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | video | 1833 | 0 | 0 | 1833 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 1833 | 0 | 3 | 1830 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 127 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 17 | 0 | 0 | 17 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 17 | 0 | 12 | 5 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 2 | 0 | 2 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
 **בדיקות מקור אחרונות:**
@@ -58,8 +60,9 @@ _נוצר: 2026-12-15T00:40:53Z_
 | `youtube:@mountaindog1/videos` | 2026-11-25T00:03 | ok | 1770 | 1736 | 1770 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 3798 × `pending` / טרם נבדק: טרם עובד
+- 3783 × `pending` / טרם נבדק: טרם עובד
 - 127 × `metadata_only` / טרם נבדק: טרם עובד
+- 15 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 2 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 3864 · קידום מוצר: 6
@@ -188,11 +191,13 @@ _נוצר: 2026-12-15T00:40:53Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 476 | 0 | 1 | 475 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 476 | 3 | 12 | 461 | 2023–2024 |
 | youtube | short | 47 | 0 | 0 | 47 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | stream | 12 | 0 | 0 | 12 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 1 | 0 | 1 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**לפי שנה (פריטים עם תאריך ידוע):** 2023: 1 · 2024: 2
 
 **בדיקות מקור אחרונות:**
 
@@ -214,12 +219,12 @@ _נוצר: 2026-12-15T00:40:53Z_
 | `youtube:@strongerbyscience/videos` | 2026-11-25T00:07 | ok | 397 | 378 | 397 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 534 × `pending` / טרם נבדק: טרם עובד
+- 520 × `pending` / טרם נבדק: טרם עובד
+- 12 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 8 × `metadata_only` / טרם נבדק: טרם עובד
-- 1 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 464 · קידום מוצר: 1
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 464 · קידום מוצר: 2
 
 ## אלן אראגון (Alan Aragon)
 
@@ -256,8 +261,8 @@ _נוצר: 2026-12-15T00:40:53Z_
 > COMMON NAME. There is at least one unrelated MMA fighter named Josh Bryant on YouTube (e.g. 'MMA Josh Bryant vs Kennan Curry' on ACATulsa) and a 'Dan Bryant' channel that reposts his content; never match on 'josh bryant' alone without strength context (Jailhouse Strong, Metroflex, powerlifting, bench press). Surname 'Bryant' alone must not be used. His own channel uses the handle @jailhousestrong (brand name of his book co-written with Adam benShea) but is titled 'Josh Bryant'. Biographical lift numbers are self-reported via book/publisher pages.
 
 - ❌ זהות שנדחתה: `@JoshBryantstrength`: Guessed handle returned 404; does not exist.
-- ❌ זהות שנדחתה: ``: ACATulsa: 'MMA Josh Bryant vs Kennan Curry' is a different person (an MMA fighter), name collision.
-- ❌ זהות שנדחתה: ``: 'Dan Bryant' channel reposting 'Josh Bryant - Correctional Style Chain Workout'; not his channel.
+- ❌ זהות שנדחתה: `UCv3DAnkUFk5GN4Bd1GjKqUQ`: ACATulsa: 'MMA Josh Bryant vs Kennan Curry' is a different person (an MMA fighter), name collision.
+- ❌ זהות שנדחתה: `UCFTgaZ7Y3N1jruNfqFCeHmg`: 'Dan Bryant' channel reposting 'Josh Bryant - Correctional Style Chain Workout'; not his channel.
 - ✅ `@jailhousestrong` (own): yt-dlp: channel 'Josh Bryant', uploader_id @jailhousestrong, id UCdn4zi8Tta1FSt0w87vCZwA (follower count not returned). Recent titles: 'Cable Walk Talls', 'Explosive Bench Press Throws with Big Al Davis at Metroflex (Circa 2011)'. Search hits: 'What is Jailhouse Strong? Co-Author Josh Bryant Explains', 'Density Training—For Size and Strength (Bench Press)', 'Training with Singles'.
 
 **לפי פלטפורמה וסוג:**
@@ -293,8 +298,8 @@ _נוצר: 2026-12-15T00:40:53Z_
 
 > The YouTube channel is the Juggernaut Training Systems brand channel (brand_cohosted): many videos feature other presenters and guests (e.g. Mike Tuchscherer lectures, BJJ athletes, JTS coaches), so only attribute content to Chad when he is named in the title or clearly presenting. Surname 'Smith' is extremely common: never match on 'smith' alone. 'Juggernaut' also collides with Renaissance Periodization's co-authored book and with unrelated brands. Seat set to combat_conditioning because of his JuggernautBJJ S&C work; his core expertise is powerlifting strength. No personal YouTube channel separate from the brand was found.
 
-- ❌ זהות שנדחתה: ``: Renaissance Periodization channel; hosts 'The Journey: Chad Wesley Smith' as a guest feature, not his channel.
-- ❌ זהות שנדחתה: ``: Mark Bell - Super Training Gym; guest appearances only (PowerCast).
+- ❌ זהות שנדחתה: `UCfQgsKhHjSyRLOp9mnffqVg`: Renaissance Periodization channel; hosts 'The Journey: Chad Wesley Smith' as a guest feature, not his channel.
+- ❌ זהות שנדחתה: `UCLPy6BEgH1fD3DOgwX-x_Hg`: Mark Bell - Super Training Gym; guest appearances only (PowerCast).
 - ✅ `@JuggernautTrainingSystems` (brand_affiliated): yt-dlp: channel 'Juggernaut Training Systems', uploader_id @JuggernautTrainingSystems, id UCxEV58PJpZhoYN3L35_48Pg (follower count not returned). Recent titles: 'Should You Keep Lifting When You're Injured?', 'You Don't NEED The Big 3 To Get Strong'. Search hits on this channel: 'Bench Only Training w/ Chad Wesley Smith', 'How Chad Lost 50+ Pounds', 'Chad's BJJ Training Overview', 'Conditioning for BJJ'. Also hosts Mike Tuchscherer lectures. | set to brand_affiliated: many presenters, so a video counts only when his name is in the title
 
 **לפי פלטפורמה וסוג:**
@@ -401,8 +406,8 @@ _נוצר: 2026-12-15T00:40:53Z_
 
 > Own channel @drandygalpin ('Andy Galpin') hosts the Perform podcast, mostly interviews with guests (Ben House, Brian MacKenzie, John Rusin, Mike Roberts...) - many claims there are the guest's, attribute per speaker. His best-known long-form teaching is as a guest on Huberman Lab (6-part Guest Series + 'Essentials' cuts) on Andrew Huberman's channel (UC2D2CMWXMOVWx7giW1n3LIg), not his own; also Diary of a CEO, Tim Ferriss, Peter Attia. Affiliation differs by date: Cal State Fullerton (kinesiology prof, Center for Sport Performance) earlier; Parker University (Human Performance Center) later. UFC work is reported (team page names Brian Ortega, Tatiana Suarez) but he has little MMA-specific published method; his content is general physiology. Huberman episodes have sponsors (LMNT, Momentous etc.); 'Galpin Equation' numbers circulate mainly via third-party sites.
 
-- ❌ זהות שנדחתה: ``: channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial
-- ❌ זהות שנדחתה: ``: Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel
+- ❌ זהות שנדחתה: `UCCY7VrOEmHlD7D1DPkLkuWQ`: channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial
+- ❌ זהות שנדחתה: `UC2D2CMWXMOVWx7giW1n3LIg`: Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel
 - ✅ `@drandygalpin` (own): yt-dlp: channel 'Andy Galpin', id UCe3R2e3zYxWwIhMKV36Qhkw, uploader_id @drandygalpin (follower count not returned); recent titles 'The Truth About Weight Gain After a Diet | Dr. Ben House & Dr. Andy Galpin', 'Why Aerobic Efficiency Matters More Than VO2 Max | Brian MacKenzie'; search hits 'Build Muscle Size, Strength & Power With Science-Backed Programs | Perform with Dr. Andy Galpin'
 
 **לפי פלטפורמה וסוג:**
@@ -579,7 +584,7 @@ _נוצר: 2026-12-15T00:40:53Z_
 > The YouTube channel is the Reactive Training Systems company channel (brand_affiliated): it features Mike but also RTS coaches and athletes (e.g. 'Pawel Jurczynski: Secondary Days', 'More Than Just Programming: Bryce Krawczyk'); attribute only videos where Mike is named or clearly presenting. The acronym 'RTS' collides with many unrelated things (real-time strategy, etc.), so do not use it alone as an alias. Several of his lectures are also hosted on the Juggernaut Training Systems channel. Name is often misspelled (Tuchsherer, Tucherer). Official website was not surfaced by search; RTS podcast is on libsyn.
 
 - ❌ זהות שנדחתה: `@JuggernautTrainingSystems`: Juggernaut brand channel hosts some Tuchscherer lectures (e.g. 'Auto-Regulation in Strength Training by Mike Tuchscherer') but is Chad Wesley Smith's company, not his.
-- ❌ זהות שנדחתה: ``: elitefts; guest interviews only (Table Talk #136, #197).
+- ❌ זהות שנדחתה: `UCSo2azieL7E7uzkXGvEeMSw`: elitefts; guest interviews only (Table Talk #136, #197).
 - ✅ `@ReactiveTrainingSystems` (brand_cohosted): yt-dlp: channel 'Reactive Training Systems', id UCs9S1Uqx7vYYzzQFkf5qcAg, 27,100 followers. Recent titles: 'Pawel Jurczynski: Secondary Days', 'Rethinking Knee Valgus', 'Getting more Powerlifting out of Less'. Search hits: 'Mike Tuchscherer on Autoregulation', 'Emerging Strategies With Mike Tuchscherer', 'Mike Tuchscherer - Gold medal at the 2009 World Games'. | reclassified to brand_cohosted: his own company channel; titles rarely carry his name, so every video is kept but flagged speaker_unverified
 
 **לפי פלטפורמה וסוג:**
@@ -612,6 +617,83 @@ _נוצר: 2026-12-15T00:40:53Z_
 - 17 × `metadata_only` / טרם נבדק: טרם עובד
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 1081 · קידום מוצר: 0
+
+## סבסטיאן אורב (Sebastian Oreb)
+
+> User spelling 'Orb' resolved to Sebastian Oreb (Sydney-based 'Australian Strength Coach', coach of Hafthor Bjornsson for the 501kg deadlift). Much coverage is BarBend summaries and Clean Health (his course/education partner) promotional pages; career claims (industry since 2002, former Australian powerlifting champion level) are self-reported/partner-sourced. Nutrition positions not found in reliable sources. Do not confuse with the Project 100 podcast channel (Mark Bouris) on which he guests.
+
+- ❌ זהות שנדחתה: `UCX661gJ3GJ7Z-XgmT5aOUjg`: Project 100 with Mark Bouris: third-party podcast where Oreb is a guest, not his channel
+- ❌ זהות שנדחתה: `UC27_8bjdiPj1xLfKXC4xxrg`: No Small Talk with Alex Simon: third-party channel discussing Oreb
+- ✅ `@AustralianStrengthCoach` (own): yt-dlp: channel 'Sebastian Oreb', uploader_id @AustralianStrengthCoach, id UCJR97A5CK2PQwzw359erDrA; follower count not returned by yt-dlp; sample titles: 'Stop Training to Failure. Do This Instead.', 'How I Write Programs | Exercise Selection & Order', 'Why You Plateau on Bench Press (And the Periodised Effort Method That Fixes It)'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 240 | 0 | 0 | 240 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 85 | 0 | 0 | 85 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:australian strength coach hafthor` | 2026-12-15T00:42 | partial | 40 | 19 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:sebastian oreb` | 2026-12-15T00:42 | partial | 40 | 3 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:sebastian oreb interview` | 2026-12-15T00:42 | partial | 40 | 23 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:sebastian oreb periodisation` | 2026-12-15T00:42 | partial | 40 | 0 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:sebastian oreb podcast` | 2026-12-15T00:42 | partial | 40 | 9 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:sebastian oreb training to failure` | 2026-12-15T00:42 | partial | 40 | 2 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@AustralianStrengthCoach/playlists` | 2026-12-15T00:42 | ok | 8 | 8 | 8 (yt-dlp playlist_count) | full pagination |
+| `youtube:@AustralianStrengthCoach/shorts` | 2026-12-15T00:42 | ok | 85 | 85 | 85 (yt-dlp playlist_count) | full pagination |
+| `youtube:@AustralianStrengthCoach/streams` | 2026-12-15T00:42 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @AustralianStrengthCoach: This channel does not have a streams tab
+ |
+| `youtube:@AustralianStrengthCoach/videos` | 2026-12-15T00:42 | ok | 205 | 205 | 205 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 325 × `pending` / טרם נבדק: טרם עובד
+- 8 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
+
+## ג'ורדן סאליבן (Jordan Sullivan (The Fight Dietitian))
+
+> The requested handle @thefightingdietitian was not found in any search result. The combat-sport weight-cut brand found is 'The Fight Dietitian' (TFD), Instagram @the_fightdietitian (~154K followers per a search snippet), founded by Australian registered sports dietitian Jordan Sullivan (MDietSt, RD per Sigma Nutrition). Confidence medium-high that this is the intended page. Clients per secondary sources: Volkanovski, Adesanya, Hooker, Kara-France, Riddell, Leon Edwards. UQ degrees (BExNutSc, MDiet) appeared only in a search summary without a clear URL: unverified. Commercial interests: sells courses/masterclass and co-formulated Trainade Hydration. Some search summaries used 'her' for Sullivan; videos indicate a male presenter. The '10%/8% above contracted weight entering fight week' figure was attributed to TFD in a search summary; its exact page (blog vs masterclass) is uncertain.
+
+- ❌ זהות שנדחתה: `Jackie Kaminski MS, RDN (@thefightnutritionist / The Fight Nutritionist)`: different brand name (Fight Nutritionist), US-based
+- ❌ זהות שנדחתה: `Lindsey (@femalefightnutritionist)`: different brand name
+- ❌ זהות שנדחתה: `The Fighter Diet (@the_fighter_diet)`: fitness/diet brand, not combat-sport weight cuts
+- ❌ זהות שנדחתה: `Lauren Nash (@thexfitdietitian)`: different handle, not fight-focused
+- ✅ `@JordanSullivanDietitian` (own): yt-dlp: channel 'Jordan Sullivan Dietitian', uploader_id @JordanSullivanDietitian, ~7.1K followers; videos titled 'The Fight Dietitian Reviews Jorge Masvidal's Weight Cut', 'Make Weight Without Killing Performance - Jordan Sullivan AKA The Fight Dietitian', 'Alex Volkanovski's Fight Camp Nutrition Breakdown'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 328 | 0 | 0 | 328 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 34 | 0 | 0 | 34 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 15 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 1 | 0 | 0 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:jordan sullivan combat sports nutrition` | 2026-12-15T00:45 | partial | 40 | 5 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:jordan sullivan fight dietitian interview` | 2026-12-15T00:45 | partial | 40 | 16 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:jordan sullivan fight dietitian podcast` | 2026-12-15T00:45 | partial | 40 | 6 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:jordan sullivan weight cut` | 2026-12-15T00:45 | partial | 40 | 13 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:the fight dietitian weight cut review` | 2026-12-15T00:45 | partial | 40 | 28 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@JordanSullivanDietitian/playlists` | 2026-12-15T00:45 | ok | 15 | 15 | 15 (yt-dlp playlist_count) | full pagination |
+| `youtube:@JordanSullivanDietitian/shorts` | 2026-12-15T00:45 | ok | 34 | 34 | 34 (yt-dlp playlist_count) | full pagination |
+| `youtube:@JordanSullivanDietitian/streams` | 2026-12-15T00:45 | ok | 1 | 1 | 1 (yt-dlp playlist_count) | full pagination |
+| `youtube:@JordanSullivanDietitian/videos` | 2026-12-15T00:45 | ok | 288 | 288 | 288 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 363 × `pending` / טרם נבדק: טרם עובד
+- 15 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 6
 
 ## פלטפורמות שלא נסרקו אוטומטית
 

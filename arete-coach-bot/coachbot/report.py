@@ -38,7 +38,7 @@ def coverage(con) -> str:
         if c.get("notes"):
             L.append(f"> {c['notes']}\n")
         for rej in c.get("rejected_identities", []):
-            L.append(f"- ❌ זהות שנדחתה: `{rej['handle']}`: {rej['reason']}")
+            L.append(f"- ❌ זהות שנדחתה: `{rej.get('handle') or rej.get('name') or rej.get('channel_id', '?')}`: {rej['reason']}")
         for ch in c.get("channels", []):
             L.append(f"- ✅ `{ch['handle']}` ({ch['ownership']}): {ch['evidence']}")
         L.append("\n**לפי פלטפורמה וסוג:**\n")
