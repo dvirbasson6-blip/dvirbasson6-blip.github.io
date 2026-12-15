@@ -212,10 +212,15 @@ def _he_words_raw(q: str) -> list[str]:
     return ws
 
 
+TOPIC_SECTIONS = ("רקע", "עקרונות", "אימון", "שיטות", "הקשר", "במה", "רלוונטיות", "מקורות")  # generic headings
+
+
 def _has(b: Bullet, term: str, hebrew: bool) -> bool:
+    # a topical section heading (e.g. 'הורדת משקל לקרב (weight cut)') counts as part of each of its points
+    txt = b.text if b.section.startswith(TOPIC_SECTIONS) else f"{b.section} {b.text}"
     if hebrew:  # word start (optionally after ו/ב/ל/ה/מ/ש/כ prefixes); suffixes allowed: 'אירובי' ~ 'אירובית'
-        return re.search(rf"(?:^|[^א-ת])[ובלהמשכ]{{0,2}}{re.escape(term)}", b.text) is not None
-    return re.search(rf"(?<![a-z]){re.escape(term)}", b.text.lower()) is not None
+        return re.search(rf"(?:^|[^א-ת])[ובלהמשכ]{{0,2}}{re.escape(term)}", txt) is not None
+    return re.search(rf"(?<![a-z]){re.escape(term)}", txt.lower()) is not None
 
 
 def _c_has(b: Bullet, c: dict) -> bool:
@@ -240,6 +245,8 @@ def score_bullet(b: Bullet, cs: list[dict], weights: list[float]) -> tuple[float
             n += bool(c["en"])
     if s and b.section.startswith("עקרונות"):
         s += 0.3
+    if s and re.search(r"מוצר מסחרי|קידום|promo", b.text):
+        s -= 1.0  # commercial points rank below substance
     return s, n
 
 
@@ -274,7 +281,16 @@ def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool
             core = []
             if not hits and cid in named and core_ok:
                 core = [b for b in cand if b.section.startswith(("עקרונות", "במה הוא שונה"))][:per_member]
-        position = [b for b in hits if not b.application][:per_member]
+        # a member with a whole section on the topic (e.g. 'הורדת משקל לקרב'): show that section, in its own order
+        ded = next((sec for sec in (p.sections() if p else {}) if not sec.startswith(TOPIC_SECTIONS + ("תזונה", "אימון"))
+                    and any(w and _c_has(Bullet(sec, "", []), c) for c, w in zip(cs, weights))), None) if need else None
+        if ded:
+            sec_b = [b for b in p.sections()[ded] if not b.application]
+            sec_b.sort(key=lambda b: bool(re.search(r"מוצר מסחרי|קידום", b.text)))  # stable: commercial last
+            position = sec_b[: per_member * 2]
+            hits = position + [b for b in hits if b.application]
+        else:
+            position = [b for b in hits if not b.application][:per_member]
         application = [b for b in hits if b.application][:1] if position else []
         seats.append({"id": cid, "name": c["name"], "name_he": c["name_he"],
                       "seat_he": SEATS_HE.get(c.get("seat") or (p.seat if p else ""), ""),
@@ -284,11 +300,13 @@ def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool
                       "differs": [_b(b) for b in (p.sections().get("במה הוא שונה מאחרים", []) if p else [])][:1]})
     # processed primary passages (transcripts / articles) for the same members, when they exist
     primary = []
-    if en:
-        r = search(con, q, coach_ids=asked, k=12)
+    if en and need:
+        r = search(con, q, coach_ids=asked, k=24)
         for x in r["passages"]:
             if x.get("source_type") == "profile":
                 continue
+            if need and score_bullet(Bullet("", x["text"], []), cs, weights)[1] < need:
+                continue  # same topic rule as the profiles: no hits on a context word alone
             primary.append({"coach": x["coach"], "title": x["title"], "url": _cite(x), "loc": _loc(x),
                             "attribution": x["attribution"], "text": x["text"][:600]})
     answered = [s for s in seats if s["position"]]

@@ -1042,6 +1042,103 @@
         "undulating periodization"
       ],
       "added": "coaches_circle"
+    },
+    {
+      "id": "sullivan",
+      "name": "Jordan Sullivan (The Fight Dietitian)",
+      "name_he": "ג'ורדן סאליבן",
+      "seat": "fight_nutrition",
+      "aliases": [
+        "fight dietitian",
+        "jordan sullivan",
+        "sullivan",
+        "tfd",
+        "the fight dietitian",
+        "the fighting dietitian",
+        "ג'ורדן סאליבן",
+        "סאליבן"
+      ],
+      "domain": "combat_sport_weight_cut",
+      "notes": "The requested handle @thefightingdietitian was not found in any search result. The combat-sport weight-cut brand found is 'The Fight Dietitian' (TFD), Instagram @the_fightdietitian (~154K followers per a search snippet), founded by Australian registered sports dietitian Jordan Sullivan (MDietSt, RD per Sigma Nutrition). Confidence medium-high that this is the intended page. Clients per secondary sources: Volkanovski, Adesanya, Hooker, Kara-France, Riddell, Leon Edwards. UQ degrees (BExNutSc, MDiet) appeared only in a search summary without a clear URL: unverified. Commercial interests: sells courses/masterclass and co-formulated Trainade Hydration. Some search summaries used 'her' for Sullivan; videos indicate a male presenter. The '10%/8% above contracted weight entering fight week' figure was attributed to TFD in a search summary; its exact page (blog vs masterclass) is uncertain.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@JordanSullivanDietitian",
+          "channel_id": "UCw_hnJ4zs2bP3tbRbMG4BFw",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Jordan Sullivan Dietitian', uploader_id @JordanSullivanDietitian, ~7.1K followers; videos titled 'The Fight Dietitian Reviews Jorge Masvidal's Weight Cut', 'Make Weight Without Killing Performance - Jordan Sullivan AKA The Fight Dietitian', 'Alex Volkanovski's Fight Camp Nutrition Breakdown'"
+        }
+      ],
+      "other_platforms": [
+        {
+          "platform": "instagram",
+          "handle": "@the_fightdietitian",
+          "note": "not scraped: login required"
+        },
+        {
+          "platform": "instagram",
+          "handle": "@tfd_completehuman",
+          "note": "secondary TFD account linked from website per search summary; not scraped: login required"
+        },
+        {
+          "platform": "website",
+          "handle": "https://thefightdietitian.com/",
+          "note": "TFD site; blog at /blogs/media"
+        },
+        {
+          "platform": "medium",
+          "handle": "https://jordansullivandietittian.medium.com/",
+          "note": "weight-cut safety essays"
+        },
+        {
+          "platform": "podcast",
+          "handle": "The Fight Science Podcast",
+          "note": "https://podcasts.apple.com/podcast/id1467482042"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "name": "Jackie Kaminski MS, RDN (@thefightnutritionist / The Fight Nutritionist)",
+          "reason": "different brand name (Fight Nutritionist), US-based"
+        },
+        {
+          "name": "Lindsey (@femalefightnutritionist)",
+          "reason": "different brand name"
+        },
+        {
+          "name": "The Fighter Diet (@the_fighter_diet)",
+          "reason": "fitness/diet brand, not combat-sport weight cuts"
+        },
+        {
+          "name": "Lauren Nash (@thexfitdietitian)",
+          "reason": "different handle, not fight-focused"
+        }
+      ],
+      "youtube_queries": [
+        "jordan sullivan weight cut",
+        "jordan sullivan fight dietitian interview",
+        "jordan sullivan fight dietitian podcast",
+        "jordan sullivan combat sports nutrition",
+        "the fight dietitian weight cut review"
+      ],
+      "web_seeds": [
+        "https://thefightdietitian.com/",
+        "https://thefightdietitian.com/blogs/media",
+        "https://jordansullivandietittian.medium.com/",
+        "https://sigmanutrition.com/podcast/episode487/",
+        "https://sigmanutrition.com/makingweightbook/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "weight cut",
+        "water loading",
+        "low fibre",
+        "glycogen reduction",
+        "sodium reduction",
+        "52 week fight camp"
+      ],
+      "added": "coaches_circle"
     }
   ],
   "replacement_candidates": [
@@ -1205,6 +1302,66 @@
         "at": "2026-12-15",
         "by": "Dvir (request on a call)",
         "note": "excluded from the cabinet, answers, scans and processing. Catalog rows kept in the DB, filtered out. Move back to 'coaches' to restore."
+      }
+    }
+  ],
+  "pending": [
+    {
+      "id": "reale",
+      "name": "Reid Reale",
+      "name_he": "ריד ריאלה",
+      "seat": "fight_nutrition",
+      "aliases": [
+        "reid reale",
+        "reale",
+        "dr reid reale",
+        "ריד ריאלה",
+        "ריאלה"
+      ],
+      "domain": "combat_sport_weight_making_research",
+      "notes": "Australian sports dietitian/researcher (PhD, AdvSD, APD, CISSN per LinkedIn). PhD on acute body-mass management in Australian Olympic combat sports done while at the Australian Institute of Sport (UniSC news 2017). Later head of nutrition at UFC Performance Institute Shanghai (podcast listings; titles vary: performance nutrition manager / director of nutrition). A 2025-26 NiHTEK YouTube video names him their 'Athletic Performance Director' - current role may have changed. BJJ black belt per podcast summary. Note: the 2017 IJSPP paper is a review with a decision tree, not a formal position stand; the Rapid Weight Loss Questionnaire was developed by Artioli et al., Reale used an RWL score in his 2018 survey. The 2025 ISSN position stand (Ricci et al.) and the ACSM expert consensus (Burke et al.) are complementary primary references not authored by Reale as far as results show.",
+      "channels": [],
+      "other_platforms": [
+        {
+          "platform": "linkedin",
+          "handle": "https://cn.linkedin.com/in/reidreale",
+          "note": "not scraped"
+        },
+        {
+          "platform": "instagram",
+          "handle": "unknown",
+          "note": "not identified; not scraped: login required"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "reid reale weight cut",
+        "reid reale interview",
+        "reid reale podcast",
+        "reid reale combat sports nutrition",
+        "reid reale making weight"
+      ],
+      "web_seeds": [
+        "https://www.gssiweb.org/sports-science-exchange/article/acute-weight-management-in-combat-sports-pre-weigh-in-weight-loss-post-weigh-in-recovery-and-competition-nutrition-strategies/1000",
+        "https://pubmed.ncbi.nlm.nih.gov/27347784/",
+        "https://pubmed.ncbi.nlm.nih.gov/28316263/",
+        "https://pubmed.ncbi.nlm.nih.gov/29182412/",
+        "https://www.youtube.com/watch?v=eAjLT7L3-RA",
+        "https://www.youtube.com/watch?v=vYFAH1NqIdo",
+        "https://www.youtube.com/watch?v=QcltlwXSITU"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "acute weight loss",
+        "water loading",
+        "low residue diet",
+        "glycogen depletion",
+        "rehydration",
+        "weigh-in recovery"
+      ],
+      "pending": {
+        "at": "2026-12-15",
+        "note": "researched for weight-cut coverage; awaiting Dvir's decision (call transcript ambiguous). Move to 'coaches' to activate."
       }
     }
   ]
