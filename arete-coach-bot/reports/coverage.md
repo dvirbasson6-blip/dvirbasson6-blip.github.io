@@ -1,5 +1,5 @@
 # דוח כיסוי: בוט הידע של ARETE
-_נוצר: 2026-11-25T00:08:05Z_
+_נוצר: 2026-12-15T00:38:49Z_
 
 מקרא: **אותרו**: פריטים בקטלוג (כולל כפילויות וחסומים). **מעובד**: יש תמליל או טקסט מאונדקס. **ממתין**: טרם עובד. **חסום**: הגישה נכשלה (הסיבה מופיעה בטבלה). **מטא בלבד**: יש כותרת וקישור בלבד. **חלש**: המאמן רק מוזכר, לא נכלל בתשובות.
 
@@ -10,8 +10,21 @@ _נוצר: 2026-11-25T00:08:05Z_
 | ג׳ון מדוז (John Meadows) | 3928 | 3864 | 57 | 4 | 3 | 0 | 3799 | 2 | 0 | 127 | 0 | 0 |
 | האני רמבוד (Hany Rambod) | 3431 | 2508 | 25 | 0 | 898 | 0 | 3390 | 6 | 0 | 35 | 0 | 0 |
 | כריס אצטו (Chris Aceto) | 9642 | 696 | 40 | 7 | 8899 | 0 | 9585 | 1 | 0 | 56 | 0 | 0 |
-| אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 138 | 2 | 0 | 0 | 0 | 0 |
+| אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 133 | 7 | 0 | 0 | 0 | 0 |
 | גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 0 | 550 | 1 | 0 | 8 | 0 | 0 |
+| אלן אראגון (Alan Aragon) | 117 | 0 | 83 | 1 | 33 | 0 | 117 | 0 | 0 | 0 | 0 | 0 |
+| ג'וש בראיינט (Josh Bryant) | 1136 | 1077 | 34 | 1 | 24 | 0 | 1109 | 0 | 0 | 27 | 0 | 0 |
+| צ'אד ווסלי סמית' (Chad Wesley Smith) | 1975 | 888 | 39 | 1 | 1047 | 0 | 1916 | 0 | 0 | 59 | 0 | 0 |
+| דן ג'ון (Dan John) | 3110 | 3082 | 22 | 3 | 3 | 0 | 3106 | 0 | 0 | 4 | 0 | 0 |
+| פיל דארו (Phil Daru) | 1576 | 1507 | 60 | 0 | 9 | 0 | 1565 | 0 | 0 | 11 | 0 | 0 |
+| אנדי גלפין (Andy Galpin) | 327 | 233 | 59 | 1 | 34 | 0 | 322 | 0 | 0 | 5 | 0 | 0 |
+| אריק הלמס (Eric Helms) | 1986 | 1845 | 85 | 3 | 53 | 0 | 1950 | 0 | 0 | 36 | 0 | 0 |
+| מנו הנסלמנס (Menno Henselmans) | 474 | 383 | 43 | 2 | 46 | 0 | 471 | 0 | 0 | 3 | 0 | 0 |
+| מייק ישראטל (Mike Israetel) | 4302 | 4175 | 81 | 1 | 45 | 0 | 4245 | 0 | 0 | 57 | 0 | 0 |
+| ג'ואל ג'יימיסון (Joel Jamieson) | 156 | 49 | 80 | 3 | 24 | 0 | 148 | 0 | 0 | 8 | 0 | 0 |
+| ליין נורטון (Layne Norton) | 1462 | 1330 | 55 | 0 | 77 | 0 | 1431 | 0 | 0 | 31 | 0 | 0 |
+| בראד שונפלד (Brad Schoenfeld) | 111 | 0 | 85 | 1 | 25 | 0 | 111 | 0 | 0 | 0 | 0 | 0 |
+| מייק טושרר (Mike Tuchscherer) | 1160 | 1081 | 50 | 7 | 22 | 0 | 1143 | 0 | 0 | 17 | 0 | 0 |
 
 ## ג׳ון מדוז (John Meadows)
 
@@ -143,7 +156,7 @@ _נוצר: 2026-11-25T00:08:05Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 124 | 0 | 0 | 124 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 124 | 0 | 5 | 119 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 2 | 0 | 2 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
 **בדיקות מקור אחרונות:**
@@ -161,7 +174,8 @@ _נוצר: 2026-11-25T00:08:05Z_
 | `youtube-search:Ed Coan squat technique` | 2026-11-25T00:07 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
 
 **סיבות לחוסר כיסוי:**
-- 124 × `pending` / טרם נבדק: טרם עובד
+- 119 × `pending` / טרם נבדק: טרם עובד
+- 5 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 2 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 0
@@ -207,6 +221,474 @@ _נוצר: 2026-11-25T00:08:05Z_
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 464 · קידום מוצר: 1
+
+## אלן אראגון (Alan Aragon)
+
+> Nutrition researcher/educator, editor of Alan Aragon's Research Review (AARR). No own YouTube channel confirmed: @AlanAragon and @alanaragonfitness returned 'entity not found'; ytsearch for 'Alan Aragon' returned only guest appearances (Huberman Lab, Diary Of A CEO, The Proof with Simon Hill, Dr. Gabrielle Lyon, ZOE, Mike Matthews). Frequently co-authors with Brad Schoenfeld and Eric Helms - attribute papers to all authors. 'Aragon' is a common surname (and a Spanish region): filter matches to nutrition/fitness context. 'Flexible dieting' is a generic term also used by others (e.g., IIFYM community).
+
+- ❌ זהות שנדחתה: `@hubermanlab`: Andrew Huberman's show; Aragon is a guest only ('How to Lose Fat & Gain Muscle With Nutrition | Alan Aragon')
+- ❌ זהות שנדחתה: `@TheProofWithSimonHill`: Simon Hill's show; Aragon appears as guest with Brad Schoenfeld
+- ❌ זהות שנדחתה: `@TheDiaryOfACEO`: Steven Bartlett's show; Aragon is a guest only
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 84 | 0 | 0 | 84 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Alan Aragon` | 2026-12-15T00:32 | partial | 40 | 40 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Alan Aragon body recomposition` | 2026-12-15T00:32 | partial | 40 | 9 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Alan Aragon flexible dieting` | 2026-12-15T00:32 | partial | 40 | 18 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Alan Aragon interview` | 2026-12-15T00:32 | partial | 40 | 29 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Alan Aragon podcast` | 2026-12-15T00:32 | partial | 40 | 7 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Alan Aragon protein` | 2026-12-15T00:32 | partial | 40 | 14 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+
+**סיבות לחוסר כיסוי:**
+- 84 × `pending` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 3
+
+## ג'וש בראיינט (Josh Bryant)
+
+> COMMON NAME. There is at least one unrelated MMA fighter named Josh Bryant on YouTube (e.g. 'MMA Josh Bryant vs Kennan Curry' on ACATulsa) and a 'Dan Bryant' channel that reposts his content; never match on 'josh bryant' alone without strength context (Jailhouse Strong, Metroflex, powerlifting, bench press). Surname 'Bryant' alone must not be used. His own channel uses the handle @jailhousestrong (brand name of his book co-written with Adam benShea) but is titled 'Josh Bryant'. Biographical lift numbers are self-reported via book/publisher pages.
+
+- ❌ זהות שנדחתה: `@JoshBryantstrength`: Guessed handle returned 404; does not exist.
+- ❌ זהות שנדחתה: ``: ACATulsa: 'MMA Josh Bryant vs Kennan Curry' is a different person (an MMA fighter), name collision.
+- ❌ זהות שנדחתה: ``: 'Dan Bryant' channel reposting 'Josh Bryant - Correctional Style Chain Workout'; not his channel.
+- ✅ `@jailhousestrong` (own): yt-dlp: channel 'Josh Bryant', uploader_id @jailhousestrong, id UCdn4zi8Tta1FSt0w87vCZwA (follower count not returned). Recent titles: 'Cable Walk Talls', 'Explosive Bench Press Throws with Big Al Davis at Metroflex (Circa 2011)'. Search hits: 'What is Jailhouse Strong? Co-Author Josh Bryant Explains', 'Density Training—For Size and Strength (Bench Press)', 'Training with Singles'.
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 1069 | 0 | 0 | 1069 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 27 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 16 | 0 | 0 | 16 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Josh Bryant bench press` | 2026-12-15T00:33 | partial | 40 | 7 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Josh Bryant jailhouse strong` | 2026-12-15T00:33 | partial | 40 | 5 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Josh Bryant podcast Metroflex` | 2026-12-15T00:33 | partial | 40 | 22 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Josh Bryant powerlifting interview` | 2026-12-15T00:33 | partial | 40 | 10 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Josh Bryant strength coach` | 2026-12-15T00:33 | partial | 40 | 15 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@jailhousestrong/playlists` | 2026-12-15T00:33 | ok | 27 | 27 | 27 (yt-dlp playlist_count) | full pagination |
+| `youtube:@jailhousestrong/shorts` | 2026-12-15T00:32 | ok | 16 | 16 | 16 (yt-dlp playlist_count) | full pagination |
+| `youtube:@jailhousestrong/streams` | 2026-12-15T00:33 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @jailhousestrong: This channel does not have a streams tab
+ |
+| `youtube:@jailhousestrong/videos` | 2026-12-15T00:32 | ok | 1034 | 1034 | 1034 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 1085 × `pending` / טרם נבדק: טרם עובד
+- 27 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
+
+## צ'אד ווסלי סמית' (Chad Wesley Smith)
+
+> The YouTube channel is the Juggernaut Training Systems brand channel (brand_cohosted): many videos feature other presenters and guests (e.g. Mike Tuchscherer lectures, BJJ athletes, JTS coaches), so only attribute content to Chad when he is named in the title or clearly presenting. Surname 'Smith' is extremely common: never match on 'smith' alone. 'Juggernaut' also collides with Renaissance Periodization's co-authored book and with unrelated brands. Seat set to combat_conditioning because of his JuggernautBJJ S&C work; his core expertise is powerlifting strength. No personal YouTube channel separate from the brand was found.
+
+- ❌ זהות שנדחתה: ``: Renaissance Periodization channel; hosts 'The Journey: Chad Wesley Smith' as a guest feature, not his channel.
+- ❌ זהות שנדחתה: ``: Mark Bell - Super Training Gym; guest appearances only (PowerCast).
+- ✅ `@JuggernautTrainingSystems` (brand_affiliated): yt-dlp: channel 'Juggernaut Training Systems', uploader_id @JuggernautTrainingSystems, id UCxEV58PJpZhoYN3L35_48Pg (follower count not returned). Recent titles: 'Should You Keep Lifting When You're Injured?', 'You Don't NEED The Big 3 To Get Strong'. Search hits on this channel: 'Bench Only Training w/ Chad Wesley Smith', 'How Chad Lost 50+ Pounds', 'Chad's BJJ Training Overview', 'Conditioning for BJJ'. Also hosts Mike Tuchscherer lectures. | set to brand_affiliated: many presenters, so a video counts only when his name is in the title
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 894 | 0 | 0 | 894 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 32 | 0 | 0 | 32 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 2 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Chad Wesley Smith Juggernaut` | 2026-12-15T00:33 | partial | 40 | 4 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chad Wesley Smith Juggernaut Method` | 2026-12-15T00:33 | partial | 40 | 1 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chad Wesley Smith interview` | 2026-12-15T00:33 | partial | 40 | 23 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chad Wesley Smith jiu jitsu strength conditioning` | 2026-12-15T00:33 | partial | 40 | 6 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Chad Wesley Smith podcast` | 2026-12-15T00:33 | partial | 40 | 13 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@JuggernautTrainingSystems/playlists` | 2026-12-15T00:33 | ok | 59 | 59 | 59 (yt-dlp playlist_count) | full pagination |
+| `youtube:@JuggernautTrainingSystems/shorts` | 2026-12-15T00:33 | ok | 467 | 467 | 467 (yt-dlp playlist_count) | full pagination |
+| `youtube:@JuggernautTrainingSystems/streams` | 2026-12-15T00:33 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @JuggernautTrainingSystems: This channel does not have a streams tab
+ |
+| `youtube:@JuggernautTrainingSystems/videos` | 2026-12-15T00:33 | ok | 1402 | 1402 | 1402 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 926 × `pending` / טרם נבדק: טרם עובד
+- 2 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 888 · קידום מוצר: 1
+
+## דן ג'ון (Dan John)
+
+> VERY COMMON NAME: 'Dan John' collides with musicians, other people and the bare surname 'John'; always require strength context (strength coach, Easy Strength, kettlebell, loaded carries, Pavel). Do not match on 'john' alone. Easy Strength is co-authored with Pavel Tsatsouline; attribute book ideas to both unless Dan John is speaking. His own channel handle is @DanJohnStrengthCoach (the bare @danjohn handle 404s). Note: a lot of Easy Strength material online is third-party (Lift Vault, Boostcamp, Liftosaur); his own write-ups are on Medium (@danjohn84123) and his site danjohn.net.
+
+- ❌ זהות שנדחתה: `@danjohn`: Handle returned 404; not his channel.
+- ✅ `@DanJohnStrengthCoach` (own): yt-dlp: channel 'Dan John', uploader_id @DanJohnStrengthCoach, id UCrf_X-KnNGBy75IGsPuI7AQ, 79,800 followers. Recent titles: 'What's the Minimum Exercise You Need Each Week | Dan John', 'Variety vs Repetition... | Dan John Podcast #380', 'How to Train 5–6 Days a Week Without Overtraining'.
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 2906 | 0 | 0 | 2906 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 197 | 0 | 0 | 197 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 4 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Dan John easy strength` | 2026-12-15T00:34 | partial | 40 | 2 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Dan John interview strength` | 2026-12-15T00:34 | partial | 40 | 19 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Dan John loaded carries` | 2026-12-15T00:34 | partial | 40 | 2 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Dan John podcast` | 2026-12-15T00:34 | partial | 40 | 0 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Dan John strength coach` | 2026-12-15T00:34 | partial | 40 | 5 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@DanJohnStrengthCoach/playlists` | 2026-12-15T00:34 | ok | 4 | 4 | 4 (yt-dlp playlist_count) | full pagination |
+| `youtube:@DanJohnStrengthCoach/shorts` | 2026-12-15T00:34 | ok | 197 | 197 | 197 (yt-dlp playlist_count) | full pagination |
+| `youtube:@DanJohnStrengthCoach/streams` | 2026-12-15T00:34 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @DanJohnStrengthCoach: This channel does not have a streams tab
+ |
+| `youtube:@DanJohnStrengthCoach/videos` | 2026-12-15T00:34 | ok | 2881 | 2881 | 2881 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 3103 × `pending` / טרם נבדק: טרם עובד
+- 4 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
+
+## פיל דארו (Phil Daru)
+
+> Own YouTube channel 'Phil Daru' (@PhilDaruStrong); recent 'BRUTAL Fight Camp' series is co-produced with Marek Health (collab uploads show as 'Phil Daru and Marek Health') and follows fighter 'Brutal' Bostwick, so camp-specific details apply to that athlete. Former head S&C at American Top Team; Wikipedia says he stepped down in 2020 - do not describe ATT role as current. Co-hosts Fight Strength Podcast with Macgregor McNair (statements there may be the co-host's). Much of his method is reported by third parties (Garage Strength/Dane Miller, getphysical interviews); Daru Strong Club on skool.com is user-posted lecture notes (secondary). He wrote columns on mmasucka.com (author page) and getphysical.com.
+
+- ✅ `@PhilDaruStrong` (own): yt-dlp: channel 'Phil Daru', id UCebT5m6aSB3Yd8Adn92yeDQ, uploader_id @PhilDaruStrong (follower count not returned); recent titles 'The Final Workout Before Fight Night | BRUTAL Fight Camp', 'Explosive Power & Fight Endurance Training | BRUTAL Fight Camp: 2 Weeks Out'; search hits 'Best Workout Split for Combat Sport Athletes | Condensed Conjugate', 'The Secret to Programming Strength, Speed & Conditioning'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 1046 | 0 | 0 | 1046 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 510 | 0 | 0 | 510 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 11 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Daru Strong condensed conjugate` | 2026-12-15T00:34 | partial | 40 | 5 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Phil Daru` | 2026-12-15T00:34 | partial | 40 | 3 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Phil Daru fight camp` | 2026-12-15T00:35 | partial | 40 | 3 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Phil Daru interview` | 2026-12-15T00:34 | partial | 40 | 34 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Phil Daru podcast` | 2026-12-15T00:34 | partial | 40 | 24 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Phil Daru strength training for fighters` | 2026-12-15T00:34 | partial | 40 | 0 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@PhilDaruStrong/playlists` | 2026-12-15T00:34 | ok | 11 | 11 | 11 (yt-dlp playlist_count) | full pagination |
+| `youtube:@PhilDaruStrong/shorts` | 2026-12-15T00:34 | ok | 510 | 510 | 510 (yt-dlp playlist_count) | full pagination |
+| `youtube:@PhilDaruStrong/streams` | 2026-12-15T00:34 | ok | 0 | 0 | לא ידוע | full pagination |
+| `youtube:@PhilDaruStrong/videos` | 2026-12-15T00:34 | ok | 986 | 986 | 986 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 1556 × `pending` / טרם נבדק: טרם עובד
+- 11 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 6
+
+## אנדי גלפין (Andy Galpin)
+
+> Own channel @drandygalpin ('Andy Galpin') hosts the Perform podcast, mostly interviews with guests (Ben House, Brian MacKenzie, John Rusin, Mike Roberts...) - many claims there are the guest's, attribute per speaker. His best-known long-form teaching is as a guest on Huberman Lab (6-part Guest Series + 'Essentials' cuts) on Andrew Huberman's channel (UC2D2CMWXMOVWx7giW1n3LIg), not his own; also Diary of a CEO, Tim Ferriss, Peter Attia. Affiliation differs by date: Cal State Fullerton (kinesiology prof, Center for Sport Performance) earlier; Parker University (Human Performance Center) later. UFC work is reported (team page names Brian Ortega, Tatiana Suarez) but he has little MMA-specific published method; his content is general physiology. Huberman episodes have sponsors (LMNT, Momentous etc.); 'Galpin Equation' numbers circulate mainly via third-party sites.
+
+- ❌ זהות שנדחתה: ``: channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial
+- ❌ זהות שנדחתה: ``: Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel
+- ✅ `@drandygalpin` (own): yt-dlp: channel 'Andy Galpin', id UCe3R2e3zYxWwIhMKV36Qhkw, uploader_id @drandygalpin (follower count not returned); recent titles 'The Truth About Weight Gain After a Diet | Dr. Ben House & Dr. Andy Galpin', 'Why Aerobic Efficiency Matters More Than VO2 Max | Brian MacKenzie'; search hits 'Build Muscle Size, Strength & Power With Science-Backed Programs | Perform with Dr. Andy Galpin'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 264 | 0 | 0 | 264 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 24 | 0 | 0 | 24 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 5 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Andy Galpin` | 2026-12-15T00:35 | partial | 40 | 11 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Andy Galpin Huberman` | 2026-12-15T00:35 | partial | 40 | 13 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Andy Galpin UFC fighter` | 2026-12-15T00:35 | partial | 40 | 34 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Andy Galpin interview` | 2026-12-15T00:35 | partial | 40 | 25 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Andy Galpin podcast` | 2026-12-15T00:35 | partial | 40 | 3 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Andy Galpin strength hypertrophy endurance` | 2026-12-15T00:35 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@drandygalpin/playlists` | 2026-12-15T00:35 | ok | 5 | 5 | 5 (yt-dlp playlist_count) | full pagination |
+| `youtube:@drandygalpin/shorts` | 2026-12-15T00:35 | ok | 24 | 24 | 24 (yt-dlp playlist_count) | full pagination |
+| `youtube:@drandygalpin/streams` | 2026-12-15T00:35 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @drandygalpin: This channel does not have a streams tab
+ |
+| `youtube:@drandygalpin/videos` | 2026-12-15T00:35 | ok | 204 | 204 | 204 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 288 × `pending` / טרם נבדק: טרם עובד
+- 5 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 2
+
+## אריק הלמס (Eric Helms)
+
+> No personal YouTube channel verified. Team3DMJ (@Team3DMJ) is the 3D Muscle Journey brand channel, co-hosted by several coaches (Jeff Alberts, Brad, Brian Minor, Alberto Nunez, earlier Andrea Valdez); recent uploads (e.g., 'Coach Jeff Alberts Origins', '50 Rep Bench Press Challenge') may not feature Helms at all - attribute a 3DMJ video to Helms only if he is named in title/description. Many papers co-authored with Aragon, Schoenfeld, Zourdos, Refalo, Trexler - attribute to all authors. Affiliation: Sports Performance Research Institute New Zealand (SPRINZ), AUT - not Massey. Also co-founder of MASS research review (with Stronger By Science team).
+
+- ❌ זהות שנדחתה: `@EricHelms`: Channel named 'Eric Helms' exists but has no videos tab, no description and no follower count - ownership cannot be confirmed; possibly unrelated namesake
+- ❌ זהות שנדחתה: `@3DMuscleJourney`: Handle does not resolve (HTTP 404); real brand channel is @Team3DMJ
+- ❌ זהות שנדחתה: `@witsandweights`: Third-party podcast; Helms appears as guest only
+- ✅ `@Team3DMJ` (brand_cohosted): yt-dlp: channel 'Team3DMJ', id UC8fhb7upVSZ0q-zK5snR9BA (follower count not returned); titles: '3DMJ Podcast #323: Coach Jeff Alberts Origins', '3DMJ Podcast #314: Training Modifications During a Diet', 'Volume - Low Vs. High (Pragmatic Bodybuilding & Believe Collab)'. Multi-coach brand; Helms is a co-founder/coach, not sole presenter.
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 1845 | 0 | 0 | 1845 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 37 | 0 | 0 | 37 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 36 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 15 | 0 | 0 | 15 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:3DMJ podcast Eric Helms` | 2026-12-15T00:35 | partial | 40 | 2 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Eric Helms` | 2026-12-15T00:35 | partial | 40 | 38 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Eric Helms RPE RIR` | 2026-12-15T00:35 | partial | 40 | 38 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Eric Helms contest prep` | 2026-12-15T00:35 | partial | 40 | 22 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Eric Helms interview` | 2026-12-15T00:35 | partial | 40 | 24 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Eric Helms podcast` | 2026-12-15T00:35 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@Team3DMJ/playlists` | 2026-12-15T00:35 | ok | 36 | 36 | 36 (yt-dlp playlist_count) | full pagination |
+| `youtube:@Team3DMJ/shorts` | 2026-12-15T00:35 | ok | 37 | 37 | 37 (yt-dlp playlist_count) | full pagination |
+| `youtube:@Team3DMJ/streams` | 2026-12-15T00:35 | ok | 15 | 15 | 15 (yt-dlp playlist_count) | full pagination |
+| `youtube:@Team3DMJ/videos` | 2026-12-15T00:35 | ok | 1757 | 1757 | 1757 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 1897 × `pending` / טרם נבדק: טרם עובד
+- 36 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 1845 · קידום מוצר: 6
+
+## מנו הנסלמנס (Menno Henselmans)
+
+> Own YouTube channel confirmed (@menno.henselmans). Covers both training and nutrition for natural lifters; seat set to nutrition because of his protein meta-analysis work, but most of his output is hypertrophy training. 'Bayesian Bodybuilding' is his former brand, now retired in favor of the Henselmans PT Course. Not a PhD per search results (former business consultant in statistical data analysis). Alias 'menno' is short and generic; prefer full name. Also appears on RP channel and many podcasts (Chris Williamson, Revive Stronger).
+
+- ❌ זהות שנדחתה: `@MennoHenselmans`: handle variant did not resolve; real handle is @menno.henselmans
+- ✅ `@menno.henselmans` (own): yt-dlp: channel 'Menno Henselmans', id UCmO2dykYM3nlb5BtsXxp9ZQ, uploader_id @menno.henselmans (follower count not returned); titles 'Carbs Are Massively Overrated for Muscle Growth', 'Do you really need 1 g/lb protein to build muscle? [New research]', 'Full-body training DOMINATES to build muscle'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 252 | 0 | 0 | 252 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 173 | 0 | 0 | 173 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 3 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Menno Henselmans` | 2026-12-15T00:36 | partial | 40 | 4 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Menno Henselmans interview` | 2026-12-15T00:36 | partial | 40 | 38 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Menno Henselmans podcast` | 2026-12-15T00:36 | partial | 40 | 23 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Menno Henselmans protein` | 2026-12-15T00:36 | partial | 40 | 19 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Menno Henselmans training frequency` | 2026-12-15T00:36 | partial | 40 | 7 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@menno.henselmans/playlists` | 2026-12-15T00:36 | ok | 3 | 3 | 3 (yt-dlp playlist_count) | full pagination |
+| `youtube:@menno.henselmans/shorts` | 2026-12-15T00:35 | ok | 173 | 173 | 173 (yt-dlp playlist_count) | full pagination |
+| `youtube:@menno.henselmans/streams` | 2026-12-15T00:36 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @menno.henselmans: This channel does not have a streams tab
+ |
+| `youtube:@menno.henselmans/videos` | 2026-12-15T00:35 | ok | 207 | 207 | 207 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 425 × `pending` / טרם נבדק: טרם עובד
+- 3 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 0
+
+## מייק ישראטל (Mike Israetel)
+
+> Main YouTube presence is the Renaissance Periodization brand channel (@RenaissancePeriodization): Israetel is its main face, but other RP staff also present (e.g. 'RP Webinar with Mike and James'), so treat as brand_cohosted and attribute per video. No separate personal channel was confirmed (@DrMikeIsraetel did not resolve). Name collision: 'Doctor Mike' (Mikhail Varshavski) is a different person; collab uploads show as 'Doctor Mike and Renaissance Periodization'. Many third-party podcasts host him (Diary of a CEO, Chris Williamson, Jeff Nippard). Public criticism exists (doctoral thesis, BJJ credentials; see bjjdoc) - keep claims sourced. Exact per-muscle volume landmark numbers circulate in unofficial spreadsheets; cite rpstrength.com only.
+
+- ❌ זהות שנדחתה: ``: channel name Doctor Mike (handle not checked); 'Doctor Mike' = Dr. Mikhail Varshavski, a different person; only hosts Israetel as a guest
+- ❌ זהות שנדחתה: `@DrMikeIsraetel`: handle did not resolve via yt-dlp; no personal channel confirmed
+- ✅ `@RenaissancePeriodization` (brand_cohosted): yt-dlp: channel 'Renaissance Periodization', id UCfQgsKhHjSyRLOp9mnffqVg, uploader_id @RenaissancePeriodization, ~3.9M followers; recent titles 'Can You Build Great Abs Without Ab Workouts?', 'We Tested Budget Protein Products Vs. Luxury Brands'; search hits 'Determining YOUR Hypertrophy Volume', 'Why You Should be STRENGTH TRAINING For Grappling and Brazilian Jiu-jitsu'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | short | 2201 | 0 | 0 | 2201 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 1994 | 0 | 0 | 1994 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 57 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 5 | 0 | 0 | 5 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Mike Israetel` | 2026-12-15T00:37 | partial | 40 | 28 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Israetel interview` | 2026-12-15T00:37 | partial | 40 | 30 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Israetel jiu jitsu strength training` | 2026-12-15T00:37 | partial | 40 | 31 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Israetel podcast` | 2026-12-15T00:37 | partial | 40 | 7 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Israetel volume landmarks` | 2026-12-15T00:37 | partial | 40 | 31 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Renaissance Periodization hypertrophy` | 2026-12-15T00:37 | partial | 40 | 0 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@RenaissancePeriodization/playlists` | 2026-12-15T00:36 | ok | 57 | 57 | 57 (yt-dlp playlist_count) | full pagination |
+| `youtube:@RenaissancePeriodization/shorts` | 2026-12-15T00:36 | ok | 2201 | 2201 | 2201 (yt-dlp playlist_count) | full pagination |
+| `youtube:@RenaissancePeriodization/streams` | 2026-12-15T00:36 | ok | 5 | 5 | 5 (yt-dlp playlist_count) | full pagination |
+| `youtube:@RenaissancePeriodization/videos` | 2026-12-15T00:36 | ok | 1912 | 1912 | 1912 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 4200 × `pending` / טרם נבדק: טרם עובד
+- 57 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 4175 · קידום מוצר: 8
+
+## ג'ואל ג'יימיסון (Joel Jamieson)
+
+> Main YouTube presence is the brand channel '8WeeksOut TV' (@8WOTV), not a channel under his personal name; Jamieson is its main presenter (titles like 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson'), but some videos feature athletes/guests (e.g. Bibiano Fernandes), so attribute per video. Much recent long-form material is on other people's podcasts (Peter Attia Drive, The Ready State, Joe DeFranco, Power Project, Extend), increasingly on HRV/longevity rather than MMA. He also founded Morpheus (HRV/recovery product) - product claims are his own side. A third-party elitefts article spells him 'Jamison'. A Dailymotion account joel8weeksout exists (not YouTube). Many 8weeksout.com article snippets do not show author bylines; treat site articles as brand content unless byline confirmed. No nutrition/weight-cut material of his was found.
+
+- ✅ `@8WOTV` (brand_cohosted): yt-dlp: channel '8WeeksOut TV', id UC6fcUxynYADMMg6eRjedbJA, uploader_id @8WOTV, ~8,050 followers; recent titles 'Everything You Should Know About Energy Systems | Part 2-4'; search hits 'My Favorite Conditioning Template', 'Training Explosive Power Endurance | High Resistance Intervals', 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson', 'Preparing for an MMA Title Fight • Ft. Bibiano Fernandes' | reclassified to brand_cohosted: his own company channel; titles rarely carry his name, so every video is kept but flagged speaker_unverified
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 124 | 0 | 0 | 124 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:8WeeksOut energy systems` | 2026-12-15T00:37 | partial | 40 | 6 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Joel Jamieson` | 2026-12-15T00:37 | partial | 40 | 31 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Joel Jamieson HRV` | 2026-12-15T00:37 | partial | 40 | 12 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Joel Jamieson conditioning for fighters` | 2026-12-15T00:37 | partial | 40 | 10 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Joel Jamieson interview` | 2026-12-15T00:37 | partial | 40 | 34 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Joel Jamieson podcast` | 2026-12-15T00:37 | partial | 40 | 14 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@8WOTV/playlists` | 2026-12-15T00:37 | ok | 8 | 8 | 8 (yt-dlp playlist_count) | full pagination |
+| `youtube:@8WOTV/shorts` | 2026-12-15T00:37 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @8WOTV: This channel does not have a shorts tab
+ |
+| `youtube:@8WOTV/streams` | 2026-12-15T00:37 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @8WOTV: This channel does not have a streams tab
+ |
+| `youtube:@8WOTV/videos` | 2026-12-15T00:37 | ok | 41 | 41 | 41 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 124 × `pending` / טרם נבדק: טרם עובד
+- 8 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 49 · קידום מוצר: 1
+
+## ליין נורטון (Layne Norton)
+
+> Own channel confirmed: 'Dr. Layne Norton' (@biolayne1), branded BioLayne; series include 'What the Fitness'. Content is often debunking/commentary on other influencers - treat critiques as his opinion. Also founder of Outwork Nutrition (supplement company) - commercial interest. 'Norton' is a very common surname (Edward Norton, Norton antivirus): require 'layne' or 'biolayne' in matches. 'PHAT'/'PH3' are short generic tokens - use only with 'layne'.
+
+- ❌ זהות שנדחתה: `@Solomon_Nelson`: Third-party commentary channel ('Layne Norton Just Debunked... Himself'); not Norton
+- ❌ זהות שנדחתה: `@TheDiaryOfACEO`: Steven Bartlett's show; Norton is a guest only
+- ✅ `@biolayne1` (own): yt-dlp: channel 'Dr. Layne Norton', id UCqMBA83S0TnfTlTeE5j1mgQ, 439,000 followers; recent titles: 'Road to Nationals Chasing #6 | Layne Norton PhD', 'Does Soreness Equal Muscle Growth? | Educational Video | Biolayne', 'What the Energy Drink Heart Study Really Found | What the Fitness | Biolayne'
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 1273 | 0 | 0 | 1273 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 80 | 0 | 0 | 80 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 31 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 1 | 0 | 0 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Layne Norton` | 2026-12-15T00:37 | partial | 40 | 16 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Layne Norton interview` | 2026-12-15T00:37 | partial | 40 | 28 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Layne Norton metabolic adaptation` | 2026-12-15T00:37 | partial | 40 | 18 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Layne Norton podcast` | 2026-12-15T00:37 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Layne Norton protein leucine` | 2026-12-15T00:37 | partial | 40 | 21 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Layne Norton reverse dieting` | 2026-12-15T00:37 | partial | 40 | 32 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@biolayne1/playlists` | 2026-12-15T00:37 | ok | 31 | 31 | 31 (yt-dlp playlist_count) | full pagination |
+| `youtube:@biolayne1/shorts` | 2026-12-15T00:37 | ok | 80 | 80 | 80 (yt-dlp playlist_count) | full pagination |
+| `youtube:@biolayne1/streams` | 2026-12-15T00:37 | ok | 1 | 1 | 1 (yt-dlp playlist_count) | full pagination |
+| `youtube:@biolayne1/videos` | 2026-12-15T00:37 | ok | 1218 | 1218 | 1218 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 1354 × `pending` / טרם נבדק: טרם עובד
+- 31 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 7
+
+## בראד שונפלד (Brad Schoenfeld)
+
+> Academic researcher (Lehman College, CUNY). No own YouTube channel confirmed: @BradSchoenfeld and @bradschoenfeld did not resolve, and a ytsearch for 'Dr Brad Schoenfeld' returned only guest appearances (FoundMyFitness, Stronger By Science, Layne Norton, Simon Hill). Primary sources are his peer-reviewed papers (often co-authored with Krieger, Grgic, Ogborn, Aragon) - attribute papers to all authors, not to him alone. Discloses Dymatize scientific advisory board role (JISSN 2018). Common surname: filter matches to exercise-science context.
+
+- ❌ זהות שנדחתה: `@FoundMyFitness`: Rhonda Patrick's show; Schoenfeld is a guest only
+- ❌ זהות שנדחתה: `@strongerbyscience`: Stronger By Science brand; Schoenfeld appears as guest ('ft. Dr. Brad Schoenfeld')
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 86 | 0 | 0 | 86 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Brad Schoenfeld` | 2026-12-15T00:37 | partial | 40 | 40 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Brad Schoenfeld hypertrophy volume` | 2026-12-15T00:38 | partial | 40 | 19 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Brad Schoenfeld interview` | 2026-12-15T00:37 | partial | 40 | 23 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Brad Schoenfeld podcast` | 2026-12-15T00:38 | partial | 40 | 14 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Brad Schoenfeld training to failure` | 2026-12-15T00:38 | partial | 40 | 15 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+
+**סיבות לחוסר כיסוי:**
+- 86 × `pending` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
+
+## מייק טושרר (Mike Tuchscherer)
+
+> The YouTube channel is the Reactive Training Systems company channel (brand_affiliated): it features Mike but also RTS coaches and athletes (e.g. 'Pawel Jurczynski: Secondary Days', 'More Than Just Programming: Bryce Krawczyk'); attribute only videos where Mike is named or clearly presenting. The acronym 'RTS' collides with many unrelated things (real-time strategy, etc.), so do not use it alone as an alias. Several of his lectures are also hosted on the Juggernaut Training Systems channel. Name is often misspelled (Tuchsherer, Tucherer). Official website was not surfaced by search; RTS podcast is on libsyn.
+
+- ❌ זהות שנדחתה: `@JuggernautTrainingSystems`: Juggernaut brand channel hosts some Tuchscherer lectures (e.g. 'Auto-Regulation in Strength Training by Mike Tuchscherer') but is Chad Wesley Smith's company, not his.
+- ❌ זהות שנדחתה: ``: elitefts; guest interviews only (Table Talk #136, #197).
+- ✅ `@ReactiveTrainingSystems` (brand_cohosted): yt-dlp: channel 'Reactive Training Systems', id UCs9S1Uqx7vYYzzQFkf5qcAg, 27,100 followers. Recent titles: 'Pawel Jurczynski: Secondary Days', 'Rethinking Knee Valgus', 'Getting more Powerlifting out of Less'. Search hits: 'Mike Tuchscherer on Autoregulation', 'Emerging Strategies With Mike Tuchscherer', 'Mike Tuchscherer - Gold medal at the 2009 World Games'. | reclassified to brand_cohosted: his own company channel; titles rarely carry his name, so every video is kept but flagged speaker_unverified
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 1011 | 0 | 0 | 1011 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 101 | 0 | 0 | 101 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 17 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 9 | 0 | 0 | 9 | 2026–2026 |
+
+**לפי שנה (פריטים עם תאריך ידוע):** 2026: 1
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `youtube-search:Mike Tuchscherer RTS` | 2026-12-15T00:38 | partial | 40 | 11 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Tuchscherer autoregulation RPE` | 2026-12-15T00:38 | partial | 40 | 21 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Tuchscherer interview` | 2026-12-15T00:38 | partial | 40 | 29 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Tuchscherer podcast` | 2026-12-15T00:38 | partial | 40 | 9 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:Mike Tuchscherer powerlifting programming` | 2026-12-15T00:38 | partial | 40 | 9 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@ReactiveTrainingSystems/playlists` | 2026-12-15T00:38 | ok | 17 | 17 | 17 (yt-dlp playlist_count) | full pagination |
+| `youtube:@ReactiveTrainingSystems/shorts` | 2026-12-15T00:38 | ok | 101 | 101 | 101 (yt-dlp playlist_count) | full pagination |
+| `youtube:@ReactiveTrainingSystems/streams` | 2026-12-15T00:38 | ok | 9 | 9 | 9 (yt-dlp playlist_count) | full pagination |
+| `youtube:@ReactiveTrainingSystems/videos` | 2026-12-15T00:38 | ok | 954 | 954 | 954 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 1121 × `pending` / טרם נבדק: טרם עובד
+- 17 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 1081 · קידום מוצר: 0
 
 ## פלטפורמות שלא נסרקו אוטומטית
 

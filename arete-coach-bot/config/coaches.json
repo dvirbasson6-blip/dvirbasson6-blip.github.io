@@ -892,9 +892,9 @@
           "platform": "youtube",
           "handle": "@8WOTV",
           "channel_id": "UC6fcUxynYADMMg6eRjedbJA",
-          "ownership": "brand_affiliated",
+          "ownership": "brand_cohosted",
           "verified": true,
-          "evidence": "yt-dlp: channel '8WeeksOut TV', id UC6fcUxynYADMMg6eRjedbJA, uploader_id @8WOTV, ~8,050 followers; recent titles 'Everything You Should Know About Energy Systems | Part 2-4'; search hits 'My Favorite Conditioning Template', 'Training Explosive Power Endurance | High Resistance Intervals', 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson', 'Preparing for an MMA Title Fight • Ft. Bibiano Fernandes'"
+          "evidence": "yt-dlp: channel '8WeeksOut TV', id UC6fcUxynYADMMg6eRjedbJA, uploader_id @8WOTV, ~8,050 followers; recent titles 'Everything You Should Know About Energy Systems | Part 2-4'; search hits 'My Favorite Conditioning Template', 'Training Explosive Power Endurance | High Resistance Intervals', 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson', 'Preparing for an MMA Title Fight • Ft. Bibiano Fernandes' | reclassified to brand_cohosted: his own company channel; titles rarely carry his name, so every video is kept but flagged speaker_unverified"
         }
       ],
       "rejected_identities": [],
@@ -1075,9 +1075,9 @@
           "platform": "youtube",
           "handle": "@ReactiveTrainingSystems",
           "channel_id": "UCs9S1Uqx7vYYzzQFkf5qcAg",
-          "ownership": "brand_affiliated",
+          "ownership": "brand_cohosted",
           "verified": true,
-          "evidence": "yt-dlp: channel 'Reactive Training Systems', id UCs9S1Uqx7vYYzzQFkf5qcAg, 27,100 followers. Recent titles: 'Pawel Jurczynski: Secondary Days', 'Rethinking Knee Valgus', 'Getting more Powerlifting out of Less'. Search hits: 'Mike Tuchscherer on Autoregulation', 'Emerging Strategies With Mike Tuchscherer', 'Mike Tuchscherer - Gold medal at the 2009 World Games'."
+          "evidence": "yt-dlp: channel 'Reactive Training Systems', id UCs9S1Uqx7vYYzzQFkf5qcAg, 27,100 followers. Recent titles: 'Pawel Jurczynski: Secondary Days', 'Rethinking Knee Valgus', 'Getting more Powerlifting out of Less'. Search hits: 'Mike Tuchscherer on Autoregulation', 'Emerging Strategies With Mike Tuchscherer', 'Mike Tuchscherer - Gold medal at the 2009 World Games'. | reclassified to brand_cohosted: his own company channel; titles rarely carry his name, so every video is kept but flagged speaker_unverified"
         }
       ],
       "rejected_identities": [
