@@ -108,8 +108,23 @@ def import_book(con, book: dict) -> int:
     return len(rows)
 
 
+def purge_removed(con) -> int:
+    """Drop index rows of books Dvir removed from the library (Drive files are untouched)."""
+    n = 0
+    for b in manifest().get("removed", []):
+        for (iid,) in con.execute("SELECT id FROM items WHERE platform='library' AND platform_id=?", (b["drive_id"],)).fetchall():
+            ids = [r[0] for r in con.execute("SELECT id FROM chunks WHERE item_id=?", (iid,))]
+            con.executemany("DELETE FROM chunks_fts WHERE chunk_id=?", [(i,) for i in ids])
+            con.execute("DELETE FROM chunks WHERE item_id=?", (iid,))
+            con.execute("DELETE FROM items_fts WHERE item_id=?", (iid,))
+            con.execute("DELETE FROM items WHERE id=?", (iid,))
+            n += 1
+    con.commit()
+    return n
+
+
 def import_all(con) -> dict:
-    out = {}
+    out = {"_purged_removed_books": purge_removed(con)}
     for b in manifest()["books"]:
         if not (LIB / b["file"]).exists():
             out[b["id"]] = "missing file (download it from Drive into data/library/)"
