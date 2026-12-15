@@ -592,77 +592,6 @@
       "added": "coaches_circle"
     },
     {
-      "id": "galpin",
-      "name": "Andy Galpin",
-      "name_he": "אנדי גלפין",
-      "seat": "evidence",
-      "aliases": [
-        "andrew galpin",
-        "andrew j galpin",
-        "andy galpin",
-        "dr andy galpin",
-        "galpin",
-        "galpin equation",
-        "perform podcast",
-        "perform with dr andy galpin",
-        "אנדי גלפין",
-        "גלפין"
-      ],
-      "domain": "exercise_physiology",
-      "notes": "Own channel @drandygalpin ('Andy Galpin') hosts the Perform podcast, mostly interviews with guests (Ben House, Brian MacKenzie, John Rusin, Mike Roberts...) - many claims there are the guest's, attribute per speaker. His best-known long-form teaching is as a guest on Huberman Lab (6-part Guest Series + 'Essentials' cuts) on Andrew Huberman's channel (UC2D2CMWXMOVWx7giW1n3LIg), not his own; also Diary of a CEO, Tim Ferriss, Peter Attia. Affiliation differs by date: Cal State Fullerton (kinesiology prof, Center for Sport Performance) earlier; Parker University (Human Performance Center) later. UFC work is reported (team page names Brian Ortega, Tatiana Suarez) but he has little MMA-specific published method; his content is general physiology. Huberman episodes have sponsors (LMNT, Momentous etc.); 'Galpin Equation' numbers circulate mainly via third-party sites.",
-      "channels": [
-        {
-          "platform": "youtube",
-          "handle": "@drandygalpin",
-          "channel_id": "UCe3R2e3zYxWwIhMKV36Qhkw",
-          "ownership": "own",
-          "verified": true,
-          "evidence": "yt-dlp: channel 'Andy Galpin', id UCe3R2e3zYxWwIhMKV36Qhkw, uploader_id @drandygalpin (follower count not returned); recent titles 'The Truth About Weight Gain After a Diet | Dr. Ben House & Dr. Andy Galpin', 'Why Aerobic Efficiency Matters More Than VO2 Max | Brian MacKenzie'; search hits 'Build Muscle Size, Strength & Power With Science-Backed Programs | Perform with Dr. Andy Galpin'"
-        }
-      ],
-      "rejected_identities": [
-        {
-          "platform": "youtube",
-          "handle": "",
-          "channel_id": "UCCY7VrOEmHlD7D1DPkLkuWQ",
-          "reason": "channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial"
-        },
-        {
-          "platform": "youtube",
-          "handle": "",
-          "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
-          "reason": "Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel"
-        }
-      ],
-      "youtube_queries": [
-        "Andy Galpin",
-        "Andy Galpin interview",
-        "Andy Galpin podcast",
-        "Andy Galpin Huberman",
-        "Andy Galpin strength hypertrophy endurance",
-        "Andy Galpin UFC fighter"
-      ],
-      "web_seeds": [
-        "https://www.parker.edu/research-at-parker/research-staff/andy-galpin/",
-        "https://hhd.fullerton.edu/knes/faculty-staff/fulltime-faculty/andy-galpin.html",
-        "https://andy-galpin.squarespace.com/about-us",
-        "https://andy-galpin.squarespace.com/our-team",
-        "https://podcasts.apple.com/us/podcast/id1725022545",
-        "https://www.hubermanlab.com/episode/dr-andy-galpin-how-to-assess-improve-all-aspects-of-your-fitness",
-        "https://www.hubermanlab.com/episode/dr-andy-galpin-optimal-nutrition-and-supplementation-for-fitness"
-      ],
-      "feeds": [],
-      "method_terms": [
-        "nine adaptations",
-        "3 to 5 approach",
-        "galpin equation",
-        "speed and power",
-        "vo2 max",
-        "hydration"
-      ],
-      "added": "coaches_circle"
-    },
-    {
       "id": "helms",
       "name": "Eric Helms",
       "name_he": "אריק הלמס",
@@ -1044,50 +973,6 @@
       "added": "coaches_circle"
     },
     {
-      "id": "lilley",
-      "name": "Thomas Lilley",
-      "name_he": "תומאס לילי",
-      "seat": "strength",
-      "aliases": [
-        "thomas lilley",
-        "lilley",
-        "zero weakness",
-        "zerow",
-        "תומאס לילי",
-        "לילי"
-      ],
-      "domain": "strength_powerlifting",
-      "notes": "Added 2026-12-15 at Dvir's request (coach of Colton Engelbrecht), on his condition 'if there's not enough data on him, don't put him in'. Coach identity confirmed via British Strength Radio ep. 77 'Coaching Colton Engelbrecht' and the ZeroW interview video. Profile built from 2 primary transcripts only.",
-      "channels": [
-        {
-          "platform": "youtube",
-          "handle": "@Zero_Weakness",
-          "channel_id": "UCgaGCV0r_Jy5dohEawBTY7g",
-          "ownership": "brand_cohosted",
-          "verified": true,
-          "evidence": "yt-dlp: channel 'ZeroW', ~384 videos; series 'Thomas' Solo Sessions' (Lilley alone) plus interviews and other ZeroW coaches (e.g. Deklan McMichael), so speaker is unverified per video"
-        }
-      ],
-      "rejected_identities": [],
-      "youtube_queries": [
-        "thomas lilley powerlifting",
-        "thomas lilley podcast",
-        "thomas lilley colton engelbrecht"
-      ],
-      "web_seeds": [
-        "https://britishstrengthmagazine.libsyn.com/episode-77-with-thomas-lilley-coaching-colton-engelbrecht",
-        "https://reactivetrainingsystems.libsyn.com/thomas-lilley-techniques-strategies"
-      ],
-      "feeds": [],
-      "method_terms": [
-        "strength is an expression",
-        "peaking",
-        "variation",
-        "frequency"
-      ],
-      "added": "coaches_circle"
-    },
-    {
       "id": "sullivan",
       "name": "Jordan Sullivan (The Fight Dietitian)",
       "name_he": "ג'ורדן סאליבן",
@@ -1363,6 +1248,123 @@
         "by": "Dvir (request on a call)",
         "note": "excluded from the cabinet, answers, scans and processing. Catalog rows kept in the DB, filtered out. Move back to 'coaches' to restore."
       }
+    },
+    {
+      "id": "galpin",
+      "name": "Andy Galpin",
+      "name_he": "אנדי גלפין",
+      "seat": "evidence",
+      "aliases": [
+        "andrew galpin",
+        "andrew j galpin",
+        "andy galpin",
+        "dr andy galpin",
+        "galpin",
+        "galpin equation",
+        "perform podcast",
+        "perform with dr andy galpin",
+        "אנדי גלפין",
+        "גלפין"
+      ],
+      "domain": "exercise_physiology",
+      "notes": "Own channel @drandygalpin ('Andy Galpin') hosts the Perform podcast, mostly interviews with guests (Ben House, Brian MacKenzie, John Rusin, Mike Roberts...) - many claims there are the guest's, attribute per speaker. His best-known long-form teaching is as a guest on Huberman Lab (6-part Guest Series + 'Essentials' cuts) on Andrew Huberman's channel (UC2D2CMWXMOVWx7giW1n3LIg), not his own; also Diary of a CEO, Tim Ferriss, Peter Attia. Affiliation differs by date: Cal State Fullerton (kinesiology prof, Center for Sport Performance) earlier; Parker University (Human Performance Center) later. UFC work is reported (team page names Brian Ortega, Tatiana Suarez) but he has little MMA-specific published method; his content is general physiology. Huberman episodes have sponsors (LMNT, Momentous etc.); 'Galpin Equation' numbers circulate mainly via third-party sites.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@drandygalpin",
+          "channel_id": "UCe3R2e3zYxWwIhMKV36Qhkw",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Andy Galpin', id UCe3R2e3zYxWwIhMKV36Qhkw, uploader_id @drandygalpin (follower count not returned); recent titles 'The Truth About Weight Gain After a Diet | Dr. Ben House & Dr. Andy Galpin', 'Why Aerobic Efficiency Matters More Than VO2 Max | Brian MacKenzie'; search hits 'Build Muscle Size, Strength & Power With Science-Backed Programs | Perform with Dr. Andy Galpin'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCCY7VrOEmHlD7D1DPkLkuWQ",
+          "reason": "channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial"
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+          "reason": "Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel"
+        }
+      ],
+      "youtube_queries": [
+        "Andy Galpin",
+        "Andy Galpin interview",
+        "Andy Galpin podcast",
+        "Andy Galpin Huberman",
+        "Andy Galpin strength hypertrophy endurance",
+        "Andy Galpin UFC fighter"
+      ],
+      "web_seeds": [
+        "https://www.parker.edu/research-at-parker/research-staff/andy-galpin/",
+        "https://hhd.fullerton.edu/knes/faculty-staff/fulltime-faculty/andy-galpin.html",
+        "https://andy-galpin.squarespace.com/about-us",
+        "https://andy-galpin.squarespace.com/our-team",
+        "https://podcasts.apple.com/us/podcast/id1725022545",
+        "https://www.hubermanlab.com/episode/dr-andy-galpin-how-to-assess-improve-all-aspects-of-your-fitness",
+        "https://www.hubermanlab.com/episode/dr-andy-galpin-optimal-nutrition-and-supplementation-for-fitness"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "nine adaptations",
+        "3 to 5 approach",
+        "galpin equation",
+        "speed and power",
+        "vo2 max",
+        "hydration"
+      ],
+      "added": "coaches_circle",
+      "removed": "Dvir, 2026-12-15: keep out of the circle"
+    },
+    {
+      "id": "lilley",
+      "name": "Thomas Lilley",
+      "name_he": "תומאס לילי",
+      "seat": "strength",
+      "aliases": [
+        "thomas lilley",
+        "lilley",
+        "zero weakness",
+        "zerow",
+        "תומאס לילי",
+        "לילי"
+      ],
+      "domain": "strength_powerlifting",
+      "notes": "Added 2026-12-15 at Dvir's request (coach of Colton Engelbrecht), on his condition 'if there's not enough data on him, don't put him in'. Coach identity confirmed via British Strength Radio ep. 77 'Coaching Colton Engelbrecht' and the ZeroW interview video. Profile built from 2 primary transcripts only.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@Zero_Weakness",
+          "channel_id": "UCgaGCV0r_Jy5dohEawBTY7g",
+          "ownership": "brand_cohosted",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'ZeroW', ~384 videos; series 'Thomas' Solo Sessions' (Lilley alone) plus interviews and other ZeroW coaches (e.g. Deklan McMichael), so speaker is unverified per video"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "thomas lilley powerlifting",
+        "thomas lilley podcast",
+        "thomas lilley colton engelbrecht"
+      ],
+      "web_seeds": [
+        "https://britishstrengthmagazine.libsyn.com/episode-77-with-thomas-lilley-coaching-colton-engelbrecht",
+        "https://reactivetrainingsystems.libsyn.com/thomas-lilley-techniques-strategies"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "strength is an expression",
+        "peaking",
+        "variation",
+        "frequency"
+      ],
+      "added": "coaches_circle",
+      "removed": "Dvir, 2026-12-15: keep out of the circle"
     }
   ],
   "pending": [

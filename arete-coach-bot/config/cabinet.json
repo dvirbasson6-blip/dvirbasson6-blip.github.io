@@ -7,8 +7,7 @@
       "members": [
         "nuckols",
         "schoenfeld",
-        "helms",
-        "galpin"
+        "helms"
       ]
     },
     {
@@ -20,8 +19,7 @@
         "tuchscherer",
         "danjohn",
         "bryant",
-        "oreb",
-        "lilley"
+        "oreb"
       ]
     },
     {
@@ -61,9 +59,6 @@
     ],
     "henselmans": [
       "research"
-    ],
-    "galpin": [
-      "combat"
     ],
     "sullivan": [
       "combat"
