@@ -271,6 +271,852 @@
         "strength"
       ],
       "seat": "evidence"
+    },
+    {
+      "id": "aragon",
+      "name": "Alan Aragon",
+      "name_he": "אלן אראגון",
+      "seat": "nutrition",
+      "aliases": [
+        "aarr",
+        "alan a aragon",
+        "alan aragon",
+        "alan aragon's research review",
+        "aragon",
+        "flexible dieting",
+        "girth control",
+        "אלן אראגון",
+        "אראגון"
+      ],
+      "domain": "sports_nutrition",
+      "notes": "Nutrition researcher/educator, editor of Alan Aragon's Research Review (AARR). No own YouTube channel confirmed: @AlanAragon and @alanaragonfitness returned 'entity not found'; ytsearch for 'Alan Aragon' returned only guest appearances (Huberman Lab, Diary Of A CEO, The Proof with Simon Hill, Dr. Gabrielle Lyon, ZOE, Mike Matthews). Frequently co-authors with Brad Schoenfeld and Eric Helms - attribute papers to all authors. 'Aragon' is a common surname (and a Spanish region): filter matches to nutrition/fitness context. 'Flexible dieting' is a generic term also used by others (e.g., IIFYM community).",
+      "channels": [],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@hubermanlab",
+          "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+          "reason": "Andrew Huberman's show; Aragon is a guest only ('How to Lose Fat & Gain Muscle With Nutrition | Alan Aragon')"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@TheProofWithSimonHill",
+          "channel_id": "UChRSPNKMRhZxBmbivC8L_FA",
+          "reason": "Simon Hill's show; Aragon appears as guest with Brad Schoenfeld"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@TheDiaryOfACEO",
+          "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
+          "reason": "Steven Bartlett's show; Aragon is a guest only"
+        }
+      ],
+      "youtube_queries": [
+        "Alan Aragon",
+        "Alan Aragon interview",
+        "Alan Aragon podcast",
+        "Alan Aragon protein",
+        "Alan Aragon flexible dieting",
+        "Alan Aragon body recomposition"
+      ],
+      "web_seeds": [
+        "https://alanaragon.com/about/",
+        "https://alanaragon.com/aarr-index/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3577439",
+        "https://www.penguin.com.au/books/flexible-dieting-9781628601374"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "flexible dieting",
+        "nutrient timing",
+        "anabolic window",
+        "protein distribution",
+        "body recomposition",
+        "caloric deficit"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "bryant",
+      "name": "Josh Bryant",
+      "name_he": "ג'וש בראיינט",
+      "seat": "strength",
+      "aliases": [
+        "built to the hilt",
+        "jailhouse strong",
+        "jailhousestrong",
+        "josh bryant",
+        "metroflex powerbuilding",
+        "tactical strongman",
+        "בראיינט",
+        "ג'וש בראיינט"
+      ],
+      "domain": "powerlifting_strongman_tactical_strength",
+      "notes": "COMMON NAME. There is at least one unrelated MMA fighter named Josh Bryant on YouTube (e.g. 'MMA Josh Bryant vs Kennan Curry' on ACATulsa) and a 'Dan Bryant' channel that reposts his content; never match on 'josh bryant' alone without strength context (Jailhouse Strong, Metroflex, powerlifting, bench press). Surname 'Bryant' alone must not be used. His own channel uses the handle @jailhousestrong (brand name of his book co-written with Adam benShea) but is titled 'Josh Bryant'. Biographical lift numbers are self-reported via book/publisher pages.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@jailhousestrong",
+          "channel_id": "UCdn4zi8Tta1FSt0w87vCZwA",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Josh Bryant', uploader_id @jailhousestrong, id UCdn4zi8Tta1FSt0w87vCZwA (follower count not returned). Recent titles: 'Cable Walk Talls', 'Explosive Bench Press Throws with Big Al Davis at Metroflex (Circa 2011)'. Search hits: 'What is Jailhouse Strong? Co-Author Josh Bryant Explains', 'Density Training—For Size and Strength (Bench Press)', 'Training with Singles'."
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@JoshBryantstrength",
+          "channel_id": "",
+          "reason": "Guessed handle returned 404; does not exist."
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCv3DAnkUFk5GN4Bd1GjKqUQ",
+          "reason": "ACATulsa: 'MMA Josh Bryant vs Kennan Curry' is a different person (an MMA fighter), name collision."
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCFTgaZ7Y3N1jruNfqFCeHmg",
+          "reason": "'Dan Bryant' channel reposting 'Josh Bryant - Correctional Style Chain Workout'; not his channel."
+        }
+      ],
+      "youtube_queries": [
+        "Josh Bryant strength coach",
+        "Josh Bryant jailhouse strong",
+        "Josh Bryant powerlifting interview",
+        "Josh Bryant podcast Metroflex",
+        "Josh Bryant bench press"
+      ],
+      "web_seeds": [
+        "https://www.elitefts.com/author/josh-bryant",
+        "https://elitefts.com/products/bench-press-the-science-ebook",
+        "https://elitefts.com/products/metroflex-gym-powerbuilding-basics-ebook",
+        "https://linkedin.com/in/joshstrength"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "jailhouse strong",
+        "density training",
+        "compensatory acceleration",
+        "rest-pause",
+        "tactical strongman",
+        "powerbuilding"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "cwsmith",
+      "name": "Chad Wesley Smith",
+      "name_he": "צ'אד ווסלי סמית'",
+      "seat": "strength",
+      "aliases": [
+        "chad wesley smith",
+        "jtsstrength",
+        "juggernaut method",
+        "juggernaut training systems",
+        "juggernautbjj",
+        "scientific principles of strength training",
+        "wesley smith",
+        "סמית'",
+        "צ'אד ווסלי סמית'"
+      ],
+      "domain": "powerlifting_and_bjj_strength_conditioning",
+      "notes": "The YouTube channel is the Juggernaut Training Systems brand channel (brand_cohosted): many videos feature other presenters and guests (e.g. Mike Tuchscherer lectures, BJJ athletes, JTS coaches), so only attribute content to Chad when he is named in the title or clearly presenting. Surname 'Smith' is extremely common: never match on 'smith' alone. 'Juggernaut' also collides with Renaissance Periodization's co-authored book and with unrelated brands. Seat set to combat_conditioning because of his JuggernautBJJ S&C work; his core expertise is powerlifting strength. No personal YouTube channel separate from the brand was found.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@JuggernautTrainingSystems",
+          "channel_id": "UCxEV58PJpZhoYN3L35_48Pg",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Juggernaut Training Systems', uploader_id @JuggernautTrainingSystems, id UCxEV58PJpZhoYN3L35_48Pg (follower count not returned). Recent titles: 'Should You Keep Lifting When You're Injured?', 'You Don't NEED The Big 3 To Get Strong'. Search hits on this channel: 'Bench Only Training w/ Chad Wesley Smith', 'How Chad Lost 50+ Pounds', 'Chad's BJJ Training Overview', 'Conditioning for BJJ'. Also hosts Mike Tuchscherer lectures. | set to brand_affiliated: many presenters, so a video counts only when his name is in the title"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "reason": "Renaissance Periodization channel; hosts 'The Journey: Chad Wesley Smith' as a guest feature, not his channel."
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCLPy6BEgH1fD3DOgwX-x_Hg",
+          "reason": "Mark Bell - Super Training Gym; guest appearances only (PowerCast)."
+        }
+      ],
+      "youtube_queries": [
+        "Chad Wesley Smith Juggernaut",
+        "Chad Wesley Smith interview",
+        "Chad Wesley Smith podcast",
+        "Chad Wesley Smith jiu jitsu strength conditioning",
+        "Chad Wesley Smith Juggernaut Method"
+      ],
+      "web_seeds": [
+        "https://www.jtsstrength.com/tag/chad/",
+        "https://barbend.com/experts/chad-wesley-smith/",
+        "https://www.jtsstrength.com/category/sports-training",
+        "https://cdn.jtsstrength.com/wp-content/uploads/2018/12/15083244/Scientific-Principles-Preview.pdf"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "juggernaut method",
+        "specificity",
+        "overload",
+        "fatigue management",
+        "stimulus recovery adaptation",
+        "wave periodization"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "danjohn",
+      "name": "Dan John",
+      "name_he": "דן ג'ון",
+      "seat": "strength",
+      "aliases": [
+        "dan john",
+        "daniel john",
+        "danjohn.net",
+        "easy strength",
+        "even easier strength",
+        "loaded carries",
+        "park bench bus bench",
+        "ג'ון",
+        "דן ג'ון"
+      ],
+      "domain": "simple_strength_for_athletes",
+      "notes": "VERY COMMON NAME: 'Dan John' collides with musicians, other people and the bare surname 'John'; always require strength context (strength coach, Easy Strength, kettlebell, loaded carries, Pavel). Do not match on 'john' alone. Easy Strength is co-authored with Pavel Tsatsouline; attribute book ideas to both unless Dan John is speaking. His own channel handle is @DanJohnStrengthCoach (the bare @danjohn handle 404s). Note: a lot of Easy Strength material online is third-party (Lift Vault, Boostcamp, Liftosaur); his own write-ups are on Medium (@danjohn84123) and his site danjohn.net.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@DanJohnStrengthCoach",
+          "channel_id": "UCrf_X-KnNGBy75IGsPuI7AQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Dan John', uploader_id @DanJohnStrengthCoach, id UCrf_X-KnNGBy75IGsPuI7AQ, 79,800 followers. Recent titles: 'What's the Minimum Exercise You Need Each Week | Dan John', 'Variety vs Repetition... | Dan John Podcast #380', 'How to Train 5–6 Days a Week Without Overtraining'."
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@danjohn",
+          "channel_id": "",
+          "reason": "Handle returned 404; not his channel."
+        }
+      ],
+      "youtube_queries": [
+        "Dan John strength coach",
+        "Dan John interview strength",
+        "Dan John podcast",
+        "Dan John easy strength",
+        "Dan John loaded carries"
+      ],
+      "web_seeds": [
+        "https://medium.com/@danjohn84123/even-easier-strength-d7fc672eb9d",
+        "https://dragondoor.com/store/bio_dan_john",
+        "https://breakingmuscle.com/author/dan-john/",
+        "https://nsca.com/author/bio/6402/0"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "easy strength",
+        "loaded carries",
+        "fundamental human movements",
+        "park bench bus bench",
+        "quadrants",
+        "armor building complex"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "daru",
+      "name": "Phil Daru",
+      "name_he": "פיל דארו",
+      "seat": "combat_conditioning",
+      "aliases": [
+        "daru",
+        "daru strong",
+        "daru strong club",
+        "darustrong",
+        "fight strength podcast",
+        "phil daru",
+        "דארו",
+        "פיל דארו"
+      ],
+      "domain": "combat_strength_power",
+      "notes": "Own YouTube channel 'Phil Daru' (@PhilDaruStrong); recent 'BRUTAL Fight Camp' series is co-produced with Marek Health (collab uploads show as 'Phil Daru and Marek Health') and follows fighter 'Brutal' Bostwick, so camp-specific details apply to that athlete. Former head S&C at American Top Team; Wikipedia says he stepped down in 2020 - do not describe ATT role as current. Co-hosts Fight Strength Podcast with Macgregor McNair (statements there may be the co-host's). Much of his method is reported by third parties (Garage Strength/Dane Miller, getphysical interviews); Daru Strong Club on skool.com is user-posted lecture notes (secondary). He wrote columns on mmasucka.com (author page) and getphysical.com.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@PhilDaruStrong",
+          "channel_id": "UCebT5m6aSB3Yd8Adn92yeDQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Phil Daru', id UCebT5m6aSB3Yd8Adn92yeDQ, uploader_id @PhilDaruStrong (follower count not returned); recent titles 'The Final Workout Before Fight Night | BRUTAL Fight Camp', 'Explosive Power & Fight Endurance Training | BRUTAL Fight Camp: 2 Weeks Out'; search hits 'Best Workout Split for Combat Sport Athletes | Condensed Conjugate', 'The Secret to Programming Strength, Speed & Conditioning'"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "Phil Daru",
+        "Phil Daru interview",
+        "Phil Daru podcast",
+        "Phil Daru strength training for fighters",
+        "Daru Strong condensed conjugate",
+        "Phil Daru fight camp"
+      ],
+      "web_seeds": [
+        "https://getphysical.com/phil-daru",
+        "https://getphysical.com/blog/out-of-camp-strength-training-for-mma",
+        "https://www.getphysical.com/blog/developing-stronger-fighters-with-coach-phil-daru",
+        "https://mmasucka.com/about/authors/phildaru/",
+        "https://www.garagestrength.com/blogs/news/training-with-phil-daru",
+        "https://podcasts.apple.com/bb/podcast/fight-strength-podcast/id1247212441",
+        "https://www.skool.com/darustrong/lecture-2-notes"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "condensed conjugate",
+        "concurrent training",
+        "dynamic effort",
+        "max effort",
+        "functional overreaching",
+        "joint integrity"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "galpin",
+      "name": "Andy Galpin",
+      "name_he": "אנדי גלפין",
+      "seat": "evidence",
+      "aliases": [
+        "andrew galpin",
+        "andrew j galpin",
+        "andy galpin",
+        "dr andy galpin",
+        "galpin",
+        "galpin equation",
+        "perform podcast",
+        "perform with dr andy galpin",
+        "אנדי גלפין",
+        "גלפין"
+      ],
+      "domain": "exercise_physiology",
+      "notes": "Own channel @drandygalpin ('Andy Galpin') hosts the Perform podcast, mostly interviews with guests (Ben House, Brian MacKenzie, John Rusin, Mike Roberts...) - many claims there are the guest's, attribute per speaker. His best-known long-form teaching is as a guest on Huberman Lab (6-part Guest Series + 'Essentials' cuts) on Andrew Huberman's channel (UC2D2CMWXMOVWx7giW1n3LIg), not his own; also Diary of a CEO, Tim Ferriss, Peter Attia. Affiliation differs by date: Cal State Fullerton (kinesiology prof, Center for Sport Performance) earlier; Parker University (Human Performance Center) later. UFC work is reported (team page names Brian Ortega, Tatiana Suarez) but he has little MMA-specific published method; his content is general physiology. Huberman episodes have sponsors (LMNT, Momentous etc.); 'Galpin Equation' numbers circulate mainly via third-party sites.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@drandygalpin",
+          "channel_id": "UCe3R2e3zYxWwIhMKV36Qhkw",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Andy Galpin', id UCe3R2e3zYxWwIhMKV36Qhkw, uploader_id @drandygalpin (follower count not returned); recent titles 'The Truth About Weight Gain After a Diet | Dr. Ben House & Dr. Andy Galpin', 'Why Aerobic Efficiency Matters More Than VO2 Max | Brian MacKenzie'; search hits 'Build Muscle Size, Strength & Power With Science-Backed Programs | Perform with Dr. Andy Galpin'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCCY7VrOEmHlD7D1DPkLkuWQ",
+          "reason": "channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial"
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+          "reason": "Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel"
+        }
+      ],
+      "youtube_queries": [
+        "Andy Galpin",
+        "Andy Galpin interview",
+        "Andy Galpin podcast",
+        "Andy Galpin Huberman",
+        "Andy Galpin strength hypertrophy endurance",
+        "Andy Galpin UFC fighter"
+      ],
+      "web_seeds": [
+        "https://www.parker.edu/research-at-parker/research-staff/andy-galpin/",
+        "https://hhd.fullerton.edu/knes/faculty-staff/fulltime-faculty/andy-galpin.html",
+        "https://andy-galpin.squarespace.com/about-us",
+        "https://andy-galpin.squarespace.com/our-team",
+        "https://podcasts.apple.com/us/podcast/id1725022545",
+        "https://www.hubermanlab.com/episode/dr-andy-galpin-how-to-assess-improve-all-aspects-of-your-fitness",
+        "https://www.hubermanlab.com/episode/dr-andy-galpin-optimal-nutrition-and-supplementation-for-fitness"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "nine adaptations",
+        "3 to 5 approach",
+        "galpin equation",
+        "speed and power",
+        "vo2 max",
+        "hydration"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "helms",
+      "name": "Eric Helms",
+      "name_he": "אריק הלמס",
+      "seat": "contest_prep",
+      "aliases": [
+        "3d muscle journey",
+        "3dmj",
+        "dr eric helms",
+        "eric helms",
+        "eric r helms",
+        "eric russell helms",
+        "helms",
+        "muscle and strength pyramid",
+        "muscle and strength pyramids",
+        "team3dmj",
+        "אריק הלמס",
+        "הלמס"
+      ],
+      "domain": "natural_physique_contest_prep",
+      "notes": "No personal YouTube channel verified. Team3DMJ (@Team3DMJ) is the 3D Muscle Journey brand channel, co-hosted by several coaches (Jeff Alberts, Brad, Brian Minor, Alberto Nunez, earlier Andrea Valdez); recent uploads (e.g., 'Coach Jeff Alberts Origins', '50 Rep Bench Press Challenge') may not feature Helms at all - attribute a 3DMJ video to Helms only if he is named in title/description. Many papers co-authored with Aragon, Schoenfeld, Zourdos, Refalo, Trexler - attribute to all authors. Affiliation: Sports Performance Research Institute New Zealand (SPRINZ), AUT - not Massey. Also co-founder of MASS research review (with Stronger By Science team).",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@Team3DMJ",
+          "channel_id": "UC8fhb7upVSZ0q-zK5snR9BA",
+          "ownership": "brand_cohosted",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Team3DMJ', id UC8fhb7upVSZ0q-zK5snR9BA (follower count not returned); titles: '3DMJ Podcast #323: Coach Jeff Alberts Origins', '3DMJ Podcast #314: Training Modifications During a Diet', 'Volume - Low Vs. High (Pragmatic Bodybuilding & Believe Collab)'. Multi-coach brand; Helms is a co-founder/coach, not sole presenter."
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@EricHelms",
+          "channel_id": "UC3DsuCIXx6Duyjd0pU6PpBA",
+          "reason": "Channel named 'Eric Helms' exists but has no videos tab, no description and no follower count - ownership cannot be confirmed; possibly unrelated namesake"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@3DMuscleJourney",
+          "channel_id": "",
+          "reason": "Handle does not resolve (HTTP 404); real brand channel is @Team3DMJ"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@witsandweights",
+          "channel_id": "UCg0hR4uyFtVNhBRHvD8LrtA",
+          "reason": "Third-party podcast; Helms appears as guest only"
+        }
+      ],
+      "youtube_queries": [
+        "Eric Helms",
+        "Eric Helms interview",
+        "Eric Helms podcast",
+        "Eric Helms contest prep",
+        "Eric Helms RPE RIR",
+        "3DMJ podcast Eric Helms"
+      ],
+      "web_seeds": [
+        "https://barbend.com/experts/dr-eric-helms/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4033492",
+        "https://pubmed.ncbi.nlm.nih.gov/24092765/",
+        "https://ro.ecu.edu.au/ecuworkspost2013/1869",
+        "https://openrepository.aut.ac.nz/items/92cefeac-7c32-44f1-bfbc-f48f4a5dd8cf/full",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052702",
+        "https://podcasts.apple.com/us/podcast/id1115048476"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "natural bodybuilding",
+        "contest preparation",
+        "rpe",
+        "reps in reserve",
+        "rate of weight loss",
+        "muscle and strength pyramid"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "henselmans",
+      "name": "Menno Henselmans",
+      "name_he": "מנו הנסלמנס",
+      "seat": "hypertrophy",
+      "aliases": [
+        "bayesian bodybuilding",
+        "henselmans",
+        "henselmans pt course",
+        "menno",
+        "menno henselmans",
+        "הנסלמנס",
+        "מנו הנסלמנס"
+      ],
+      "domain": "natural_bodybuilding_evidence",
+      "notes": "Own YouTube channel confirmed (@menno.henselmans). Covers both training and nutrition for natural lifters; seat set to nutrition because of his protein meta-analysis work, but most of his output is hypertrophy training. 'Bayesian Bodybuilding' is his former brand, now retired in favor of the Henselmans PT Course. Not a PhD per search results (former business consultant in statistical data analysis). Alias 'menno' is short and generic; prefer full name. Also appears on RP channel and many podcasts (Chris Williamson, Revive Stronger).",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@menno.henselmans",
+          "channel_id": "UCmO2dykYM3nlb5BtsXxp9ZQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Menno Henselmans', id UCmO2dykYM3nlb5BtsXxp9ZQ, uploader_id @menno.henselmans (follower count not returned); titles 'Carbs Are Massively Overrated for Muscle Growth', 'Do you really need 1 g/lb protein to build muscle? [New research]', 'Full-body training DOMINATES to build muscle'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@MennoHenselmans",
+          "channel_id": "",
+          "reason": "handle variant did not resolve; real handle is @menno.henselmans"
+        }
+      ],
+      "youtube_queries": [
+        "Menno Henselmans",
+        "Menno Henselmans interview",
+        "Menno Henselmans podcast",
+        "Menno Henselmans protein",
+        "Menno Henselmans training frequency"
+      ],
+      "web_seeds": [
+        "https://mennohenselmans.com/about/",
+        "https://mennohenselmans.com/PT-Course",
+        "https://mennohenselmans.com/the-best-protein-intake-to-build-muscle-according-to-95-studies/",
+        "https://mennohenselmans.com/maximum-productive-training-volume-per-session/",
+        "https://mennohenselmans.com/rpe-rir-is-mental-masturbation/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "natural bodybuilding",
+        "protein intake",
+        "training frequency",
+        "volume per session",
+        "proximity to failure",
+        "evidence-based"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "israetel",
+      "name": "Mike Israetel",
+      "name_he": "מייק ישראטל",
+      "seat": "hypertrophy",
+      "aliases": [
+        "dr mike israetel",
+        "israetel",
+        "michael israetel",
+        "mike israetel",
+        "renaissance periodization",
+        "rp hypertrophy",
+        "rp strength",
+        "ישראטל",
+        "מייק ישראטל"
+      ],
+      "domain": "hypertrophy_periodization",
+      "notes": "Main YouTube presence is the Renaissance Periodization brand channel (@RenaissancePeriodization): Israetel is its main face, but other RP staff also present (e.g. 'RP Webinar with Mike and James'), so treat as brand_cohosted and attribute per video. No separate personal channel was confirmed (@DrMikeIsraetel did not resolve). Name collision: 'Doctor Mike' (Mikhail Varshavski) is a different person; collab uploads show as 'Doctor Mike and Renaissance Periodization'. Many third-party podcasts host him (Diary of a CEO, Chris Williamson, Jeff Nippard). Public criticism exists (doctoral thesis, BJJ credentials; see bjjdoc) - keep claims sourced. Exact per-muscle volume landmark numbers circulate in unofficial spreadsheets; cite rpstrength.com only.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@RenaissancePeriodization",
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "ownership": "brand_cohosted",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Renaissance Periodization', id UCfQgsKhHjSyRLOp9mnffqVg, uploader_id @RenaissancePeriodization, ~3.9M followers; recent titles 'Can You Build Great Abs Without Ab Workouts?', 'We Tested Budget Protein Products Vs. Luxury Brands'; search hits 'Determining YOUR Hypertrophy Volume', 'Why You Should be STRENGTH TRAINING For Grappling and Brazilian Jiu-jitsu'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UC0QHWhjbe5fGJEPz3sVb6nw",
+          "reason": "channel name Doctor Mike (handle not checked); 'Doctor Mike' = Dr. Mikhail Varshavski, a different person; only hosts Israetel as a guest"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@DrMikeIsraetel",
+          "channel_id": "",
+          "reason": "handle did not resolve via yt-dlp; no personal channel confirmed"
+        }
+      ],
+      "youtube_queries": [
+        "Mike Israetel",
+        "Mike Israetel interview",
+        "Mike Israetel podcast",
+        "Mike Israetel volume landmarks",
+        "Renaissance Periodization hypertrophy",
+        "Mike Israetel jiu jitsu strength training"
+      ],
+      "web_seeds": [
+        "https://rpstrength.com/pages/team/michael-israetel",
+        "https://rpstrength.com/training-volume-landmarks-muscle-growth/",
+        "https://rpstrength.com/blogs/video-guides/how-to-estimate-reps-in-reserve-for-muscle-growth",
+        "https://rpstrength.com/pages/science",
+        "https://nsca.com/author/bio/19296/0"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "volume landmarks",
+        "minimum effective volume",
+        "maximum recoverable volume",
+        "reps in reserve",
+        "mesocycle",
+        "stimulus to fatigue ratio"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "jamieson",
+      "name": "Joel Jamieson",
+      "name_he": "ג'ואל ג'יימיסון",
+      "seat": "combat_conditioning",
+      "aliases": [
+        "8 weeks out",
+        "8weeksout",
+        "8weeksout tv",
+        "bioforce hrv",
+        "jamieson",
+        "joel jamieson",
+        "morpheus",
+        "ultimate mma conditioning",
+        "ג'ואל ג'יימיסון",
+        "ג'יימיסון"
+      ],
+      "domain": "combat_energy_systems",
+      "notes": "Main YouTube presence is the brand channel '8WeeksOut TV' (@8WOTV), not a channel under his personal name; Jamieson is its main presenter (titles like 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson'), but some videos feature athletes/guests (e.g. Bibiano Fernandes), so attribute per video. Much recent long-form material is on other people's podcasts (Peter Attia Drive, The Ready State, Joe DeFranco, Power Project, Extend), increasingly on HRV/longevity rather than MMA. He also founded Morpheus (HRV/recovery product) - product claims are his own side. A third-party elitefts article spells him 'Jamison'. A Dailymotion account joel8weeksout exists (not YouTube). Many 8weeksout.com article snippets do not show author bylines; treat site articles as brand content unless byline confirmed. No nutrition/weight-cut material of his was found.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@8WOTV",
+          "channel_id": "UC6fcUxynYADMMg6eRjedbJA",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "yt-dlp: channel '8WeeksOut TV', id UC6fcUxynYADMMg6eRjedbJA, uploader_id @8WOTV, ~8,050 followers; recent titles 'Everything You Should Know About Energy Systems | Part 2-4'; search hits 'My Favorite Conditioning Template', 'Training Explosive Power Endurance | High Resistance Intervals', 'Easy Way To Understand Aerobic vs Anaerobic with Joel Jamieson', 'Preparing for an MMA Title Fight • Ft. Bibiano Fernandes'"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "Joel Jamieson",
+        "Joel Jamieson interview",
+        "Joel Jamieson podcast",
+        "Joel Jamieson conditioning for fighters",
+        "8WeeksOut energy systems",
+        "Joel Jamieson HRV"
+      ],
+      "web_seeds": [
+        "https://8weeksout.com",
+        "https://8weeksout.com/2012/09/27/metabolic-conditioning-mma/",
+        "https://8weeksout.com/truth-about-energy-systems-day-3/",
+        "https://8weeksout.com/category/sports/mma",
+        "https://robertsontrainingsystems.com/blog/joel-jamieson-interview/",
+        "https://peterattiamd.com/joeljamieson/",
+        "https://breakingmuscle.com/author/joel-jamieson/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "energy systems",
+        "cardiac output",
+        "cardiac power intervals",
+        "high resistance intervals",
+        "aerobic base",
+        "heart rate variability"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "norton",
+      "name": "Layne Norton",
+      "name_he": "ליין נורטון",
+      "seat": "evidence",
+      "aliases": [
+        "biolayne",
+        "dr layne norton",
+        "dr. layne norton",
+        "fat loss forever",
+        "layne norton",
+        "norton",
+        "ph3",
+        "phat",
+        "physique science radio",
+        "what the fitness",
+        "ליין נורטון",
+        "נורטון"
+      ],
+      "domain": "nutrition_science_powerlifting",
+      "notes": "Own channel confirmed: 'Dr. Layne Norton' (@biolayne1), branded BioLayne; series include 'What the Fitness'. Content is often debunking/commentary on other influencers - treat critiques as his opinion. Also founder of Outwork Nutrition (supplement company) - commercial interest. 'Norton' is a very common surname (Edward Norton, Norton antivirus): require 'layne' or 'biolayne' in matches. 'PHAT'/'PH3' are short generic tokens - use only with 'layne'.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@biolayne1",
+          "channel_id": "UCqMBA83S0TnfTlTeE5j1mgQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Dr. Layne Norton', id UCqMBA83S0TnfTlTeE5j1mgQ, 439,000 followers; recent titles: 'Road to Nationals Chasing #6 | Layne Norton PhD', 'Does Soreness Equal Muscle Growth? | Educational Video | Biolayne', 'What the Energy Drink Heart Study Really Found | What the Fitness | Biolayne'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@Solomon_Nelson",
+          "channel_id": "UCkpuhUWOy_bL7B6yaz-CzvA",
+          "reason": "Third-party commentary channel ('Layne Norton Just Debunked... Himself'); not Norton"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@TheDiaryOfACEO",
+          "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
+          "reason": "Steven Bartlett's show; Norton is a guest only"
+        }
+      ],
+      "youtube_queries": [
+        "Layne Norton",
+        "Layne Norton interview",
+        "Layne Norton podcast",
+        "Layne Norton reverse dieting",
+        "Layne Norton protein leucine",
+        "Layne Norton metabolic adaptation"
+      ],
+      "web_seeds": [
+        "https://www.biolayne.com/about/",
+        "https://biolayne.com/articles/contest-prep/metabolic-adaptation-reverse-dieting-part-1/",
+        "https://biolayne.com/articles/contest-prep/metabolic-adaptation-reverse-dieting-part-2/",
+        "https://biolayne.com/podcasts/dr-layne-norton-podcast/protein-deep-dive-episode-29/",
+        "https://biolayne.com/podcasts/dr-layne-norton-podcast/keys-to-building-muscle-part-1-training-episode-17/",
+        "https://www.hubermanlab.com/episode/dr-layne-norton-the-science-of-eating-for-health-fat-loss-and-lean-muscle"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "leucine threshold",
+        "reverse dieting",
+        "metabolic adaptation",
+        "energy balance",
+        "power hypertrophy",
+        "hard sets"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "schoenfeld",
+      "name": "Brad Schoenfeld",
+      "name_he": "בראד שונפלד",
+      "seat": "evidence",
+      "aliases": [
+        "brad j schoenfeld",
+        "brad schoenfeld",
+        "bradley schoenfeld",
+        "schoenfeld",
+        "science and development of muscle hypertrophy",
+        "בראד שונפלד",
+        "שונפלד"
+      ],
+      "domain": "hypertrophy_research",
+      "notes": "Academic researcher (Lehman College, CUNY). No own YouTube channel confirmed: @BradSchoenfeld and @bradschoenfeld did not resolve, and a ytsearch for 'Dr Brad Schoenfeld' returned only guest appearances (FoundMyFitness, Stronger By Science, Layne Norton, Simon Hill). Primary sources are his peer-reviewed papers (often co-authored with Krieger, Grgic, Ogborn, Aragon) - attribute papers to all authors, not to him alone. Discloses Dymatize scientific advisory board role (JISSN 2018). Common surname: filter matches to exercise-science context.",
+      "channels": [],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@FoundMyFitness",
+          "channel_id": "UCWF8SqJVNlx-ctXbLswcTcA",
+          "reason": "Rhonda Patrick's show; Schoenfeld is a guest only"
+        },
+        {
+          "platform": "youtube",
+          "handle": "@strongerbyscience",
+          "channel_id": "UC_9SjsqyO87d4aZkEqNuHBA",
+          "reason": "Stronger By Science brand; Schoenfeld appears as guest ('ft. Dr. Brad Schoenfeld')"
+        }
+      ],
+      "youtube_queries": [
+        "Brad Schoenfeld",
+        "Brad Schoenfeld interview",
+        "Brad Schoenfeld podcast",
+        "Brad Schoenfeld hypertrophy volume",
+        "Brad Schoenfeld training to failure"
+      ],
+      "web_seeds": [
+        "https://www.lehman.edu/academics/health-human-services-nursing/exercise-sciences-recreation/bradley-schoenfeld/",
+        "https://us.humankinetics.com/products/science-and-development-of-muscle-hypertrophy-3rd-edition",
+        "https://pubmed.ncbi.nlm.nih.gov/20847704/",
+        "https://pubmed.ncbi.nlm.nih.gov/29497353/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7927075/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "mechanical tension",
+        "dose-response",
+        "weekly sets",
+        "training frequency",
+        "repetition continuum",
+        "protein distribution"
+      ],
+      "added": "coaches_circle"
+    },
+    {
+      "id": "tuchscherer",
+      "name": "Mike Tuchscherer",
+      "name_he": "מייק טושרר",
+      "seat": "strength",
+      "aliases": [
+        "mike tuchscherer",
+        "reactive training manual",
+        "reactive training systems",
+        "rts powerlifting",
+        "tuchscherer",
+        "טושרר",
+        "מייק טושרר"
+      ],
+      "domain": "powerlifting_autoregulation",
+      "notes": "The YouTube channel is the Reactive Training Systems company channel (brand_affiliated): it features Mike but also RTS coaches and athletes (e.g. 'Pawel Jurczynski: Secondary Days', 'More Than Just Programming: Bryce Krawczyk'); attribute only videos where Mike is named or clearly presenting. The acronym 'RTS' collides with many unrelated things (real-time strategy, etc.), so do not use it alone as an alias. Several of his lectures are also hosted on the Juggernaut Training Systems channel. Name is often misspelled (Tuchsherer, Tucherer). Official website was not surfaced by search; RTS podcast is on libsyn.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@ReactiveTrainingSystems",
+          "channel_id": "UCs9S1Uqx7vYYzzQFkf5qcAg",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Reactive Training Systems', id UCs9S1Uqx7vYYzzQFkf5qcAg, 27,100 followers. Recent titles: 'Pawel Jurczynski: Secondary Days', 'Rethinking Knee Valgus', 'Getting more Powerlifting out of Less'. Search hits: 'Mike Tuchscherer on Autoregulation', 'Emerging Strategies With Mike Tuchscherer', 'Mike Tuchscherer - Gold medal at the 2009 World Games'."
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@JuggernautTrainingSystems",
+          "channel_id": "UCxEV58PJpZhoYN3L35_48Pg",
+          "reason": "Juggernaut brand channel hosts some Tuchscherer lectures (e.g. 'Auto-Regulation in Strength Training by Mike Tuchscherer') but is Chad Wesley Smith's company, not his."
+        },
+        {
+          "platform": "youtube",
+          "handle": "",
+          "channel_id": "UCSo2azieL7E7uzkXGvEeMSw",
+          "reason": "elitefts; guest interviews only (Table Talk #136, #197)."
+        }
+      ],
+      "youtube_queries": [
+        "Mike Tuchscherer RTS",
+        "Mike Tuchscherer interview",
+        "Mike Tuchscherer podcast",
+        "Mike Tuchscherer autoregulation RPE",
+        "Mike Tuchscherer powerlifting programming"
+      ],
+      "web_seeds": [
+        "https://reactivetrainingsystems.libsyn.com/category/Powerlifting/page/1/size/25",
+        "https://www.jtsstrength.com/author/miketuchscherer/",
+        "https://www.schwarzenegger.com/fitness/post/auto-regulation-training",
+        "https://podcasts.apple.com/us/podcast/the-reactive-training-systems-podcast/id960040699"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "rpe",
+        "autoregulation",
+        "fatigue percentage",
+        "load drop",
+        "repeats",
+        "reps in reserve"
+      ],
+      "added": "coaches_circle"
     }
   ],
   "replacement_candidates": [

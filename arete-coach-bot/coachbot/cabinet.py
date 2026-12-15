@@ -18,14 +18,17 @@ from pathlib import Path
 from .config import ROOT, coaches, glossary
 
 PROFILES = ROOT / "profiles"
+BARE_URL = re.compile(r"https?://[^\s)\]]+")
 SRC_RX = re.compile(r"\[מקור:\s*(https?://[^\]\s]+)\s*\]")
 APPLICATION_SECTION = "רלוונטיות ל-MMA"
 SEATS_HE = {"hypertrophy": "היפרטרופיה", "strength": "כוח", "nutrition": "תזונה",
             "combat_conditioning": "כושר ללחימה", "contest_prep": "הכנה לתחרות", "evidence": "מבוסס מחקר"}
-HE_PREFIX = re.compile(r"^[ובלהמשכ]{1,2}(?=[א-ת]{3,})")
+HE_PREFIX = re.compile(r"^[ובלהמשכ](?=[א-ת]{3,})")
 HE_STOP = set("""של על את עם בין או גם זה זו הוא היא יש אין כל לי לו לה הם הן כמו אם כי אבל רק עוד מה איך למה מי
 אני אתה אנחנו שלי שלו כדי צריך צריכה צריכים אפשר רוצה רוצים הכי מאוד יותר פחות אחד אחת שני שתי היה היו
-להיות עושה עושים לעשות איזה איזו איפה מתי האם ככה כך""".split())
+להיות עושה עושים לעשות איזה איזו איפה מתי האם ככה כך כמה כשיש שיש להגיע הגיע ההבדל הבדל דעתם דעתו דעתה
+לבנות בונים לאבד בלי בזמן תוך לפי מול לעומת הם אומרים אומר חושבים חושב ממליצים ממליץ עדיף נכון כדאי צריך""".split())
+CONTEXT_EN = {"mma", "fighter", "fight", "combat sports", "concurrent training", "sparring", "martial arts", "fight camp", "camp"}
 
 
 @dataclass
@@ -46,6 +49,7 @@ class Profile:
     path: Path
     bullets: list[Bullet] = field(default_factory=list)
     empty_sections: list[str] = field(default_factory=list)
+    gaps: list[str] = field(default_factory=list)  # explicit "no reliable source for X" statements
     unsourced: int = 0          # bullets without [מקור: ...] (shown, but flagged)
 
     @property
@@ -73,7 +77,9 @@ def parse_profile(path: Path) -> Profile:
             return
         items, cur = [], []
         for line in buf:
-            if re.match(r"^\s*[-*•]\s+|^\s*\d+[.)]\s+", line):
+            if re.match(r"^\s{2,}([-*•]|\d+[.)])\s+", line) and cur:  # nested sub-bullet: part of its parent point
+                cur.append(re.sub(r"^\s*([-*•]|\d+[.)])\s+", "", line).strip())
+            elif re.match(r"^\s*[-*•]\s+|^\s*\d+[.)]\s+", line):
                 if cur:
                     items.append(" ".join(cur))
                 cur = [re.sub(r"^\s*([-*•]|\d+[.)])\s+", "", line).strip()]
@@ -83,15 +89,17 @@ def parse_profile(path: Path) -> Profile:
                 cur = [line.strip()]
         if cur:
             items.append(" ".join(cur))
-        real = [t for t in items if t and "לא נמצא מקור אמין" not in t]
+        real = [t for t in items if t and not re.search(r"לא נמצא מקור", t)]
+        p.gaps += [t for t in items if re.search(r"לא נמצא מקור", t) and len(t) > 25]
         if not real:
             p.empty_sections.append(section)
         for t in real:
-            urls = SRC_RX.findall(t)
-            if not urls:
+            urls = SRC_RX.findall(t) or ([] if not section.startswith("מקורות") else BARE_URL.findall(t))
+            is_app = section.startswith(APPLICATION_SECTION) or "(יישום" in t
+            if not urls and not is_app:  # an application names the principle it builds on; the principle itself is cited above
                 p.unsourced += 1
             p.bullets.append(Bullet(section=section, text=t, urls=urls,
-                                    application=section.startswith(APPLICATION_SECTION) or "(יישום)" in t,
+                                    application=section.startswith(APPLICATION_SECTION) or "(יישום" in t,
                                     secondary="מקור משני" in t))
 
     for line in raw.splitlines():
@@ -133,7 +141,7 @@ def members() -> list[dict]:
 
 
 # ---------------------------------------------------------------- retrieval over profile bullets
-def _he_words(q: str) -> list[str]:
+def _he_words_unused(q: str) -> list[str]:
     ws = []
     for w in re.findall(r"[א-ת][א-ת\"׳״'\-]+", q):
         w = w.strip("\"'׳״-")
@@ -147,28 +155,96 @@ def _he_words(q: str) -> list[str]:
 
 
 def query_terms(q: str) -> tuple[list[str], list[str]]:
+    """Flat term lists (for display and the transcript index)."""
+    cs = concepts(q)
+    return [e for c in cs for e in c["en"]], [h for c in cs for h in c["he"]]
+
+
+def concepts(q: str) -> list[dict]:
+    """One concept per idea in the question. A Hebrew word, its prefix-stripped form and its English
+    translations are ONE concept, so a point that says 'כשל' and 'failure' is not counted twice."""
     from .search import expand
-    en = expand(q)
-    he = _he_words(q)
-    # Hebrew glossary keys present in the question count as Hebrew terms too (e.g. 'כשל', 'נפח')
-    for k in glossary():
-        if k in q and k not in he:
-            he.append(k)
-    return en, he
+    out, used_en = [], set()
+    gl = glossary()
+    names = {a for c in coaches() for a in c["aliases"]} | {c["name_he"] for c in coaches()}
+    name_words = {w for n in names for w in n.split()}
+    for w in _he_words_raw(q):
+        if w in name_words or HE_PREFIX.sub("", w) in name_words:
+            continue
+        base = HE_PREFIX.sub("", w)
+        if w in gl:  # a glossary word is taken as is ('לשלב' must not become 'שלב' = phase)
+            forms, key = {w}, w
+        else:
+            forms = {w} | ({base} if base != w and len(base) >= 3 else set())
+            key = base if base in gl else None
+        en = set(t.lower() for t in gl.get(key, [])) if key else set()
+        forms |= _he_synonyms(en)
+        used_en |= en
+        out.append({"he": sorted(forms), "en": sorted(en), "context": bool(en) and en <= CONTEXT_EN})
+    for k in gl:  # multi-word glossary keys (e.g. 'הכנה לתחרות')
+        if " " in k and k in q:
+            en = set(t.lower() for t in gl[k]); used_en |= en
+            out.append({"he": sorted({k} | _he_synonyms(en)), "en": sorted(en), "context": en <= CONTEXT_EN})
+    ctx = sorted({e for e in expand(q) if e not in used_en and e in CONTEXT_EN})
+    if ctx:  # the user's own setting (MMA, fighter): one context concept, not a topic
+        out.append({"he": [], "en": ctx, "context": True})
+    for e in expand(q):
+        if e not in used_en and e not in CONTEXT_EN:
+            out.append({"he": [], "en": [e], "context": False})
+    if any(c["en"] and not c["context"] for c in out):  # there is a real topic: MMA only steers the application
+        out = [c for c in out if not c["context"]]
+    return out
 
 
-def score_bullet(b: Bullet, en: list[str], he: list[str]) -> float:
-    t = b.text.lower()
-    s = 0.0
-    for e in en:
-        if re.search(rf"(?<![a-z]){re.escape(e)}", t):
-            s += 2.0 if " " in e or "-" in e else 1.5
-    for h in he:
-        if h in b.text:
-            s += 1.0
+def _he_synonyms(en: set[str]) -> set[str]:
+    """Other Hebrew glossary entries with the same translation ('לחתוך משקל' ~ 'הורדת משקל')."""
+    if not en:
+        return set()
+    return {k for k, v in glossary().items() if en & {t.lower() for t in v} and re.match("[א-ת]", k)}
+
+
+def _he_words_raw(q: str) -> list[str]:
+    ws = []
+    for w in re.findall(r"[א-ת][א-ת\"׳״'\-]+", q):
+        w = w.strip("\"'׳״-")
+        if w not in HE_STOP and len(w) >= 2 and w not in ws:
+            ws.append(w)
+    return ws
+
+
+def _has(b: Bullet, term: str, hebrew: bool) -> bool:
+    if hebrew:  # word start (optionally after ו/ב/ל/ה/מ/ש/כ prefixes); suffixes allowed: 'אירובי' ~ 'אירובית'
+        return re.search(rf"(?:^|[^א-ת])[ובלהמשכ]{{0,2}}{re.escape(term)}", b.text) is not None
+    return re.search(rf"(?<![a-z]){re.escape(term)}", b.text.lower()) is not None
+
+
+def _c_has(b: Bullet, c: dict) -> bool:
+    return any(_has(b, h, True) for h in c["he"]) or any(_has(b, e, False) for e in c["en"])
+
+
+def concept_weight(c: dict, pool: list[Bullet]) -> float:
+    import math
+    df = sum(1 for b in pool if _c_has(b, c))
+    if not df or (len(pool) >= 100 and df / len(pool) > 0.12):  # absent, or everywhere ('mma', 'שבוע'): no signal
+        return 0.0
+    w = math.log(len(pool) / df) if len(pool) >= 100 else 2.0
+    return w if c["en"] else w * 0.5  # plain Hebrew words (no professional translation) weigh half
+
+
+def score_bullet(b: Bullet, cs: list[dict], weights: list[float]) -> tuple[float, int]:
+    """Returns (score, number of professional concepts of the question the point covers)."""
+    s, n = 0.0, 0
+    for c, w in zip(cs, weights):
+        if w and _c_has(b, c):
+            s += w
+            n += bool(c["en"])
     if s and b.section.startswith("עקרונות"):
         s += 0.3
-    return s
+    return s, n
+
+
+MIN_SCORE = 2.5
+POSITION_EXCLUDE = ("מקורות מומלצים",)
 
 
 def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool | None = None) -> dict:
@@ -176,22 +252,35 @@ def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool
     profs = profiles()
     asked = member_ids or detect_coaches(q) or [c["id"] for c in coaches() if c["id"] in profs]
     en, he = query_terms(q)
+    cs = concepts(q)
+    pool = [b for pr in profs.values() for b in pr.bullets] or [Bullet("", "", [])]
+    weights = [concept_weight(c, pool) for c in cs]
+    need = min(2, sum(1 for c, w in zip(cs, weights) if c["en"] and w))  # a point must cover 2 ideas (or the only one)
+    named = detect_coaches(q)
+    from .answer import COMPARE_RX
+    core_ok = not cs or bool(COMPARE_RX.search(q))  # "X's approach?" / "X vs Y": a named member with no direct hit shows core principles
     seats = []
     for cid in asked:
         p = profs.get(cid)
         c = next((x for x in coaches() if x["id"] == cid), None)
         if not c:
             continue
-        hits = []
+        hits, partial, core = [], [], []
         if p:
-            scored = sorted(((score_bullet(b, en, he), i, b) for i, b in enumerate(p.bullets)), key=lambda x: (-x[0], x[1]))
-            hits = [b for s, _, b in scored if s > 0][: per_member + 1]
+            cand = [b for b in p.bullets if not b.section.startswith(POSITION_EXCLUDE)]
+            scored = sorted(((*score_bullet(b, cs, weights), i, b) for i, b in enumerate(cand)), key=lambda x: (-x[0], x[2]))
+            hits = [b for sc, n, _, b in scored if need and n >= need and sc >= MIN_SCORE]
+            partial = [] if hits else [b for sc, n, _, b in scored if need and n >= 1 and sc >= MIN_SCORE and not b.application][:1]
+            core = []
+            if not hits and cid in named and core_ok:
+                core = [b for b in cand if b.section.startswith(("עקרונות", "במה הוא שונה"))][:per_member]
         position = [b for b in hits if not b.application][:per_member]
-        application = [b for b in hits if b.application][:1]
+        application = [b for b in hits if b.application][:1] if position else []
         seats.append({"id": cid, "name": c["name"], "name_he": c["name_he"],
                       "seat_he": SEATS_HE.get(c.get("seat") or (p.seat if p else ""), ""),
                       "has_profile": bool(p),
                       "position": [_b(b) for b in position], "application": [_b(b) for b in application],
+                      "partial": [_b(b) for b in partial], "core": [_b(b) for b in core],
                       "differs": [_b(b) for b in (p.sections().get("במה הוא שונה מאחרים", []) if p else [])][:1]})
     # processed primary passages (transcripts / articles) for the same members, when they exist
     primary = []
@@ -204,10 +293,11 @@ def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool
                             "attribution": x["attribution"], "text": x["text"][:600]})
     answered = [s for s in seats if s["position"]]
     out = {"question": q, "terms_en": en, "terms_he": he, "members": seats, "primary": primary,
-           "answered": [s["id"] for s in answered], "silent": [s["id"] for s in seats if not s["position"]], "mode": "extractive"}
+           "answered": [s["id"] for s in answered], "partial": [s["id"] for s in seats if s["partial"]],
+           "silent": [s["id"] for s in seats if not (s["position"] or s["partial"] or s["core"])], "mode": "extractive"}
     from .config import settings
     llm_on = settings()["llm"]["enabled"] if use_llm is None else use_llm
-    if llm_on and (answered or primary):
+    if llm_on and (answered or primary or any(s["core"] or s["partial"] for s in seats)):
         out.update(_synthesize(con, q, out))
         out["mode"] = "synthesis"
     else:
@@ -217,6 +307,8 @@ def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool
 
 def _b(b: Bullet) -> dict:
     clean = SRC_RX.sub("", b.text).strip()
+    if b.section.startswith("מקורות"):
+        clean = BARE_URL.sub("", clean).rstrip(" –-:")
     return {"section": b.section, "text": clean, "urls": b.urls, "application": b.application, "secondary": b.secondary}
 
 
@@ -237,11 +329,13 @@ def _links(urls: list[str]) -> str:
 def cabinet_md(a: dict) -> str:
     L = []
     ans = [m for m in a["members"] if m["position"]]
-    if not ans and not a["primary"]:
+    part = [m for m in a["members"] if m["partial"]]
+    core = [m for m in a["members"] if m["core"]]
+    if not ans and not a["primary"] and not part and not core:
         L.append("**אף חבר קבינט לא מתייחס לזה בפרופיל שלו או במקורות המעובדים.**")
         L.append("נסה לנסח עם מונח מקצועי (למשל נפח, תדירות, כשל, חלבון, הכנה לתחרות, קונדישנינג), או בחר חברים ספציפיים.")
         return "\n".join(L)
-    L.append(f"**שולחן עגול: {len(ans)} מתוך {len(a['members'])} חברים מתייחסים לשאלה לפי המקורות.** "
+    L.append(f"**שולחן עגול: {len(ans)} מתוך {len(a['members'])} חברים מתייחסים ישירות לשאלה{f', ועוד {len(part)} נוגעים בחלק ממנה' if part else ''}.** "
              "הנקודות למטה הן תקציר מחקרי של עמדות פומביות (מקור משני), עם קישור לכל טענה. לא ציטוט ולא דיבור בשמם.")
     for m in ans:
         L.append(f"\n### {m['name_he']} · {m['seat_he']} ({m['name']})")
@@ -250,11 +344,21 @@ def cabinet_md(a: dict) -> str:
             L.append(f"- {b['text']}{sec} {_links(b['urls'])}")
         for b in m["application"]:
             L.append(f"- 🥊 **יישום של Claude ל-MMA, לא של המאמן:** {b['text']} {_links(b['urls'])}")
+    for m in core:
+        L.append(f"\n### {m['name_he']} · {m['seat_he']} ({m['name']}): עקרונות ליבה")
+        L.append("_אין בפרופיל שלו התייחסות ישירה לנושא. אלה העקרונות שמגדירים את הגישה שלו:_")
+        for b in m["core"]:
+            L.append(f"- {b['text']} {_links(b['urls'])}")
+    if part:
+        L.append("\n### נוגעים בחלק מהשאלה")
+        for m in part:
+            b = m["partial"][0]
+            L.append(f"- **{m['name_he']}:** {b['text']} {_links(b['urls'])}")
     if a["primary"]:
         L.append("\n### מתוך מקורות ראשוניים מעובדים (תמלילים/מאמרים)")
         for p in a["primary"][:6]:
             L.append(f"- [{p['title']}]({p['url']}) · {p['loc']}\n  > {p['text'][:280]}…")
-    silent = [m["name_he"] for m in a["members"] if not m["position"]]
+    silent = [m["name_he"] for m in a["members"] if m["id"] in a["silent"]]
     if silent:
         L.append(f"\n_אין בפרופיל התייחסות לנושא אצל: {', '.join(silent)}. זה לא אומר שאין להם עמדה, רק שלא מצאתי מקור._")
     L.append("\n_כדי לקבל סינתזה של הסכמות ומחלוקות סמן \"סינתזה עם Claude\" (דורש תקציב בהגדרות)._")
@@ -341,7 +445,7 @@ def lint(p: Profile) -> list[str]:
     if p.unsourced:
         probs.append(f"{p.unsourced} bullets without [מקור: url]")
     for b in p.bullets:
-        if b.section.startswith(APPLICATION_SECTION) and "(יישום)" not in b.text:
+        if b.section.startswith(APPLICATION_SECTION) and "(יישום" not in b.text:
             probs.append(f"application bullet not labelled (יישום): {b.text[:60]}")
     if len(p.bullets) < 8:
         probs.append(f"thin profile: {len(p.bullets)} bullets")

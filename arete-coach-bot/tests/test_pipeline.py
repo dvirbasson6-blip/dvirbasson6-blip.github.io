@@ -166,3 +166,13 @@ class Cabinet(unittest.TestCase):
         a = self.C.ask_cabinet(self.con, "מה דעתו על שחייה בים?", member_ids=["nuckols"], use_llm=False)
         self.assertEqual(a["silent"], ["nuckols"])
         self.assertIn("אף חבר", a["answer_md"])
+
+    def test_hebrew_matching_rules(self):
+        C = self.C
+        b = C.Bullet("x", "הוא נכשל בבדיקה", [])
+        self.assertFalse(C._has(b, "כשל", True))            # 'נכשל' is not 'כשל'
+        self.assertTrue(C._has(C.Bullet("x", "סט עד לכשל", []), "כשל", True))  # prefix ל is fine
+        cs = C.concepts("איך לשלב כוח עם MMA?")
+        self.assertTrue(any("לשלב" in c["he"] and "שלב" not in c["he"] for c in cs))  # not 'phase'
+        self.assertFalse(any(c.get("context") for c in cs))  # MMA is context once a real topic exists
+        self.assertFalse(any("דוז" in c["he"] for c in C.concepts("מה ההבדל בין מדוז ל-FST-7?")))  # coach names are not topics

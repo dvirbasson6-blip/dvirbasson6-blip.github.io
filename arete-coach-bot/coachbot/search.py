@@ -23,7 +23,7 @@ def detect_coaches(q: str) -> list[str]:
     for c in coaches():
         names = [a for a in c["aliases"] if len(a) >= 4 and a not in ("sbs", "coan", "כהן")] + [c["name"].lower()]
         # surname-only matches for Hebrew prefixes: ל/ב/ש/ה/ו + name (e.g. 'לנוקולס', 'שמדוז')
-        if any(re.search(rf"(^|[\s\"'׳״(]){'[לבשהומ]?' if re.match('[א-ת]', a) else ''}{re.escape(a)}", ql) for a in names):
+        if any(re.search(rf"(^|[\s\"'׳״(\-]){'[לבשהומ]?' if re.match('[א-ת]', a) else ''}{re.escape(a)}", ql) for a in names):
             found.append(c["id"])
         elif re.search(r"(^|\s)[לבשהומ]?כהן(\s|$|[?.,])", ql) and c["id"] == "coan":
             found.append("coan")  # 'כהן' alone only counts when used in the question (not in content)
