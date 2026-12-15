@@ -611,65 +611,6 @@
       "added": "coaches_circle"
     },
     {
-      "id": "henselmans",
-      "name": "Menno Henselmans",
-      "name_he": "מנו הנסלמנס",
-      "seat": "hypertrophy",
-      "aliases": [
-        "bayesian bodybuilding",
-        "henselmans",
-        "henselmans pt course",
-        "menno",
-        "menno henselmans",
-        "הנסלמנס",
-        "מנו הנסלמנס"
-      ],
-      "domain": "natural_bodybuilding_evidence",
-      "notes": "Own YouTube channel confirmed (@menno.henselmans). Covers both training and nutrition for natural lifters; seat set to nutrition because of his protein meta-analysis work, but most of his output is hypertrophy training. 'Bayesian Bodybuilding' is his former brand, now retired in favor of the Henselmans PT Course. Not a PhD per search results (former business consultant in statistical data analysis). Alias 'menno' is short and generic; prefer full name. Also appears on RP channel and many podcasts (Chris Williamson, Revive Stronger).",
-      "channels": [
-        {
-          "platform": "youtube",
-          "handle": "@menno.henselmans",
-          "channel_id": "UCmO2dykYM3nlb5BtsXxp9ZQ",
-          "ownership": "own",
-          "verified": true,
-          "evidence": "yt-dlp: channel 'Menno Henselmans', id UCmO2dykYM3nlb5BtsXxp9ZQ, uploader_id @menno.henselmans (follower count not returned); titles 'Carbs Are Massively Overrated for Muscle Growth', 'Do you really need 1 g/lb protein to build muscle? [New research]', 'Full-body training DOMINATES to build muscle'"
-        }
-      ],
-      "rejected_identities": [
-        {
-          "platform": "youtube",
-          "handle": "@MennoHenselmans",
-          "channel_id": "",
-          "reason": "handle variant did not resolve; real handle is @menno.henselmans"
-        }
-      ],
-      "youtube_queries": [
-        "Menno Henselmans",
-        "Menno Henselmans interview",
-        "Menno Henselmans podcast",
-        "Menno Henselmans protein",
-        "Menno Henselmans training frequency"
-      ],
-      "web_seeds": [
-        "https://mennohenselmans.com/about/",
-        "https://mennohenselmans.com/PT-Course",
-        "https://mennohenselmans.com/the-best-protein-intake-to-build-muscle-according-to-95-studies/",
-        "https://mennohenselmans.com/maximum-productive-training-volume-per-session/",
-        "https://mennohenselmans.com/rpe-rir-is-mental-masturbation/"
-      ],
-      "feeds": [],
-      "method_terms": [
-        "natural bodybuilding",
-        "protein intake",
-        "training frequency",
-        "volume per session",
-        "proximity to failure",
-        "evidence-based"
-      ],
-      "added": "coaches_circle"
-    },
-    {
       "id": "jamieson",
       "name": "Joel Jamieson",
       "name_he": "ג'ואל ג'יימיסון",
@@ -1409,6 +1350,66 @@
       ],
       "added": "coaches_circle",
       "removed": "Dvir, 2026-12-15: keep out (dislikes kettlebell / functional-movement style training)"
+    },
+    {
+      "id": "henselmans",
+      "name": "Menno Henselmans",
+      "name_he": "מנו הנסלמנס",
+      "seat": "hypertrophy",
+      "aliases": [
+        "bayesian bodybuilding",
+        "henselmans",
+        "henselmans pt course",
+        "menno",
+        "menno henselmans",
+        "הנסלמנס",
+        "מנו הנסלמנס"
+      ],
+      "domain": "natural_bodybuilding_evidence",
+      "notes": "Own YouTube channel confirmed (@menno.henselmans). Covers both training and nutrition for natural lifters; seat set to nutrition because of his protein meta-analysis work, but most of his output is hypertrophy training. 'Bayesian Bodybuilding' is his former brand, now retired in favor of the Henselmans PT Course. Not a PhD per search results (former business consultant in statistical data analysis). Alias 'menno' is short and generic; prefer full name. Also appears on RP channel and many podcasts (Chris Williamson, Revive Stronger).",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@menno.henselmans",
+          "channel_id": "UCmO2dykYM3nlb5BtsXxp9ZQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Menno Henselmans', id UCmO2dykYM3nlb5BtsXxp9ZQ, uploader_id @menno.henselmans (follower count not returned); titles 'Carbs Are Massively Overrated for Muscle Growth', 'Do you really need 1 g/lb protein to build muscle? [New research]', 'Full-body training DOMINATES to build muscle'"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@MennoHenselmans",
+          "channel_id": "",
+          "reason": "handle variant did not resolve; real handle is @menno.henselmans"
+        }
+      ],
+      "youtube_queries": [
+        "Menno Henselmans",
+        "Menno Henselmans interview",
+        "Menno Henselmans podcast",
+        "Menno Henselmans protein",
+        "Menno Henselmans training frequency"
+      ],
+      "web_seeds": [
+        "https://mennohenselmans.com/about/",
+        "https://mennohenselmans.com/PT-Course",
+        "https://mennohenselmans.com/the-best-protein-intake-to-build-muscle-according-to-95-studies/",
+        "https://mennohenselmans.com/maximum-productive-training-volume-per-session/",
+        "https://mennohenselmans.com/rpe-rir-is-mental-masturbation/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "natural bodybuilding",
+        "protein intake",
+        "training frequency",
+        "volume per session",
+        "proximity to failure",
+        "evidence-based"
+      ],
+      "added": "coaches_circle",
+      "removed": "Dvir, 2026-12-15: Helms and Schoenfeld already cover this ground"
     }
   ],
   "pending": [
