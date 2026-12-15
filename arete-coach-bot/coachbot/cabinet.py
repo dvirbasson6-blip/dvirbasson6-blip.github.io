@@ -96,7 +96,8 @@ def parse_profile(path: Path) -> Profile:
         for t in real:
             urls = SRC_RX.findall(t) or ([] if not section.startswith("מקורות") else BARE_URL.findall(t))
             is_app = section.startswith(APPLICATION_SECTION) or "(יישום" in t
-            if not urls and not is_app:  # an application names the principle it builds on; the principle itself is cited above
+            if not urls and not is_app and not section.startswith("מגבלות"):  # a limits note describes the profile itself, not a claim
+                 # an application names the principle it builds on; the principle itself is cited above
                 p.unsourced += 1
             p.bullets.append(Bullet(section=section, text=t, urls=urls,
                                     application=section.startswith(APPLICATION_SECTION) or "(יישום" in t,

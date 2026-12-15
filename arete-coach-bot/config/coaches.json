@@ -1044,6 +1044,50 @@
       "added": "coaches_circle"
     },
     {
+      "id": "lilley",
+      "name": "Thomas Lilley",
+      "name_he": "תומאס לילי",
+      "seat": "strength",
+      "aliases": [
+        "thomas lilley",
+        "lilley",
+        "zero weakness",
+        "zerow",
+        "תומאס לילי",
+        "לילי"
+      ],
+      "domain": "strength_powerlifting",
+      "notes": "Added 2026-12-15 at Dvir's request (coach of Colton Engelbrecht), on his condition 'if there's not enough data on him, don't put him in'. Coach identity confirmed via British Strength Radio ep. 77 'Coaching Colton Engelbrecht' and the ZeroW interview video. Profile built from 2 primary transcripts only.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@Zero_Weakness",
+          "channel_id": "UCgaGCV0r_Jy5dohEawBTY7g",
+          "ownership": "brand_cohosted",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'ZeroW', ~384 videos; series 'Thomas' Solo Sessions' (Lilley alone) plus interviews and other ZeroW coaches (e.g. Deklan McMichael), so speaker is unverified per video"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "thomas lilley powerlifting",
+        "thomas lilley podcast",
+        "thomas lilley colton engelbrecht"
+      ],
+      "web_seeds": [
+        "https://britishstrengthmagazine.libsyn.com/episode-77-with-thomas-lilley-coaching-colton-engelbrecht",
+        "https://reactivetrainingsystems.libsyn.com/thomas-lilley-techniques-strategies"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "strength is an expression",
+        "peaking",
+        "variation",
+        "frequency"
+      ],
+      "added": "coaches_circle"
+    },
+    {
       "id": "sullivan",
       "name": "Jordan Sullivan (The Fight Dietitian)",
       "name_he": "ג'ורדן סאליבן",
