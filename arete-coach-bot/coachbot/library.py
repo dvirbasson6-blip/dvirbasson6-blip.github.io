@@ -48,17 +48,49 @@ def _approx(txt: str, size: int = 3500) -> list[tuple[None, str]]:
     return [(None, txt[i:i + size]) for i in range(0, len(txt), size)]
 
 
+CH_RX = re.compile(r"^\s*(?:CHAPTER|Chapter|C H A P T E R)\s+([0-9]{1,2}|[A-Za-z]+)\s*[|:–—.-]?\s*(.{0,60})$", re.M)
+WORDS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
+
+
+def _num(tok: str) -> int | None:
+    return int(tok) if tok.isdigit() else WORDS.get(tok.lower())
+
+
+def chapter_in(text: str, current: int = 0) -> tuple[int, str] | None:
+    """A real chapter heading on this page/section, or None. Never guessed:
+    - a table-of-contents page (many lines ending in page numbers, or 3+ chapter lines) is ignored;
+    - the title must start with a capital letter (not a sentence like 'Chapter 6, which ...');
+    - chapters only move forward (a back-reference to an earlier chapter is ignored)."""
+    lines = [l for l in text.splitlines() if l.strip()]
+    if lines and sum(bool(re.search(r"\s\d{1,3}\s*$", l)) for l in lines) / len(lines) > 0.4:
+        return None
+    hits = CH_RX.findall(text)
+    if not hits or len(hits) >= 3:
+        return None
+    for tok, title in hits:
+        n = _num(tok)
+        title = re.sub(r"\s+\d+\s*$", "", title).strip(" |–-")
+        if n is None or n < current or n > current + 3 or (title and not re.match(r"[A-Z0-9“\"]", title)):
+            continue
+        return n, f"פרק {tok}" + (f": {title}" if title else "")
+    return None
+
+
 def import_book(con, book: dict) -> int:
     from .db import upsert_item
     from .process import chunk_text_sections, store_chunks
     pages = _pages(book)
     pset = settings()["processing"]
-    rows, n_sec = [], 0
+    rows, n_sec, chapter, ch_no = [], 0, None, 0
     for pg, text in pages:
+        hit = chapter_in(text, ch_no)
+        if hit:
+            ch_no, chapter = hit
         if len(text.strip()) < 40:
             continue
         n_sec += 1
-        loc = f"עמ' {pg}" if pg else f"קטע {n_sec} (מיקום משוער)"
+        where = f"עמ' {pg}" if pg else f"קטע {n_sec} (מיקום משוער)"
+        loc = f"{where} · {chapter}" if chapter else where
         for _, t in chunk_text_sections([(loc, text)], pset["chunk_chars"]):
             rows.append({"locator": loc, "text": t, "page": pg})
     coach = book.get("coach") or "library"

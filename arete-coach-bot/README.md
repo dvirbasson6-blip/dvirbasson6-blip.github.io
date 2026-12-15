@@ -85,3 +85,8 @@ python -m coachbot cabinet-lint     # בקרת איכות: מקור לכל נק�
 - `data/` (מאגר ותמלילים) ו־`.env` לא נשמרים ב־git.
 - **שים לב:** ה־repo הזה הוא אתר GitHub Pages ציבורי. הקוד והדוח (שמכילים רק קישורים ציבוריים) יהיו גלויים. מומלץ להעביר את התיקייה ל־repo פרטי.
 - טקסט מהמקורות מטופל כנתונים בלבד. הוראות שמופיעות בתוכו לא מבוצעות.
+
+### Grouped answers and the source rule (Dvir, 2026-12-15)
+- Cabinet answers are grouped by school (`config/cabinet.json`): research, strength coaches, hypertrophy/bodybuilding, nutrition and weight cuts, martial arts and fight conditioning. A member shows once, under their main group; "גם:" lists any other groups they belong to.
+- Extractive mode shows each group's positions with a source for every point. Agreement and disagreement *between* groups are written only in synthesis mode (LLM), because finding consensus needs comprehension and the matching engine has none.
+- Book citations name the title, chapter (only when found in the text) and page or approximate segment, with a Drive link to the page. A chapter is never invented: a chunk with no chapter heading shows no chapter.

@@ -102,10 +102,10 @@ $("#tAsk").onclick=()=>tab(false);$("#tCab").onclick=()=>tab(true);
 try{if(localStorage.getItem("tab")==="cab")tab(true)}catch(e){}
 let MEM=[];
 fetch("/api/cabinet/members").then(r=>r.json()).then(ms=>{MEM=ms;
-  const bySeat={};ms.forEach(m=>(bySeat[m.seat_he||"אחר"]=bySeat[m.seat_he||"אחר"]||[]).push(m));
+  const bySeat={};ms.forEach(m=>(bySeat[m.group_he||"אחר"]=bySeat[m.group_he||"אחר"]||[]).push(m));
   Object.entries(bySeat).forEach(([seat,list])=>{const g=document.createElement("div");g.className="seatgrp";g.textContent=seat;$("#cmembers").append(g);
     list.forEach(m=>{const l=document.createElement("label");l.className="chip";l.innerHTML=`<input type="checkbox" value="${esc(m.id)}">${esc(m.name_he)}`;$("#cmembers").append(l);});});
-  $("#cgrid").innerHTML=ms.map(m=>`<div class="mem"><b>${esc(m.name_he)}</b><span class="meta">${esc(m.name)}</span><span class="seat">${esc(m.seat_he||"ללא מושב")}</span>
+  $("#cgrid").innerHTML=ms.map(m=>`<div class="mem"><b>${esc(m.name_he)}</b><span class="meta">${esc(m.name)}</span><span class="seat">${esc(m.group_he||"")} · ${esc(m.seat_he||"ללא מושב")}</span>
     <span class="meta">${m.has_profile?`${m.bullets} נקודות · ${m.sources} מקורות`:"אין עדיין פרופיל"}${m.channels.length?" · "+esc(m.channels.join(" ")):""}</span>
     <div class="row">${m.has_profile?`<button class="ghost" onclick="openProfile('${esc(m.id)}')">פרופיל</button>`:""}<button class="ghost" onclick="only('${esc(m.id)}')">דבר רק איתו</button></div></div>`).join("");
 });

@@ -1,0 +1,11 @@
+{
+  "_note": "How the cabinet groups answers (Dvir, 2026-12-15): lead with what most agree on, then each school's take, then a member's distinct view where it stands out. 'also' = extra badges; each member is listed once, under 'group'.",
+  "groups": [
+    {"id": "research", "he": "אנשי המחקר", "members": ["nuckols", "schoenfeld", "helms", "galpin"]},
+    {"id": "strength", "he": "מאמני הכוח", "members": ["coan", "cwsmith", "tuchscherer", "danjohn", "bryant", "oreb"]},
+    {"id": "hypertrophy", "he": "היפרטרופיה ופיתוח גוף", "members": ["meadows", "rambod", "henselmans"]},
+    {"id": "nutrition", "he": "תזונה והורדת משקל", "members": ["aceto", "aragon", "sullivan"]},
+    {"id": "combat", "he": "אומנויות לחימה וכושר ללחימה", "members": ["jamieson", "daru"]}
+  ],
+  "also": {"helms": ["nutrition", "hypertrophy"], "aragon": ["research"], "henselmans": ["research"], "galpin": ["combat"], "sullivan": ["combat"], "cwsmith": ["combat"]}
+}
