@@ -476,66 +476,6 @@
       "added": "coaches_circle"
     },
     {
-      "id": "danjohn",
-      "name": "Dan John",
-      "name_he": "דן ג'ון",
-      "seat": "strength",
-      "aliases": [
-        "dan john",
-        "daniel john",
-        "danjohn.net",
-        "easy strength",
-        "even easier strength",
-        "loaded carries",
-        "park bench bus bench",
-        "ג'ון",
-        "דן ג'ון"
-      ],
-      "domain": "simple_strength_for_athletes",
-      "notes": "VERY COMMON NAME: 'Dan John' collides with musicians, other people and the bare surname 'John'; always require strength context (strength coach, Easy Strength, kettlebell, loaded carries, Pavel). Do not match on 'john' alone. Easy Strength is co-authored with Pavel Tsatsouline; attribute book ideas to both unless Dan John is speaking. His own channel handle is @DanJohnStrengthCoach (the bare @danjohn handle 404s). Note: a lot of Easy Strength material online is third-party (Lift Vault, Boostcamp, Liftosaur); his own write-ups are on Medium (@danjohn84123) and his site danjohn.net.",
-      "channels": [
-        {
-          "platform": "youtube",
-          "handle": "@DanJohnStrengthCoach",
-          "channel_id": "UCrf_X-KnNGBy75IGsPuI7AQ",
-          "ownership": "own",
-          "verified": true,
-          "evidence": "yt-dlp: channel 'Dan John', uploader_id @DanJohnStrengthCoach, id UCrf_X-KnNGBy75IGsPuI7AQ, 79,800 followers. Recent titles: 'What's the Minimum Exercise You Need Each Week | Dan John', 'Variety vs Repetition... | Dan John Podcast #380', 'How to Train 5–6 Days a Week Without Overtraining'."
-        }
-      ],
-      "rejected_identities": [
-        {
-          "platform": "youtube",
-          "handle": "@danjohn",
-          "channel_id": "",
-          "reason": "Handle returned 404; not his channel."
-        }
-      ],
-      "youtube_queries": [
-        "Dan John strength coach",
-        "Dan John interview strength",
-        "Dan John podcast",
-        "Dan John easy strength",
-        "Dan John loaded carries"
-      ],
-      "web_seeds": [
-        "https://medium.com/@danjohn84123/even-easier-strength-d7fc672eb9d",
-        "https://dragondoor.com/store/bio_dan_john",
-        "https://breakingmuscle.com/author/dan-john/",
-        "https://nsca.com/author/bio/6402/0"
-      ],
-      "feeds": [],
-      "method_terms": [
-        "easy strength",
-        "loaded carries",
-        "fundamental human movements",
-        "park bench bus bench",
-        "quadrants",
-        "armor building complex"
-      ],
-      "added": "coaches_circle"
-    },
-    {
       "id": "daru",
       "name": "Phil Daru",
       "name_he": "פיל דארו",
@@ -1408,6 +1348,67 @@
       ],
       "added": "coaches_circle",
       "removed": "Dvir, 2026-12-15: keep out of the circle"
+    },
+    {
+      "id": "danjohn",
+      "name": "Dan John",
+      "name_he": "דן ג'ון",
+      "seat": "strength",
+      "aliases": [
+        "dan john",
+        "daniel john",
+        "danjohn.net",
+        "easy strength",
+        "even easier strength",
+        "loaded carries",
+        "park bench bus bench",
+        "ג'ון",
+        "דן ג'ון"
+      ],
+      "domain": "simple_strength_for_athletes",
+      "notes": "VERY COMMON NAME: 'Dan John' collides with musicians, other people and the bare surname 'John'; always require strength context (strength coach, Easy Strength, kettlebell, loaded carries, Pavel). Do not match on 'john' alone. Easy Strength is co-authored with Pavel Tsatsouline; attribute book ideas to both unless Dan John is speaking. His own channel handle is @DanJohnStrengthCoach (the bare @danjohn handle 404s). Note: a lot of Easy Strength material online is third-party (Lift Vault, Boostcamp, Liftosaur); his own write-ups are on Medium (@danjohn84123) and his site danjohn.net.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@DanJohnStrengthCoach",
+          "channel_id": "UCrf_X-KnNGBy75IGsPuI7AQ",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Dan John', uploader_id @DanJohnStrengthCoach, id UCrf_X-KnNGBy75IGsPuI7AQ, 79,800 followers. Recent titles: 'What's the Minimum Exercise You Need Each Week | Dan John', 'Variety vs Repetition... | Dan John Podcast #380', 'How to Train 5–6 Days a Week Without Overtraining'."
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "youtube",
+          "handle": "@danjohn",
+          "channel_id": "",
+          "reason": "Handle returned 404; not his channel."
+        }
+      ],
+      "youtube_queries": [
+        "Dan John strength coach",
+        "Dan John interview strength",
+        "Dan John podcast",
+        "Dan John easy strength",
+        "Dan John loaded carries"
+      ],
+      "web_seeds": [
+        "https://medium.com/@danjohn84123/even-easier-strength-d7fc672eb9d",
+        "https://dragondoor.com/store/bio_dan_john",
+        "https://breakingmuscle.com/author/dan-john/",
+        "https://nsca.com/author/bio/6402/0"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "easy strength",
+        "loaded carries",
+        "fundamental human movements",
+        "park bench bus bench",
+        "quadrants",
+        "armor building complex"
+      ],
+      "added": "coaches_circle",
+      "removed": "Dvir, 2026-12-15: keep out (dislikes kettlebell / functional-movement style training)"
     }
   ],
   "pending": [
