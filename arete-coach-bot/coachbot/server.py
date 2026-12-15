@@ -45,6 +45,18 @@ class H(BaseHTTPRequestHandler):
             d["chunks"] = [dict(c) | {"evidence_he": EVID_HE.get(c["evidence_type"])} for c in
                            con.execute("SELECT seq,start_sec,end_sec,locator,text,evidence_type,tags FROM chunks WHERE item_id=? ORDER BY seq LIMIT 400", (iid,))]
             return self._send(200, d)
+        if u.path == "/api/cabinet/members":
+            from .cabinet import members
+            return self._send(200, members())
+        if u.path.startswith("/api/cabinet/profile/"):
+            from .cabinet import _b, lint, profiles
+            pid = u.path.rsplit("/", 1)[1]
+            p = profiles().get(pid)
+            if not p:
+                return self._send(404, {"error": "no profile"})
+            return self._send(200, {"id": p.id, "name": p.name, "name_he": p.name_he, "seat": p.seat, "seat_he": p.seat_he,
+                                    "sections": [{"title": k, "bullets": [_b(b) for b in v]} for k, v in p.sections().items()],
+                                    "empty_sections": p.empty_sections, "lint": lint(p)})
         if u.path == "/api/catalog":
             qs = parse_qs(u.query)
             con = connect()
@@ -56,13 +68,17 @@ class H(BaseHTTPRequestHandler):
         self._send(404, {"error": "not found"})
 
     def do_POST(self):
-        if urlparse(self.path).path != "/api/ask":
+        path = urlparse(self.path).path
+        if path not in ("/api/ask", "/api/cabinet"):
             return self._send(404, {"error": "not found"})
         n = int(self.headers.get("Content-Length", 0))
         body = json.loads(self.rfile.read(n) or b"{}")
         q = (body.get("q") or "").strip()
         if not q:
             return self._send(400, {"error": "empty question"})
+        if path == "/api/cabinet":
+            from .cabinet import ask_cabinet
+            return self._send(200, ask_cabinet(connect(), q, member_ids=body.get("members") or None, use_llm=body.get("llm")))
         res = answer(connect(), q, coach_ids=body.get("coaches") or None, use_llm=body.get("llm"),
                      source_types=body.get("types") or None, date_from=body.get("from") or None, date_to=body.get("to") or None)
         for s in res["sources"]:

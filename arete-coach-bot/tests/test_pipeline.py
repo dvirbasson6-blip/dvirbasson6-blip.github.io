@@ -127,3 +127,42 @@ class Attribution(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Cabinet(unittest.TestCase):
+    def setUp(self):
+        from coachbot import cabinet as C
+        self.C = C
+        self.p = C.parse_profile(FX / "SYNTHETIC_profile_nuckols.md")
+        self.p.id = "nuckols"
+        self._orig = C.profiles
+        C.profiles = lambda: {"nuckols": self.p}
+        self.tmp = tempfile.TemporaryDirectory()
+        self.con = connect(str(Path(self.tmp.name) / "c.sqlite"))
+
+    def tearDown(self):
+        self.C.profiles = self._orig
+        self.con.close(); self.tmp.cleanup()
+
+    def test_parse_sections_sources_and_application(self):
+        p = self.p
+        self.assertEqual(p.seat, "evidence")
+        self.assertEqual(p.name_he, "גרג נוקולס")
+        self.assertIn("תזונה", p.empty_sections)
+        self.assertEqual(p.unsourced, 1)
+        self.assertTrue(any(b.application for b in p.bullets))
+        self.assertTrue(any("1 bullets without" in x for x in self.C.lint(p)))
+
+    def test_cabinet_answer_cites_every_point_and_labels_application(self):
+        a = self.C.ask_cabinet(self.con, "כמה נפח אימון צריך ומה עם תדירות?", member_ids=["nuckols"], use_llm=False)
+        m = a["members"][0]
+        self.assertTrue(m["position"])
+        self.assertTrue(all(b["urls"] for b in m["position"]))
+        self.assertFalse(any(b["application"] for b in m["position"]))
+        self.assertIn("example.invalid", a["answer_md"])
+        self.assertNotIn("[מקור: http", a["answer_md"])  # raw markers turned into links
+
+    def test_cabinet_silent_member(self):
+        a = self.C.ask_cabinet(self.con, "מה דעתו על שחייה בים?", member_ids=["nuckols"], use_llm=False)
+        self.assertEqual(a["silent"], ["nuckols"])
+        self.assertIn("אף חבר", a["answer_md"])

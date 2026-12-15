@@ -37,6 +37,9 @@ def main(argv=None):
     l.add_argument("csv")
 
     a = sub.add_parser("ask", help="ask from the terminal"); a.add_argument("q"); a.add_argument("--coach", nargs="*"); a.add_argument("--llm", action="store_true"); a.add_argument("--json", action="store_true")
+    cb = sub.add_parser("cabinet", help="ask the coaches cabinet (round table over all profiles)")
+    cb.add_argument("q"); cb.add_argument("--member", nargs="*"); cb.add_argument("--llm", action="store_true"); cb.add_argument("--json", action="store_true")
+    sub.add_parser("cabinet-lint", help="check every profile: sources on every bullet, labelled applications, empty sections")
     s = sub.add_parser("serve", help="open the chat UI"); s.add_argument("--port", type=int, default=8765); s.add_argument("--host", default="127.0.0.1")
     pl = sub.add_parser("pilot", help="small real run: discover a batch for all coaches, process, report")
     pl.add_argument("--limit", type=int, default=None)
@@ -103,6 +106,19 @@ def main(argv=None):
             print(json.dumps(res, ensure_ascii=False, indent=2))
         else:
             print(res["answer_md"])
+    elif args.cmd == "cabinet":
+        from .cabinet import ask_cabinet
+        res = ask_cabinet(con, args.q, args.member, use_llm=args.llm or None)
+        print(json.dumps(res, ensure_ascii=False, indent=2) if args.json else res["answer_md"])
+    elif args.cmd == "cabinet-lint":
+        from .cabinet import lint, profiles
+        bad = 0
+        for pid, p in profiles().items():
+            probs = lint(p)
+            bad += bool(probs)
+            print(f"{pid:12} {len(p.bullets):3} bullets · {len({u for b in p.bullets for u in b.urls}):3} sources · empty: {len(p.empty_sections)}"
+                  + (f"  ⚠ {'; '.join(probs)}" if probs else "  ✓"))
+        print(f"{len(profiles())} profiles, {bad} with problems")
     elif args.cmd == "serve":
         from .server import serve
         serve(args.host, args.port)
