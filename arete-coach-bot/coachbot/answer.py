@@ -21,6 +21,7 @@ ATTR_HE = {
     "secondary": "מקור משני: צד שלישי מתאר את הגישה",
     "unverified": "ייחוס לא אומת",
     "mentioned": "רק מוזכר. לא מיוחס לו",
+    "library_book": "ספר מהספרייה שלך (המחבר מצוין במפרסם, לא חבר קבינט)",
 }
 EVID_HE = {"research": "מחקר/סקירת מחקר", "marketing": "תוכן שיווקי", "personal_experience": "ניסיון אישי",
            "demonstration": "הדגמה", "recommendation": "המלצת מאמן", "discussion": "דיון/הסבר"}

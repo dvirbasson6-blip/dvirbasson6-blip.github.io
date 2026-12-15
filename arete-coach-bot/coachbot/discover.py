@@ -297,7 +297,7 @@ SOURCES = {"youtube": youtube, "feeds": feeds, "research": research, "web": web}
 def run(con, coach_ids=None, sources=None, limit=None) -> dict:
     out = {}
     for c in coaches():
-        if coach_ids and c["id"] not in coach_ids:
+        if (coach_ids and c["id"] not in coach_ids) or c.get("kind") == "library":
             continue
         for s in sources or SOURCES:
             fn = SOURCES[s]

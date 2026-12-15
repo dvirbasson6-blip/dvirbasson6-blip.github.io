@@ -127,6 +127,9 @@ def search(con, q: str, coach_ids=None, k: int = 12, source_types=None, date_fro
 
 def cite_url(item_or_passage: dict) -> str:
     url = item_or_passage.get("canonical_url") or ""
+    m = re.match(r"עמ' (\d+)", item_or_passage.get("locator") or "")
+    if m and item_or_passage.get("platform") == "library":
+        return f"{url}#page={m.group(1)}"
     st = item_or_passage.get("start_sec")
     if st is not None and "youtube.com/watch" in url:
         return f"{url}&t={int(st)}s"

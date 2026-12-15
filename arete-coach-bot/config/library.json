@@ -1,0 +1,21 @@
+{
+  "_note": "Dvir's own books (Google Drive folder 'ספרים'). Titles and Drive links only: the book text lives in data/library/ (git-ignored) and is never committed, because this repo is public. Most books are NOT by cabinet members: they are served as 'library', with the book's author named, never attributed to a member unless 'coach' says so.",
+  "books": [
+    {"id": "jamieson_umc", "file": "jamieson_ultimate_mma_conditioning.txt", "title": "Ultimate MMA Conditioning", "author": "Joel Jamieson", "year": "2009", "coach": "jamieson",
+     "drive_id": "1wHyiZMLA8TEZ-MvnZGxfRZm1keETJ8iK", "page_marker": "\\n\\s*Page (\\d+)\\s*(?:\\n|$)", "coverage": "pages 1-69 only: the file is over the connector's 10MB download limit and its text reader returns the first ~80 pages"},
+    {"id": "zatsiorsky_sps", "file": "zatsiorsky_science_practice_strength.txt", "title": "Science and Practice of Strength Training (3rd ed.)", "author": "Vladimir Zatsiorsky, William Kraemer, Andrew Fry", "year": "2021", "coach": "library",
+     "drive_id": "10fUtu7wrlW29sF-dJnewZBvbWYheFaqM", "coverage": "first part only (text reader limit; no page numbers in the extract, so locators are approximate: 'section N')"},
+    {"id": "nsca_basics", "file": "nsca_basics_sc_manual.pdf", "title": "Basics of Strength and Conditioning Manual (NSCA)", "author": "William A. Sands, Jacob J. Wurth, Jennifer K. Hewit", "year": "", "coach": "library",
+     "drive_id": "13cktbUiadQPRO_caO1GZ2MJWWG99ikuK", "coverage": "full (105 pages)"},
+    {"id": "muaythai_footwork", "file": "muay_thai_footwork.pdf", "title": "Muay Thai: the footwork", "author": "", "year": "", "coach": "library",
+     "drive_id": "1fgGmUlR2X90JwIuQkxNEiVB2KoVI_nZQ", "coverage": "full (310 pages)"},
+    {"id": "crossfit_l1", "file": "crossfit_l1_guide.txt", "title": "CrossFit Level 1 Training Guide", "author": "CrossFit", "year": "", "coach": "library",
+     "drive_id": "150ZT-W4cGeexqJunK_JfDuqV-YhJgjQP", "coverage": "first part only (text reader limit; approximate locators)"},
+    {"id": "mental_training", "file": "art_of_mental_training.epub", "title": "The Art of Mental Training: A Guide to Performance Excellence", "author": "DC Gonzalez", "year": "", "coach": "library",
+     "drive_id": "1wU8X_zCG-G1payI9FGsTK7vrcPGeyTev", "coverage": "full"}
+  ],
+  "not_imported": [
+    {"title": "Mixed Martial Arts Book of Knowledge", "author": "BJ Penn", "drive_id": "1wOl_X24xK5_Nb5bOusENidxAEn8S_bUh", "reason": "scanned images, no text layer: needs OCR"},
+    {"title": "מדריך תוספי התזונה של ישראלבודי 2026", "drive_id": "1dyrit9jI8A_djqdgjKRscZV5YGGqnSUW", "reason": "password-protected PDF; Drive returns no text"}
+  ]
+}

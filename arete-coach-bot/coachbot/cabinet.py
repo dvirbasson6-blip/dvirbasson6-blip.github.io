@@ -129,6 +129,8 @@ def members() -> list[dict]:
     profs = profiles()
     out = []
     for c in coaches():
+        if c.get("kind") == "library":
+            continue
         p = profs.get(c["id"])
         out.append({"id": c["id"], "name": c["name"], "name_he": c["name_he"],
                     "seat": c.get("seat") or (p.seat if p else ""),
@@ -257,7 +259,7 @@ POSITION_EXCLUDE = ("מקורות מומלצים",)
 def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool | None = None) -> dict:
     from .search import detect_coaches, search
     profs = profiles()
-    asked = member_ids or detect_coaches(q) or [c["id"] for c in coaches() if c["id"] in profs]
+    asked = [x for x in (member_ids or detect_coaches(q) or [c["id"] for c in coaches() if c["id"] in profs]) if x != "library"]
     en, he = query_terms(q)
     cs = concepts(q)
     pool = [b for pr in profs.values() for b in pr.bullets] or [Bullet("", "", [])]
@@ -301,13 +303,13 @@ def ask_cabinet(con, q: str, member_ids=None, per_member: int = 3, use_llm: bool
     # processed primary passages (transcripts / articles) for the same members, when they exist
     primary = []
     if en and need:
-        r = search(con, q, coach_ids=asked, k=24)
+        r = search(con, q, coach_ids=asked + ["library"], k=24)
         for x in r["passages"]:
             if x.get("source_type") == "profile":
                 continue
             if need and score_bullet(Bullet("", x["text"], []), cs, weights)[1] < need:
                 continue  # same topic rule as the profiles: no hits on a context word alone
-            primary.append({"coach": x["coach"], "title": x["title"], "url": _cite(x), "loc": _loc(x),
+            primary.append({"coach": x["coach"], "title": x["title"], "url": _cite(x), "loc": _loc(x), "author": x.get("publisher"),
                             "attribution": x["attribution"], "text": x["text"][:600]})
     answered = [s for s in seats if s["position"]]
     out = {"question": q, "terms_en": en, "terms_he": he, "members": seats, "primary": primary,
@@ -349,7 +351,7 @@ def cabinet_md(a: dict) -> str:
     ans = [m for m in a["members"] if m["position"]]
     part = [m for m in a["members"] if m["partial"]]
     core = [m for m in a["members"] if m["core"]]
-    if not ans and not a["primary"] and not part and not core:
+    if not ans and not a["primary"] and not part and not core:  # nothing from members, transcripts or books
         L.append("**אף חבר קבינט לא מתייחס לזה בפרופיל שלו או במקורות המעובדים.**")
         L.append("נסה לנסח עם מונח מקצועי (למשל נפח, תדירות, כשל, חלבון, הכנה לתחרות, קונדישנינג), או בחר חברים ספציפיים.")
         return "\n".join(L)
@@ -372,10 +374,16 @@ def cabinet_md(a: dict) -> str:
         for m in part:
             b = m["partial"][0]
             L.append(f"- **{m['name_he']}:** {b['text']} {_links(b['urls'])}")
-    if a["primary"]:
+    prim = [p for p in a["primary"] if p["coach"] != "library"]
+    lib = [p for p in a["primary"] if p["coach"] == "library"]
+    if prim:
         L.append("\n### מתוך מקורות ראשוניים מעובדים (תמלילים/מאמרים)")
-        for p in a["primary"][:6]:
+        for p in prim[:6]:
             L.append(f"- [{p['title']}]({p['url']}) · {p['loc']}\n  > {p['text'][:280]}…")
+    if lib:
+        L.append("\n### מהספרייה שלך (ספרים, לא חברי קבינט)")
+        for p in lib[:4]:
+            L.append(f"- [{p['title']}]({p['url']}) · {p.get('author') or ''} · {p['loc']}\n  > {p['text'][:280]}…")
     silent = [m["name_he"] for m in a["members"] if m["id"] in a["silent"]]
     if silent:
         L.append(f"\n_אין בפרופיל התייחסות לנושא אצל: {', '.join(silent)}. זה לא אומר שאין להם עמדה, רק שלא מצאתי מקור._")

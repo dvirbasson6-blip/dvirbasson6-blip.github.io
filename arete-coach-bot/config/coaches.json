@@ -1139,6 +1139,22 @@
         "52 week fight camp"
       ],
       "added": "coaches_circle"
+    },
+    {
+      "id": "library",
+      "kind": "library",
+      "name": "Library",
+      "name_he": "הספרייה שלך",
+      "seat": "library",
+      "aliases": [],
+      "domain": "library",
+      "notes": "Dvir's own books (config/library.json). Not a cabinet member: each book is cited with its own author.",
+      "channels": [],
+      "rejected_identities": [],
+      "youtube_queries": [],
+      "web_seeds": [],
+      "feeds": [],
+      "method_terms": []
     }
   ],
   "replacement_candidates": [
