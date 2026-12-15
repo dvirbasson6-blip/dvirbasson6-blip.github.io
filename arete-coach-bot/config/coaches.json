@@ -897,6 +897,46 @@
       "added": "coaches_circle"
     },
     {
+      "id": "sapir",
+      "name": "Amit Sapir",
+      "name_he": "עמית ספיר",
+      "seat": "strength",
+      "aliases": [
+        "amit sapir",
+        "sapir",
+        "עמית ספיר",
+        "ספיר"
+      ],
+      "domain": "powerlifting_bodybuilding",
+      "notes": "Added 2026-12-15 at Dvir's request (he knows and trusts him): IFBB Pro and elite raw powerlifter. Dvir's own podcast 'מעבר לכח' ep. 1 is a source; Dvir's own statements there are never attributed to Sapir.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@ifbbproamitsapir3936",
+          "channel_id": "UCMMPgwKfebNWHrdl_nWx5Lw",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'IFBB PRO AMIT SAPIR'; training clips (squat 645x3, deadlift 585x6, contest prep)"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "amit sapir",
+        "עמית ספיר",
+        "amit sapir interview"
+      ],
+      "web_seeds": [
+        "https://barbend.com/author/amit-sapir/",
+        "https://www.openpowerlifting.org/u/amitsapir"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "raw with wraps",
+        "squat"
+      ],
+      "added": "coaches_circle"
+    },
+    {
       "id": "sullivan",
       "name": "Jordan Sullivan (The Fight Dietitian)",
       "name_he": "ג'ורדן סאליבן",
