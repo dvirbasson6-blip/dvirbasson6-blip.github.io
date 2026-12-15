@@ -1,5 +1,5 @@
 # דוח כיסוי: בוט הידע של ARETE
-_נוצר: 2026-12-15T00:55:04Z_
+_נוצר: 2026-12-15T01:25:33Z_
 
 מקרא: **אותרו**: פריטים בקטלוג (כולל כפילויות וחסומים). **מעובד**: יש תמליל או טקסט מאונדקס. **ממתין**: טרם עובד. **חסום**: הגישה נכשלה (הסיבה מופיעה בטבלה). **מטא בלבד**: יש כותרת וקישור בלבד. **חלש**: המאמן רק מוזכר, לא נכלל בתשובות.
 
@@ -8,24 +8,22 @@ _נוצר: 2026-12-15T00:55:04Z_
 | מאמן | אותרו | ייחוס ראשוני/מותג | אורח/מופיע | משני | חלש/נדחה | מעובד | ממתין | חסום | ללא תמליל | מטא בלבד | כפילויות | מקטעים |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ג׳ון מדוז (John Meadows) | 3928 | 3864 | 57 | 4 | 3 | 0 | 3784 | 17 | 0 | 127 | 0 | 0 |
-| האני רמבוד (Hany Rambod) | 3431 | 2508 | 25 | 0 | 898 | 0 | 3390 | 6 | 0 | 35 | 0 | 0 |
-| כריס אצטו (Chris Aceto) | 9642 | 696 | 40 | 7 | 8899 | 0 | 9585 | 1 | 0 | 56 | 0 | 0 |
-| אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 133 | 7 | 0 | 0 | 0 | 0 |
+| האני רמבוד (Hany Rambod) | 3431 | 2508 | 25 | 0 | 898 | 0 | 3375 | 21 | 0 | 35 | 0 | 0 |
+| כריס אצטו (Chris Aceto) | 9642 | 696 | 40 | 7 | 8899 | 0 | 9570 | 16 | 0 | 56 | 0 | 0 |
+| אד כהן (Ed Coan) | 140 | 0 | 116 | 8 | 16 | 0 | 123 | 17 | 0 | 0 | 0 | 0 |
 | גרג נוקולס (Greg Nuckols) | 559 | 464 | 65 | 14 | 16 | 3 | 535 | 13 | 0 | 8 | 0 | 551 |
-| אלן אראגון (Alan Aragon) | 117 | 0 | 83 | 1 | 33 | 0 | 117 | 0 | 0 | 0 | 0 | 0 |
-| ג'וש בראיינט (Josh Bryant) | 1136 | 1077 | 34 | 1 | 24 | 0 | 1109 | 0 | 0 | 27 | 0 | 0 |
-| צ'אד ווסלי סמית' (Chad Wesley Smith) | 1975 | 888 | 39 | 1 | 1047 | 0 | 1916 | 0 | 0 | 59 | 0 | 0 |
-| דן ג'ון (Dan John) | 3110 | 3082 | 22 | 3 | 3 | 0 | 3106 | 0 | 0 | 4 | 0 | 0 |
+| אלן אראגון (Alan Aragon) | 117 | 0 | 83 | 1 | 33 | 11 | 102 | 4 | 0 | 0 | 0 | 734 |
+| ג'וש בראיינט (Josh Bryant) | 1136 | 1077 | 34 | 1 | 24 | 0 | 1094 | 15 | 0 | 27 | 0 | 0 |
+| צ'אד ווסלי סמית' (Chad Wesley Smith) | 1975 | 888 | 39 | 1 | 1047 | 1 | 1901 | 14 | 0 | 59 | 0 | 66 |
 | פיל דארו (Phil Daru) | 1576 | 1507 | 60 | 0 | 9 | 9 | 1550 | 6 | 0 | 11 | 0 | 388 |
-| אנדי גלפין (Andy Galpin) | 327 | 233 | 59 | 1 | 34 | 0 | 322 | 0 | 0 | 5 | 0 | 0 |
 | אריק הלמס (Eric Helms) | 1986 | 1845 | 85 | 3 | 53 | 0 | 1935 | 15 | 0 | 36 | 0 | 0 |
-| מנו הנסלמנס (Menno Henselmans) | 474 | 383 | 43 | 2 | 46 | 0 | 471 | 0 | 0 | 3 | 0 | 0 |
 | ג'ואל ג'יימיסון (Joel Jamieson) | 157 | 50 | 80 | 3 | 24 | 2 | 133 | 14 | 0 | 8 | 0 | 225 |
-| בראד שונפלד (Brad Schoenfeld) | 111 | 0 | 85 | 1 | 25 | 0 | 111 | 0 | 0 | 0 | 0 | 0 |
-| מייק טושרר (Mike Tuchscherer) | 1160 | 1081 | 50 | 7 | 22 | 0 | 1143 | 0 | 0 | 17 | 0 | 0 |
+| בראד שונפלד (Brad Schoenfeld) | 111 | 0 | 85 | 1 | 25 | 2 | 96 | 13 | 0 | 0 | 0 | 249 |
+| מייק טושרר (Mike Tuchscherer) | 1160 | 1081 | 50 | 7 | 22 | 5 | 1128 | 9 | 1 | 17 | 0 | 477 |
 | סבסטיאן אורב (Sebastian Oreb) | 354 | 298 | 34 | 1 | 21 | 0 | 346 | 0 | 0 | 8 | 0 | 0 |
 | ג'ורדן סאליבן (Jordan Sullivan (The Fight Dietitian)) | 406 | 338 | 39 | 1 | 28 | 0 | 391 | 0 | 0 | 15 | 0 | 0 |
-| הספרייה שלך (Library) | 6 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 1299 |
+| סטן אפרדינג (Stan Efferding) | 211 | 104 | 92 | 4 | 11 | 0 | 205 | 0 | 0 | 6 | 0 | 0 |
+| הספרייה שלך (Library) | 4 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 810 |
 
 ## ג׳ון מדוז (John Meadows)
 
@@ -78,7 +76,7 @@ _נוצר: 2026-12-15T00:55:04Z_
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
 | youtube | short | 2006 | 0 | 0 | 2006 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | video | 517 | 0 | 5 | 512 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 517 | 0 | 20 | 497 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 8 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | stream | 2 | 0 | 0 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 1 | 0 | 1 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
@@ -103,9 +101,9 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube:@hanyrambod_FST7/videos` | 2026-11-25T00:04 | ok | 318 | 280 | 318 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 2520 × `pending` / טרם נבדק: טרם עובד
+- 2505 × `pending` / טרם נבדק: טרם עובד
+- 20 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 8 × `metadata_only` / טרם נבדק: טרם עובד
-- 5 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 223 · קידום מוצר: 183
@@ -120,8 +118,8 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 490 | 0 | 0 | 490 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 251 | 0 | 0 | 251 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 490 | 0 | 10 | 480 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | stream | 251 | 0 | 5 | 246 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 1 | 0 | 1 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 1 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | short | 1 | 0 | 0 | 1 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
@@ -142,7 +140,8 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube:@rxmuscle/videos` | 2026-11-25T00:07 | ok | 8756 | 8735 | 8756 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 742 × `pending` / טרם נבדק: טרם עובד
+- 727 × `pending` / טרם נבדק: טרם עובד
+- 15 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 1 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 - 1 × `metadata_only` / טרם נבדק: טרם עובד
 
@@ -158,7 +157,7 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 124 | 0 | 5 | 119 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 124 | 0 | 15 | 109 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | web | index_page | 2 | 0 | 2 | 2 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
 **בדיקות מקור אחרונות:**
@@ -176,8 +175,8 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube-search:Ed Coan squat technique` | 2026-11-25T00:07 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
 
 **סיבות לחוסר כיסוי:**
-- 119 × `pending` / טרם נבדק: טרם עובד
-- 5 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
+- 109 × `pending` / טרם נבדק: טרם עובד
+- 15 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 2 × `pending` / חסום: רשת: host not reachable from this environment (network policy / DNS)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 0
@@ -239,7 +238,9 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 84 | 0 | 0 | 84 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 84 | 11 | 4 | 69 | 2015–2026 |
+
+**לפי שנה (פריטים עם תאריך ידוע):** 2015: 1 · 2022: 5 · 2023: 2 · 2024: 2 · 2026: 1
 
 **בדיקות מקור אחרונות:**
 
@@ -253,9 +254,11 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube-search:Alan Aragon protein` | 2026-12-15T00:32 | partial | 40 | 14 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
 
 **סיבות לחוסר כיסוי:**
-- 84 × `pending` / טרם נבדק: טרם עובד
+- 69 × `pending` / טרם נבדק: טרם עובד
+- 3 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
+- 1 × `failed` / הגבלת קצב: HTTP 429 from YouTube. Retry later at a slower pace
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 3
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 6
 
 ## ג'וש בראיינט (Josh Bryant)
 
@@ -270,7 +273,7 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 1069 | 0 | 0 | 1069 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 1069 | 0 | 15 | 1054 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 27 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | short | 16 | 0 | 0 | 16 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 
@@ -290,8 +293,9 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube:@jailhousestrong/videos` | 2026-12-15T00:32 | ok | 1034 | 1034 | 1034 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 1085 × `pending` / טרם נבדק: טרם עובד
+- 1070 × `pending` / טרם נבדק: טרם עובד
 - 27 × `metadata_only` / טרם נבדק: טרם עובד
+- 15 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
 
@@ -307,9 +311,11 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 894 | 0 | 0 | 894 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 894 | 1 | 14 | 879 | 2017–2017 |
 | youtube | short | 32 | 0 | 0 | 32 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 2 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**לפי שנה (פריטים עם תאריך ידוע):** 2017: 1
 
 **בדיקות מקור אחרונות:**
 
@@ -327,46 +333,11 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube:@JuggernautTrainingSystems/videos` | 2026-12-15T00:33 | ok | 1402 | 1402 | 1402 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 926 × `pending` / טרם נבדק: טרם עובד
+- 911 × `pending` / טרם נבדק: טרם עובד
+- 14 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 - 2 × `metadata_only` / טרם נבדק: טרם עובד
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 888 · קידום מוצר: 1
-
-## דן ג'ון (Dan John)
-
-> VERY COMMON NAME: 'Dan John' collides with musicians, other people and the bare surname 'John'; always require strength context (strength coach, Easy Strength, kettlebell, loaded carries, Pavel). Do not match on 'john' alone. Easy Strength is co-authored with Pavel Tsatsouline; attribute book ideas to both unless Dan John is speaking. His own channel handle is @DanJohnStrengthCoach (the bare @danjohn handle 404s). Note: a lot of Easy Strength material online is third-party (Lift Vault, Boostcamp, Liftosaur); his own write-ups are on Medium (@danjohn84123) and his site danjohn.net.
-
-- ❌ זהות שנדחתה: `@danjohn`: Handle returned 404; not his channel.
-- ✅ `@DanJohnStrengthCoach` (own): yt-dlp: channel 'Dan John', uploader_id @DanJohnStrengthCoach, id UCrf_X-KnNGBy75IGsPuI7AQ, 79,800 followers. Recent titles: 'What's the Minimum Exercise You Need Each Week | Dan John', 'Variety vs Repetition... | Dan John Podcast #380', 'How to Train 5–6 Days a Week Without Overtraining'.
-
-**לפי פלטפורמה וסוג:**
-
-| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
-|---|---|---|---|---|---|---|
-| youtube | video | 2906 | 0 | 0 | 2906 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 197 | 0 | 0 | 197 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 4 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-
-**בדיקות מקור אחרונות:**
-
-| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
-|---|---|---|---|---|---|---|
-| `youtube-search:Dan John easy strength` | 2026-12-15T00:34 | partial | 40 | 2 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Dan John interview strength` | 2026-12-15T00:34 | partial | 40 | 19 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Dan John loaded carries` | 2026-12-15T00:34 | partial | 40 | 2 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Dan John podcast` | 2026-12-15T00:34 | partial | 40 | 0 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Dan John strength coach` | 2026-12-15T00:34 | partial | 40 | 5 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube:@DanJohnStrengthCoach/playlists` | 2026-12-15T00:34 | ok | 4 | 4 | 4 (yt-dlp playlist_count) | full pagination |
-| `youtube:@DanJohnStrengthCoach/shorts` | 2026-12-15T00:34 | ok | 197 | 197 | 197 (yt-dlp playlist_count) | full pagination |
-| `youtube:@DanJohnStrengthCoach/streams` | 2026-12-15T00:34 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @DanJohnStrengthCoach: This channel does not have a streams tab
- |
-| `youtube:@DanJohnStrengthCoach/videos` | 2026-12-15T00:34 | ok | 2881 | 2881 | 2881 (yt-dlp playlist_count) | full pagination |
-
-**סיבות לחוסר כיסוי:**
-- 3103 × `pending` / טרם נבדק: טרם עובד
-- 4 × `metadata_only` / טרם נבדק: טרם עובד
-
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 888 · קידום מוצר: 2
 
 ## פיל דארו (Phil Daru)
 
@@ -407,44 +378,6 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 15
 
-## אנדי גלפין (Andy Galpin)
-
-> Own channel @drandygalpin ('Andy Galpin') hosts the Perform podcast, mostly interviews with guests (Ben House, Brian MacKenzie, John Rusin, Mike Roberts...) - many claims there are the guest's, attribute per speaker. His best-known long-form teaching is as a guest on Huberman Lab (6-part Guest Series + 'Essentials' cuts) on Andrew Huberman's channel (UC2D2CMWXMOVWx7giW1n3LIg), not his own; also Diary of a CEO, Tim Ferriss, Peter Attia. Affiliation differs by date: Cal State Fullerton (kinesiology prof, Center for Sport Performance) earlier; Parker University (Human Performance Center) later. UFC work is reported (team page names Brian Ortega, Tatiana Suarez) but he has little MMA-specific published method; his content is general physiology. Huberman episodes have sponsors (LMNT, Momentous etc.); 'Galpin Equation' numbers circulate mainly via third-party sites.
-
-- ❌ זהות שנדחתה: `UCCY7VrOEmHlD7D1DPkLkuWQ`: channel 'Desh Monitor' re-uploads Galpin clips ('Dr. Andy Galpin: Burn Fat 24/7 With This Science-Backed Method'); not his channel, likely unofficial
-- ❌ זהות שנדחתה: `UC2D2CMWXMOVWx7giW1n3LIg`: Andrew Huberman's channel; Galpin is a guest there (Guest Series) - use as a source, not as his own channel
-- ✅ `@drandygalpin` (own): yt-dlp: channel 'Andy Galpin', id UCe3R2e3zYxWwIhMKV36Qhkw, uploader_id @drandygalpin (follower count not returned); recent titles 'The Truth About Weight Gain After a Diet | Dr. Ben House & Dr. Andy Galpin', 'Why Aerobic Efficiency Matters More Than VO2 Max | Brian MacKenzie'; search hits 'Build Muscle Size, Strength & Power With Science-Backed Programs | Perform with Dr. Andy Galpin'
-
-**לפי פלטפורמה וסוג:**
-
-| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
-|---|---|---|---|---|---|---|
-| youtube | video | 264 | 0 | 0 | 264 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 24 | 0 | 0 | 24 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 5 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-
-**בדיקות מקור אחרונות:**
-
-| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
-|---|---|---|---|---|---|---|
-| `youtube-search:Andy Galpin` | 2026-12-15T00:35 | partial | 40 | 11 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Andy Galpin Huberman` | 2026-12-15T00:35 | partial | 40 | 13 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Andy Galpin UFC fighter` | 2026-12-15T00:35 | partial | 40 | 34 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Andy Galpin interview` | 2026-12-15T00:35 | partial | 40 | 25 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Andy Galpin podcast` | 2026-12-15T00:35 | partial | 40 | 3 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Andy Galpin strength hypertrophy endurance` | 2026-12-15T00:35 | partial | 40 | 8 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube:@drandygalpin/playlists` | 2026-12-15T00:35 | ok | 5 | 5 | 5 (yt-dlp playlist_count) | full pagination |
-| `youtube:@drandygalpin/shorts` | 2026-12-15T00:35 | ok | 24 | 24 | 24 (yt-dlp playlist_count) | full pagination |
-| `youtube:@drandygalpin/streams` | 2026-12-15T00:35 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @drandygalpin: This channel does not have a streams tab
- |
-| `youtube:@drandygalpin/videos` | 2026-12-15T00:35 | ok | 204 | 204 | 204 (yt-dlp playlist_count) | full pagination |
-
-**סיבות לחוסר כיסוי:**
-- 288 × `pending` / טרם נבדק: טרם עובד
-- 5 × `metadata_only` / טרם נבדק: טרם עובד
-
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 2
-
 ## אריק הלמס (Eric Helms)
 
 > No personal YouTube channel verified. Team3DMJ (@Team3DMJ) is the 3D Muscle Journey brand channel, co-hosted by several coaches (Jeff Alberts, Brad, Brian Minor, Alberto Nunez, earlier Andrea Valdez); recent uploads (e.g., 'Coach Jeff Alberts Origins', '50 Rep Bench Press Challenge') may not feature Helms at all - attribute a 3DMJ video to Helms only if he is named in title/description. Many papers co-authored with Aragon, Schoenfeld, Zourdos, Refalo, Trexler - attribute to all authors. Affiliation: Sports Performance Research Institute New Zealand (SPRINZ), AUT - not Massey. Also co-founder of MASS research review (with Stronger By Science team).
@@ -484,42 +417,6 @@ _נוצר: 2026-12-15T00:55:04Z_
 - 15 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 1845 · קידום מוצר: 6
-
-## מנו הנסלמנס (Menno Henselmans)
-
-> Own YouTube channel confirmed (@menno.henselmans). Covers both training and nutrition for natural lifters; seat set to nutrition because of his protein meta-analysis work, but most of his output is hypertrophy training. 'Bayesian Bodybuilding' is his former brand, now retired in favor of the Henselmans PT Course. Not a PhD per search results (former business consultant in statistical data analysis). Alias 'menno' is short and generic; prefer full name. Also appears on RP channel and many podcasts (Chris Williamson, Revive Stronger).
-
-- ❌ זהות שנדחתה: `@MennoHenselmans`: handle variant did not resolve; real handle is @menno.henselmans
-- ✅ `@menno.henselmans` (own): yt-dlp: channel 'Menno Henselmans', id UCmO2dykYM3nlb5BtsXxp9ZQ, uploader_id @menno.henselmans (follower count not returned); titles 'Carbs Are Massively Overrated for Muscle Growth', 'Do you really need 1 g/lb protein to build muscle? [New research]', 'Full-body training DOMINATES to build muscle'
-
-**לפי פלטפורמה וסוג:**
-
-| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
-|---|---|---|---|---|---|---|
-| youtube | video | 252 | 0 | 0 | 252 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | short | 173 | 0 | 0 | 173 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | playlist | 3 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-
-**בדיקות מקור אחרונות:**
-
-| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
-|---|---|---|---|---|---|---|
-| `youtube-search:Menno Henselmans` | 2026-12-15T00:36 | partial | 40 | 4 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Menno Henselmans interview` | 2026-12-15T00:36 | partial | 40 | 38 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Menno Henselmans podcast` | 2026-12-15T00:36 | partial | 40 | 23 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Menno Henselmans protein` | 2026-12-15T00:36 | partial | 40 | 19 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube-search:Menno Henselmans training frequency` | 2026-12-15T00:36 | partial | 40 | 7 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
-| `youtube:@menno.henselmans/playlists` | 2026-12-15T00:36 | ok | 3 | 3 | 3 (yt-dlp playlist_count) | full pagination |
-| `youtube:@menno.henselmans/shorts` | 2026-12-15T00:35 | ok | 173 | 173 | 173 (yt-dlp playlist_count) | full pagination |
-| `youtube:@menno.henselmans/streams` | 2026-12-15T00:36 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @menno.henselmans: This channel does not have a streams tab
- |
-| `youtube:@menno.henselmans/videos` | 2026-12-15T00:35 | ok | 207 | 207 | 207 (yt-dlp playlist_count) | full pagination |
-
-**סיבות לחוסר כיסוי:**
-- 425 × `pending` / טרם נבדק: טרם עובד
-- 3 × `metadata_only` / טרם נבדק: טרם עובד
-
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 0
 
 ## ג'ואל ג'יימיסון (Joel Jamieson)
 
@@ -572,7 +469,9 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 86 | 0 | 0 | 86 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 86 | 2 | 13 | 71 | 2021–2025 |
+
+**לפי שנה (פריטים עם תאריך ידוע):** 2021: 1 · 2025: 1
 
 **בדיקות מקור אחרונות:**
 
@@ -585,9 +484,11 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube-search:Brad Schoenfeld training to failure` | 2026-12-15T00:38 | partial | 40 | 15 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
 
 **סיבות לחוסר כיסוי:**
-- 86 × `pending` / טרם נבדק: טרם עובד
+- 71 × `pending` / טרם נבדק: טרם עובד
+- 12 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
+- 1 × `failed` / הגבלת קצב: HTTP 429 from YouTube. Retry later at a slower pace
 
-**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 1
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 2
 
 ## מייק טושרר (Mike Tuchscherer)
 
@@ -601,12 +502,12 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| youtube | video | 1011 | 0 | 0 | 1011 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | video | 1011 | 5 | 8 | 998 | 2018–2025 |
 | youtube | short | 101 | 0 | 0 | 101 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
 | youtube | playlist | 17 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
-| youtube | stream | 9 | 0 | 0 | 9 | 2026–2026 |
+| youtube | stream | 9 | 0 | 1 | 7 | 2026–2026 |
 
-**לפי שנה (פריטים עם תאריך ידוע):** 2026: 1
+**לפי שנה (פריטים עם תאריך ידוע):** 2018: 3 · 2020: 1 · 2025: 1 · 2026: 1
 
 **בדיקות מקור אחרונות:**
 
@@ -623,8 +524,11 @@ _נוצר: 2026-12-15T00:55:04Z_
 | `youtube:@ReactiveTrainingSystems/videos` | 2026-12-15T00:38 | ok | 954 | 954 | 954 (yt-dlp playlist_count) | full pagination |
 
 **סיבות לחוסר כיסוי:**
-- 1121 × `pending` / טרם נבדק: טרם עובד
+- 1106 × `pending` / טרם נבדק: טרם עובד
 - 17 × `metadata_only` / טרם נבדק: טרם עובד
+- 7 × `failed` / חסום: בדיקת בוט של YouTube: YouTube bot check (common from cloud/datacenter IPs)
+- 2 × `failed` / הגבלת קצב: HTTP 429 from YouTube. Retry later at a slower pace
+- 1 × `no_transcript` / נגיש: no captions available (manual or auto)
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 1081 · קידום מוצר: 0
 
@@ -705,6 +609,41 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 **דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 6
 
+## סטן אפרדינג (Stan Efferding)
+
+> Added 2026-12-15 at Dvir's request (recommended by Amit; Jon Jones' heavyweight physique coach), on his condition: only if there is enough real material to cite. Vertical Diet is his commercial product: promotional sources flagged.
+
+- ✅ `@stanefferding` (own): yt-dlp: channel 'Stan Efferding', uploader_id @stanefferding, ~86 videos (series 'Rhino's Rhants', 'Rhino's Meals in a Minute')
+
+**לפי פלטפורמה וסוג:**
+
+| פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
+|---|---|---|---|---|---|---|
+| youtube | video | 182 | 0 | 0 | 182 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | short | 12 | 0 | 0 | 12 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+| youtube | playlist | 6 | 0 | 0 | 0 | לא ידוע (חיפוש שטוח לא מחזיר תאריך) |
+
+**בדיקות מקור אחרונות:**
+
+| מקור | נבדק | סטטוס | נמצאו | חדשים | סך ידוע | הערה |
+|---|---|---|---|---|---|---|
+| `research` | 2026-12-15T01:14 | skipped | 0 | 0 | לא ידוע | no research author configured for this coach |
+| `youtube-search:stan efferding` | 2026-12-15T01:14 | partial | 40 | 31 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:stan efferding interview` | 2026-12-15T01:14 | partial | 40 | 29 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:stan efferding jon jones` | 2026-12-15T01:14 | partial | 40 | 30 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube-search:stan efferding vertical diet` | 2026-12-15T01:14 | partial | 40 | 17 | לא ידוע | YouTube search returns a ranked sample (top 40), not a complete list |
+| `youtube:@stanefferding/playlists` | 2026-12-15T01:14 | ok | 6 | 6 | 6 (yt-dlp playlist_count) | full pagination |
+| `youtube:@stanefferding/shorts` | 2026-12-15T01:14 | ok | 12 | 12 | 12 (yt-dlp playlist_count) | full pagination |
+| `youtube:@stanefferding/streams` | 2026-12-15T01:14 | טרם נבדק | 0 | 0 | לא ידוע | ERROR: [youtube:tab] @stanefferding: This channel does not have a streams tab
+ |
+| `youtube:@stanefferding/videos` | 2026-12-15T01:13 | ok | 86 | 86 | 86 (yt-dlp playlist_count) | full pagination |
+
+**סיבות לחוסר כיסוי:**
+- 194 × `pending` / טרם נבדק: טרם עובד
+- 6 × `metadata_only` / טרם נבדק: טרם עובד
+
+**דגלים:** הועלו אחרי פטירה: 0 · דובר לא מאומת: 0 · קידום מוצר: 6
+
 ## הספרייה שלך (Library)
 
 > Dvir's own books (config/library.json). Not a cabinet member: each book is cited with its own author.
@@ -714,7 +653,7 @@ _נוצר: 2026-12-15T00:55:04Z_
 
 | פלטפורמה | סוג | אותרו | מעובד | חסום | ממתין | טווח שנים |
 |---|---|---|---|---|---|---|
-| library | book | 6 | 6 | 0 | 0 | 2021–2021 |
+| library | book | 4 | 4 | 0 | 0 | 2021–2021 |
 
 **לפי שנה (פריטים עם תאריך ידוע):** 2021: 1
 
