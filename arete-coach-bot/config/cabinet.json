@@ -37,7 +37,8 @@
       "members": [
         "aceto",
         "aragon",
-        "sullivan"
+        "sullivan",
+        "efferding"
       ]
     },
     {
@@ -64,6 +65,10 @@
       "combat"
     ],
     "cwsmith": [
+      "combat"
+    ],
+    "efferding": [
+      "strength",
       "combat"
     ]
   }

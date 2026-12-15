@@ -1070,6 +1070,49 @@
       "added": "coaches_circle"
     },
     {
+      "id": "efferding",
+      "name": "Stan Efferding",
+      "name_he": "סטן אפרדינג",
+      "seat": "nutrition",
+      "aliases": [
+        "stan efferding",
+        "efferding",
+        "the rhino",
+        "vertical diet",
+        "rhinos rhants",
+        "סטן אפרדינג",
+        "אפרדינג"
+      ],
+      "domain": "nutrition_strength_bodybuilding",
+      "notes": "Added 2026-12-15 at Dvir's request (recommended by Amit; Jon Jones' heavyweight physique coach), on his condition: only if there is enough real material to cite. Vertical Diet is his commercial product: promotional sources flagged.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@stanefferding",
+          "channel_id": "UCRU56ygwaf0fUpq40cDdlCA",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp: channel 'Stan Efferding', uploader_id @stanefferding, ~86 videos (series 'Rhino's Rhants', 'Rhino's Meals in a Minute')"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "stan efferding",
+        "stan efferding interview",
+        "stan efferding vertical diet",
+        "stan efferding jon jones"
+      ],
+      "web_seeds": [],
+      "feeds": [],
+      "method_terms": [
+        "vertical diet",
+        "rhino",
+        "micronutrients",
+        "digestion"
+      ],
+      "added": "coaches_circle"
+    },
+    {
       "id": "library",
       "kind": "library",
       "name": "Library",
