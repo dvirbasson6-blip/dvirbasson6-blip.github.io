@@ -418,6 +418,33 @@
     ],
     "משולב": [
       "concurrent training"
+    ],
+    "שנ\"צ": [
+      "nap",
+      "napping"
+    ],
+    "שינת צהריים": [
+      "nap",
+      "napping"
+    ],
+    "תנומה": [
+      "nap",
+      "napping"
+    ],
+    "קפה": [
+      "caffeine",
+      "coffee"
+    ],
+    "זיכרון": [
+      "memory"
+    ],
+    "קוגניציה": [
+      "cognition",
+      "cognitive"
+    ],
+    "חוסר שינה": [
+      "sleep deprivation",
+      "sleep loss"
     ]
   }
 }
