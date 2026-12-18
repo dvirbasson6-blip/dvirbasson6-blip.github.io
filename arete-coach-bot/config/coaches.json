@@ -1077,6 +1077,30 @@
       "added": "coaches_circle"
     },
     {
+      "id": "studies",
+      "kind": "research",
+      "name": "Research desk",
+      "name_he": "שולחן המחקר (לא מאמן)",
+      "seat": "evidence",
+      "aliases": [
+        "מחקרים",
+        "שולחן המחקר"
+      ],
+      "domain": "research_topics",
+      "notes": "Not a coach: topic dossiers of studies and reviews (added 2026-12-18: creatine & cognition, sleep deprivation, head injury). Bullets written from abstracts/search summaries.",
+      "channels": [],
+      "rejected_identities": [],
+      "youtube_queries": [],
+      "web_seeds": [],
+      "feeds": [],
+      "method_terms": [
+        "creatine",
+        "cognition",
+        "sleep",
+        "tbi"
+      ]
+    },
+    {
       "id": "library",
       "kind": "library",
       "name": "Library",
