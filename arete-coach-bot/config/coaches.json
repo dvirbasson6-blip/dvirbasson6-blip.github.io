@@ -1119,6 +1119,128 @@
       "web_seeds": [],
       "feeds": [],
       "method_terms": []
+    },
+    {
+      "id": "reinold",
+      "name": "Mike Reinold",
+      "name_he": "מייק ריינולד",
+      "seat": "physio",
+      "aliases": [
+        "mike reinold",
+        "michael reinold",
+        "reinold",
+        "mike reinold dpt",
+        "מייק ריינולד",
+        "ריינולד"
+      ],
+      "domain": "sports physical therapy: hip (FAI, labrum, glute strength), squat/deadlift pain, load management, shoulder and knee rehab",
+      "notes": "PT, DPT, ATC, CSCS, C-PS. Co-founder/president of Champion PT and Performance (Boston). Former Boston Red Sox head athletic trainer and head physical therapist (2006-2012); Chicago White Sox senior medical advisor (2018). Large free archive at mikereinold.com with podcast transcripts; Inner Circle is paid and was not used. Many guest posts on his site carry his name in metadata: check the byline before citing. SCS not on his current bio.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@Mikereinold",
+          "channel_id": "UCwkXUCMhKIEfYNZW93alr6g",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "mikereinold.com links to youtube.com/user/mikereinoldblog; video info.json gives channel 'Mike Reinold', channel_id UCwkXUCMhKIEfYNZW93alr6g; podcast pages on his site embed these videos"
+        },
+        {
+          "platform": "web",
+          "handle": "mikereinold.com",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "About page signed 'Mike Reinold, DPT, ATC, CSCS, C-PS'; articles and podcast transcripts"
+        },
+        {
+          "platform": "web",
+          "handle": "championptandperformance.com",
+          "channel_id": "",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "linked from mikereinold.com/about as his clinic (co-founder)"
+        },
+        {
+          "platform": "instagram",
+          "handle": "@mikereinold",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "linked from mikereinold.com; public page needs login, so no posts were read"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "web",
+          "handle": "championpt.com",
+          "channel_id": "",
+          "reason": "parked domain (redirects to /lander), not his clinic; real clinic site is championptandperformance.com"
+        },
+        {
+          "platform": "instagram",
+          "handle": "@mike_reinold",
+          "channel_id": "",
+          "reason": "not the handle linked from his own site (@mikereinold); not checked"
+        }
+      ],
+      "youtube_queries": [
+        "Mike Reinold FAI",
+        "Mike Reinold hip impingement",
+        "Mike Reinold deadlift",
+        "Mike Reinold squat",
+        "Ask Mike Reinold podcast hip",
+        "Mike Reinold low back pain"
+      ],
+      "web_seeds": [
+        "https://mikereinold.com/post-sitemap.xml",
+        "https://mikereinold.com/about/",
+        "https://mikereinold.com/6-hip-mobility-drills-everyone-should-perform/",
+        "https://mikereinold.com/should-everyone-deadlift/"
+      ],
+      "feeds": [
+        "https://mikereinold.com/feed/",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCwkXUCMhKIEfYNZW93alr6g"
+      ],
+      "method_terms": [
+        "true hip flexor stretch",
+        "hip clam with a plus",
+        "kneeling hip thrust",
+        "mobility control load",
+        "functional stability training",
+        "rotary stability plank",
+        "regen day",
+        "proximal stability distal mobility",
+        "speed bumps not roadblocks",
+        "graded exposure"
+      ],
+      "credentials_verified": [
+        {
+          "claim": "DPT, ATC, CSCS, C-PS; physical therapist, athletic trainer and strength coach; co-founder and president of Champion PT and Performance",
+          "source": "https://mikereinold.com/about/",
+          "how": "read his own About page (primary)"
+        },
+        {
+          "claim": "Boston Red Sox Head Physical Therapist (2012); previously Head Athletic Trainer/Assistant Director, Medical Services; PT degree Northeastern; DPT MGH Institute of Health Professions",
+          "source": "https://www.mlb.com/redsox/news/red-sox-announce-restructuring-of-major-league-medical-staff/c-26391010",
+          "how": "read the team press release on MLB.com"
+        },
+        {
+          "claim": "Chicago White Sox senior medical advisor; Red Sox athletic training staff 2006-2012 including head athletic trainer",
+          "source": "https://www.mlb.com/news/white-sox-announce-training-staff-promotions/c-301584844",
+          "how": "read the MLB.com release"
+        },
+        {
+          "claim": "Peer-reviewed author (Reinold MM) with affiliations Champion PT and Performance, Chicago White Sox, Boston Red Sox/MGH",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10909315/",
+          "how": "PubMed author search and article affiliation lines"
+        },
+        {
+          "claim": "SCS (sports clinical specialist)",
+          "source": "",
+          "how": "NOT verified: not on his current own bio"
+        }
+      ],
+      "added": "physio_circle"
     }
   ],
   "replacement_candidates": [
