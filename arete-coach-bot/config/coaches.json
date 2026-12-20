@@ -1534,6 +1534,128 @@
         }
       ],
       "added": "physio_circle"
+    },
+    {
+      "id": "horschig",
+      "name": "Dr. Aaron Horschig",
+      "name_he": "אהרון הורשיג",
+      "seat": "physio",
+      "aliases": [
+        "horschig",
+        "aaron horschig",
+        "dr. aaron horschig",
+        "dr aaron horschig",
+        "squat university",
+        "squatu",
+        "squat u",
+        "הורשיג",
+        "אהרון הורשיג",
+        "סקוואט יוניברסיטי"
+      ],
+      "domain": "Physical therapist (PT, DPT, CSCS) and strength coach; barbell-athlete rehab: hip impingement/FAI, lateral hip and groin pain, low back pain (McGill-based), squat/deadlift technique, bracing and belts, tendinopathy load management.",
+      "notes": "Squat University founder. Own YouTube channel (@SquatUniversity) and blog squatuniversity.com (many posts co-signed 'with Dr. Kevin Sonthana'). Books The Squat Bible and Rebuilding Milo are paid and were not used. Back-pain approach is explicitly learned from Dr. Stuart McGill. Very little dedicated labral-tear content.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@SquatUniversity",
+          "channel_id": "UCyPYQTT20IgzVw92LDvtClw",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Channel 'Squat University'; he introduces himself as Dr. Aaron Horschig in the videos; descriptions link his books and squatuniversity.com"
+        },
+        {
+          "platform": "web",
+          "handle": "squatuniversity.com",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "About page is his bio; posts signed Dr. Aaron Horschig, PT, DPT, CSCS, USAW"
+        },
+        {
+          "platform": "instagram",
+          "handle": "@squat_university",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": false,
+          "evidence": "Public page shows only profile meta (followers/posts) without login; posts not readable"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "squat university hip impingement",
+        "squat university back pain deadlift",
+        "horschig hip pain",
+        "squat university glute med",
+        "squat university belt bracing"
+      ],
+      "web_seeds": [
+        "https://squatuniversity.com/sitemap-1.xml",
+        "https://squatuniversity.com/about/",
+        "https://squatuniversity.com/2017/10/21/fixing-hip-impingement/"
+      ],
+      "feeds": [
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCyPYQTT20IgzVw92LDvtClw",
+        "https://squatuniversity.com/feed/"
+      ],
+      "method_terms": [
+        "banded joint mobilization",
+        "neuromuscular re-education",
+        "hip airplane",
+        "side plank clamshell",
+        "slow tempo banded squat",
+        "fadir",
+        "faber",
+        "craig's test",
+        "c-sign",
+        "hip impingement",
+        "fai",
+        "femoral retroversion",
+        "acetabular retroversion",
+        "glute medius",
+        "steering your strength",
+        "rnt",
+        "reactive neuromuscular training",
+        "mcgill big 3",
+        "flexion intolerance",
+        "load intolerance",
+        "short-stop squat",
+        "offset walk",
+        "suitcase carry",
+        "nerve glide",
+        "gluteal amnesia",
+        "train what you can train while you fix what you can fix",
+        "breathe into the belt",
+        "intra-abdominal pressure",
+        "oat",
+        "rebuilding milo",
+        "squat bible",
+        "kettlebell weight shift",
+        "lock clam",
+        "spanish squat"
+      ],
+      "credentials_verified": [
+        {
+          "claim": "BS exercise science, Truman State University (2009); DPT, University of Missouri (2012)",
+          "source": "https://squatuniversity.com/about/",
+          "how": "His own site bio (primary, self-reported); not checked against university records"
+        },
+        {
+          "claim": "Physical therapist at Boost Physical Therapy & Sport Performance, Kansas City / Lee's Summit, MO (2012-2014)",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196333/",
+          "how": "PubMed author affiliation on two Int J Sports Phys Ther case reports (PMID 23316429, 25328831)"
+        },
+        {
+          "claim": "Physical therapist at SSM Health Physical Therapy (St. Louis area)",
+          "source": "https://squatuniversity.com/clinic/",
+          "how": "His own site clinic page; no SSM staff listing found"
+        },
+        {
+          "claim": "PT, DPT, CSCS, USAW",
+          "source": "https://squatuniversity.com/2017/10/21/fixing-hip-impingement/",
+          "how": "His article signature; Missouri license registry and NSCA registry not checked (form-based lookups)"
+        }
+      ],
+      "added": "physio_circle"
     }
   ],
   "replacement_candidates": [
