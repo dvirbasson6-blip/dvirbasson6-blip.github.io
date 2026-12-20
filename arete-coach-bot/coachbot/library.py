@@ -128,10 +128,12 @@ def import_book(con, book: dict) -> int:
             rows.append({"locator": loc, "text": t, "page": pg})
     coach = book.get("coach") or "library"
     attribution = "primary_author" if coach != "library" else "library_book"
+    # Drive books link to Drive; a book from a public page (no drive_id) links to its public PDF.
+    url = drive_url(book["drive_id"]) if book.get("drive_id") else book["pdf_url"]
     iid, _ = upsert_item(con, item_key=f"library:{book['id']}", coach=coach, title=book["title"],
-                         canonical_url=drive_url(book["drive_id"]), platform="library", platform_id=book["drive_id"],
+                         canonical_url=url, platform="library", platform_id=book.get("drive_id") or book["id"],
                          source_type="book", published_at=book.get("year") or None, publisher=book.get("author") or None,
-                         attribution=attribution, attribution_evidence=f"book in Dvir's Drive library; author: {book.get('author') or 'unknown'}. Coverage: {book.get('coverage')}",
+                         attribution=attribution, attribution_evidence=f"{'book in Dvir' + chr(39) + 's Drive library' if book.get('drive_id') else 'free PDF from ' + book.get('url', '')}; author: {book.get('author') or 'unknown'}. Coverage: {book.get('coverage')}",
                          found_via="library_import")
     con.execute("UPDATE items SET attribution=? WHERE id=?", (attribution, iid))
     item = con.execute("SELECT * FROM items WHERE id=?", (iid,)).fetchone()
@@ -145,7 +147,7 @@ def purge_removed(con) -> int:
     """Drop index rows of books Dvir removed from the library (Drive files are untouched)."""
     n = 0
     for b in manifest().get("removed", []):
-        for (iid,) in con.execute("SELECT id FROM items WHERE platform='library' AND platform_id=?", (b["drive_id"],)).fetchall():
+        for (iid,) in con.execute("SELECT id FROM items WHERE platform='library' AND platform_id=?", (b.get("drive_id") or b["id"],)).fetchall():
             ids = [r[0] for r in con.execute("SELECT id FROM chunks WHERE item_id=?", (iid,))]
             con.executemany("DELETE FROM chunks_fts WHERE chunk_id=?", [(i,) for i in ids])
             con.execute("DELETE FROM chunks WHERE item_id=?", (iid,))

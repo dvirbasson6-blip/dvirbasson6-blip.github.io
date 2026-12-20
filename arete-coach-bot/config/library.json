@@ -275,6 +275,17 @@
       "coach": "library",
       "drive_id": "1h6WCFzHwlUlJH6_Ssz37_h-dwpoSgaJC",
       "coverage": "full (49 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "lehman_recovery_strategies",
+      "file": "lehman_recovery_strategies.pdf",
+      "title": "Recovery Strategies: Your Pain Guidebook",
+      "author": "Greg Lehman",
+      "year": "2017",
+      "coach": "library",
+      "url": "https://www.greglehman.ca/pain-science-workbooks",
+      "coverage": "full (71 PDF pages, the PDF's own text layer). Page numbers are PDF pages. Free PDF offered by the author on his own site (optional donation, none paid); downloaded 2026-12-21 at Dvir's request.",
+      "pdf_url": "https://www.greglehman.ca/s/recovery-strategies-pain-guidebook-2017.pdf"
     }
   ],
   "not_imported": [
