@@ -56,24 +56,53 @@ def _num(tok: str) -> int | None:
     return int(tok) if tok.isdigit() else WORDS.get(tok.lower())
 
 
-def chapter_in(text: str, current: int = 0) -> tuple[int, str] | None:
+def heading_rx(book: dict) -> tuple[re.Pattern, str]:
+    """A book may set its own heading pattern (group 1: number, group 2: title) and Hebrew label,
+    e.g. the UFC PI report's 'SECTION 12:' headings, cited as 'סעיף 12'. Default: chapters."""
+    if book.get("chapter_regex"):
+        return re.compile(book["chapter_regex"], re.M), book.get("chapter_label", "פרק")
+    return CH_RX, "פרק"
+
+
+def chapter_in(text: str, current: int = 0, rx: re.Pattern = CH_RX, label: str = "פרק") -> tuple[int, str] | None:
     """A real chapter heading on this page/section, or None. Never guessed:
     - a table-of-contents page (many lines ending in page numbers, or 3+ chapter lines) is ignored;
     - the title must start with a capital letter (not a sentence like 'Chapter 6, which ...');
-    - chapters only move forward (a back-reference to an earlier chapter is ignored)."""
+    - chapters only move forward (a back-reference to an earlier chapter is ignored).
+    With a book's own heading pattern (e.g. numbered SECTION headings on divider pages, often OCR'd), an unreadable
+    title is dropped and the number kept, and a one- or two-line divider page is not taken for a contents page."""
+    custom = rx is not CH_RX
     lines = [l for l in text.splitlines() if l.strip()]
-    if lines and sum(bool(re.search(r"\s\d{1,3}\s*$", l)) for l in lines) / len(lines) > 0.4:
+    if lines and (len(lines) >= 3 or not custom) and sum(bool(re.search(r"\s\d{1,3}\s*$", l)) for l in lines) / len(lines) > 0.4:
         return None
-    hits = CH_RX.findall(text)
+    hits = rx.findall(text)
     if not hits or len(hits) >= 3:
         return None
     for tok, title in hits:
         n = _num(tok)
-        title = re.sub(r"\s+\d+\s*$", "", title).strip(" |–-")
-        if n is None or n < current or n > current + 3 or (title and not re.match(r"[A-Z0-9“\"]", title)):
+        title = re.sub(r"\s+\d+\s*$", "", title).strip(" |–-:")
+        if n is None or n < current or n > current + 3:
             continue
-        return n, f"פרק {tok}" + (f": {title}" if title else "")
+        if title and not re.match(r"[A-Z0-9“\"]", title):
+            if not custom:
+                continue
+            title = ""
+        if custom and not re.match(r"[A-Z][A-Z&,:' -]{2,}", title):
+            title = ""  # OCR noise such as 'bs' or '\\' is not a section title
+        return n, f"{label} {tok}" + (f": {title}" if title else "")
     return None
+
+
+def toc_titles(book: dict, pages) -> dict[int, str]:
+    """Section titles read from the book's own contents pages (book key 'toc_regex': group 1 number, group 2 title).
+    Read at import time from the local copy, so no book text goes into the repo. First listing of a number wins."""
+    if not book.get("toc_regex"):
+        return {}
+    rx, out = re.compile(book["toc_regex"], re.M), {}
+    for _, text in pages:
+        for n, title in rx.findall(text):
+            out.setdefault(int(n), title.strip(" :"))
+    return out
 
 
 def import_book(con, book: dict) -> int:
@@ -82,10 +111,14 @@ def import_book(con, book: dict) -> int:
     pages = _pages(book)
     pset = settings()["processing"]
     rows, n_sec, chapter, ch_no = [], 0, None, 0
+    rx, label = heading_rx(book)
+    toc = toc_titles(book, pages)
     for pg, text in pages:
-        hit = chapter_in(text, ch_no)
+        hit = chapter_in(text, ch_no, rx, label)
         if hit:
             ch_no, chapter = hit
+            if toc.get(ch_no):
+                chapter = f"{label} {ch_no}: {toc[ch_no]}"
         if len(text.strip()) < 40:
             continue
         n_sec += 1

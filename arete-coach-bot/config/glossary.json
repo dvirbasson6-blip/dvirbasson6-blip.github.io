@@ -388,8 +388,8 @@
       "injury"
     ],
     "פציעות": [
-      "injury",
-      "injuries"
+      "injuries",
+      "injury"
     ],
     "צוואר": [
       "neck"
@@ -445,6 +445,221 @@
     "חוסר שינה": [
       "sleep deprivation",
       "sleep loss"
+    ],
+    "לברום": [
+      "labrum",
+      "labral tear",
+      "labral"
+    ],
+    "לאברום": [
+      "labrum",
+      "labral tear",
+      "labral"
+    ],
+    "קרע בלברום": [
+      "labral tear",
+      "labrum"
+    ],
+    "אימפינג'מנט": [
+      "impingement",
+      "fai",
+      "femoroacetabular impingement"
+    ],
+    "FAI": [
+      "fai",
+      "femoroacetabular impingement",
+      "impingement"
+    ],
+    "היצרות": [
+      "impingement"
+    ],
+    "ירך": [
+      "hip",
+      "hips"
+    ],
+    "מפרק הירך": [
+      "hip joint",
+      "hip"
+    ],
+    "כאב": [
+      "pain",
+      "painful",
+      "hurts"
+    ],
+    "כאבים": [
+      "pain"
+    ],
+    "כואב": [
+      "pain",
+      "painful",
+      "hurts"
+    ],
+    "כואבת": [
+      "pain",
+      "painful",
+      "hurts"
+    ],
+    "שיקום": [
+      "rehab",
+      "rehabilitation",
+      "return to training"
+    ],
+    "פיזיותרפיה": [
+      "physio",
+      "physiotherapy",
+      "physical therapy"
+    ],
+    "פיזיותרפיסט": [
+      "physio",
+      "physiotherapist",
+      "physical therapist"
+    ],
+    "מוליגן": [
+      "mulligan",
+      "mobilization with movement",
+      "mwm"
+    ],
+    "מליגן": [
+      "mulligan",
+      "mwm"
+    ],
+    "מוביליזציה": [
+      "mobilization",
+      "mobilisation"
+    ],
+    "טיפול ידני": [
+      "manual therapy",
+      "hands-on"
+    ],
+    "מוביליטי": [
+      "mobility"
+    ],
+    "ניידות": [
+      "mobility",
+      "range of motion"
+    ],
+    "גמישות": [
+      "flexibility",
+      "mobility",
+      "stretching"
+    ],
+    "מתיחות": [
+      "stretching",
+      "stretch"
+    ],
+    "חיזוק": [
+      "strengthening",
+      "strengthen"
+    ],
+    "לחזק": [
+      "strengthening",
+      "strengthen"
+    ],
+    "ישבן": [
+      "glute",
+      "glutes",
+      "gluteus"
+    ],
+    "גלוטאוס": [
+      "glute",
+      "glutes",
+      "gluteus"
+    ],
+    "מדיוס": [
+      "glute med",
+      "gluteus medius"
+    ],
+    "מקרבים": [
+      "adductor",
+      "adductors"
+    ],
+    "מפשעה": [
+      "groin",
+      "adductor"
+    ],
+    "מכופפי ירך": [
+      "hip flexor",
+      "hip flexors",
+      "psoas"
+    ],
+    "פסואס": [
+      "psoas"
+    ],
+    "ליבה": [
+      "core"
+    ],
+    "ברייסינג": [
+      "bracing",
+      "brace",
+      "intra-abdominal pressure"
+    ],
+    "חגורה": [
+      "belt",
+      "lifting belt"
+    ],
+    "חגורת הרמה": [
+      "lifting belt",
+      "belt"
+    ],
+    "גב תחתון": [
+      "low back",
+      "lower back",
+      "back pain"
+    ],
+    "ברך": [
+      "knee",
+      "knees"
+    ],
+    "כתף": [
+      "shoulder",
+      "shoulders"
+    ],
+    "ניתוח": [
+      "surgery",
+      "arthroscopy"
+    ],
+    "הינג'": [
+      "hinge",
+      "hip hinge"
+    ],
+    "דדליפט רומני": [
+      "romanian deadlift",
+      "rdl"
+    ],
+    "טראפ בר": [
+      "trap bar"
+    ],
+    "ניהול עומס": [
+      "load management"
+    ],
+    "קופנהגן": [
+      "copenhagen",
+      "copenhagen plank"
+    ],
+    "היפ טראסט": [
+      "hip thrust"
+    ],
+    "גשר ישבן": [
+      "glute bridge",
+      "hip thrust"
+    ],
+    "הרחקה": [
+      "abduction",
+      "hip abduction"
+    ],
+    "קירוב": [
+      "adduction",
+      "hip adduction"
+    ],
+    "סיבוב חיצוני": [
+      "external rotation"
+    ],
+    "סיבוב פנימי": [
+      "internal rotation"
+    ],
+    "להתאמן מסביב": [
+      "train around",
+      "training around"
     ]
   }
 }

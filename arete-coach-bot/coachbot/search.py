@@ -66,7 +66,8 @@ def _fts_query(terms: list[str]) -> str:
     return " OR ".join(parts)
 
 
-def search(con, q: str, coach_ids=None, k: int = 12, source_types=None, date_from=None, date_to=None, include_weak=False) -> dict:
+def search(con, q: str, coach_ids=None, k: int = 12, source_types=None, date_from=None, date_to=None, include_weak=False,
+           exclude_items=None) -> dict:
     coach_ids = coach_ids or detect_coaches(q)
     terms = expand(q)
     if coach_ids and len([t for t in terms if t not in {m for c in coaches() for m in c.get("method_terms", [])}]) == 0:
@@ -84,6 +85,8 @@ def search(con, q: str, coach_ids=None, k: int = 12, source_types=None, date_fro
         filt.append(f"i.coach IN ({','.join('?' * len(coach_ids))})"); args += coach_ids
     if source_types:
         filt.append(f"i.source_type IN ({','.join('?' * len(source_types))})"); args += source_types
+    if exclude_items:  # e.g. books a cabinet table does not quote
+        filt.append(f"i.id NOT IN ({','.join('?' * len(exclude_items))})"); args += list(exclude_items)
     if date_from:
         filt.append("i.published_at >= ?"); args.append(date_from)
     if date_to:

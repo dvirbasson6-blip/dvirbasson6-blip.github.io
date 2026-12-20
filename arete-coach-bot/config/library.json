@@ -1,5 +1,5 @@
 {
-  "_note": "Dvir's own books (Google Drive folder 'ספרים'). Titles and Drive links only: the book text lives in data/library/ (git-ignored) and is never committed, because this repo is public. Most books are NOT by cabinet members: they are served as 'library', with the book's author named, never attributed to a member unless 'coach' says so.",
+  "_note": "Dvir's own books (Google Drive folders 'ספרים' and 'מדריכים'). Titles and Drive links only: the book text lives in data/library/ (git-ignored) and is never committed, because this repo is public. Most books are NOT by cabinet members: they are served as 'library', with the book's author named, never attributed to a member unless 'coach' says so.",
   "books": [
     {
       "id": "jamieson_umc",
@@ -9,18 +9,18 @@
       "year": "2009",
       "coach": "jamieson",
       "drive_id": "1wHyiZMLA8TEZ-MvnZGxfRZm1keETJ8iK",
-      "page_marker": "\\n\\s*Page (\\d+)\\s*(?:\\n|$)",
-      "coverage": "pages 1-69 only: the file is over the connector's 10MB download limit and its text reader returns the first ~80 pages"
+      "page_marker": "\\n=== PDF PAGE (\\d+) ===\\n",
+      "coverage": "full (175 PDF pages). The Drive PDF is image-only, so every page was OCR'd with Tesseract (2026-12-16); page numbers are PDF pages, so links open the exact page."
     },
     {
       "id": "zatsiorsky_sps",
-      "file": "zatsiorsky_science_practice_strength.txt",
+      "file": "zatsiorsky_science_practice_strength.pdf",
       "title": "Science and Practice of Strength Training (3rd ed.)",
       "author": "Vladimir Zatsiorsky, William Kraemer, Andrew Fry",
       "year": "2021",
       "coach": "library",
       "drive_id": "10fUtu7wrlW29sF-dJnewZBvbWYheFaqM",
-      "coverage": "first part only (text reader limit; no page numbers in the extract, so locators are approximate: 'section N')"
+      "coverage": "full (346 PDF pages, the PDF's own text layer; downloaded whole 2026-12-16). Page numbers are PDF pages."
     },
     {
       "id": "nsca_basics",
@@ -30,7 +30,7 @@
       "year": "",
       "coach": "library",
       "drive_id": "13cktbUiadQPRO_caO1GZ2MJWWG99ikuK",
-      "coverage": "full (105 pages)"
+      "coverage": "full (105 PDF pages, the PDF's own text layer)"
     },
     {
       "id": "mental_training",
@@ -44,13 +44,237 @@
     },
     {
       "id": "children_moving",
-      "file": "children_moving.txt",
+      "file": "children_moving.pdf",
       "title": "Children Moving: A Reflective Approach to Teaching Physical Education",
       "author": "George Graham, Shirley Holt/Hale, Melissa Parker",
       "year": "",
       "coach": "library",
       "drive_id": "1MGjkJBiifKO-cLims_rTxsv6G_y-YOjT",
-      "coverage": "first part only (file over the 10MB connector limit; text reader). Page numbers not present in the extract: approximate locators, chapters from headings"
+      "coverage": "full (768 PDF pages, the PDF's own text layer; downloaded whole 2026-12-16). Page numbers are PDF pages."
+    },
+    {
+      "id": "ufc_pi_vol2",
+      "file": "ufc_pi_report.txt",
+      "title": "A Cross-Sectional Performance Analysis and Projection of the UFC Athlete, Volume Two (UFC Performance Institute)",
+      "author": "UFC Performance Institute",
+      "year": "",
+      "coach": "library",
+      "drive_id": "19UvJ_mo7O-Bjb3oeuAegIjUaSxN983E-",
+      "page_marker": "\\n=== PDF PAGE (\\d+) ===\\n",
+      "chapter_regex": "^[ \\t]*SECTION[ \\t]+(\\d{1,2})[ \\t]*[:.]?[ \\t]*\\n?[ \\t]*([^\\n]{0,60})$",
+      "chapter_label": "סעיף",
+      "toc_regex": "^[ \\t]*Section[ \\t]+(\\d{1,2}):[ \\t]*([^\\n]{3,80})$",
+      "coverage": "full (483 PDF pages). Built from the PDF's own text layer; pages with no text layer were OCR'd with Tesseract (mostly photos and dividers). Page numbers are PDF pages, so links open the exact page. Shared with Dvir by Alex Lamond Nutrition."
+    },
+    {
+      "id": "vald_velocity_based_training",
+      "file": "vald_velocity_based_training.pdf",
+      "title": "VALD Practitioner's Guide to Velocity-Based Training",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "122L6S1_kJLxkF_G6_qcanLtMnoNEu62r",
+      "coverage": "full (56 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_program_design",
+      "file": "vald_program_design.pdf",
+      "title": "VALD Practitioner's Guide to Program Design",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1Oy8TGo8hsWKMGmpnON-ZuZTWLhwjm3Im",
+      "coverage": "full (62 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_neck",
+      "file": "vald_neck.pdf",
+      "title": "VALD Practitioner's Guide to the Neck",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1vw24c0gni33cFWBMLuqpVloQmDBDbts7",
+      "coverage": "full (39 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_workplace_wellness",
+      "file": "vald_workplace_wellness.pdf",
+      "title": "VALD Practitioner's Guide to Workplace Wellness",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1pKFVRsvK2GMBhT5sSu7hoLNd8iLE_sQK",
+      "coverage": "full (36 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_group_testing",
+      "file": "vald_group_testing.pdf",
+      "title": "VALD Practitioner's Guide to Group Testing",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "18RZOj0_BV53b6bXKFHvlEOiYnvx2oV5B",
+      "coverage": "full (58 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_osteoarthritis_joint_replacements",
+      "file": "vald_osteoarthritis_joint_replacements.pdf",
+      "title": "VALD Practitioner's Guide to Osteoarthritis and Joint Replacements",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1ZRjQ8hQ93b8lDG1je90G1ucgdODopO6t",
+      "coverage": "full (79 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_force_plates_advanced",
+      "file": "vald_force_plates_advanced.pdf",
+      "title": "VALD Practitioner's Advanced Guide to Force Plates",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1MjJyDCbKHHPAHhXQdW--tJvunBW4QCag",
+      "coverage": "full (73 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_hamstrings",
+      "file": "vald_hamstrings.pdf",
+      "title": "VALD Practitioner's Guide to Hamstrings",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "11B7nZEgxJWEu9-Jz6d5wrXIzl_Z1TrTo",
+      "coverage": "full (100 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_digital_health",
+      "file": "vald_digital_health.pdf",
+      "title": "VALD Practitioner's Guide to Digital Health",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1iThcE0ekxAOQMIOJPG8C0NDU0B5fUWkL",
+      "coverage": "full (68 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_hip_groin",
+      "file": "vald_hip_groin.pdf",
+      "title": "VALD Practitioner's Guide to Hip and Groin",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1LMotd__Clxndn14ZiSbvGWloWV1ZSZDq",
+      "coverage": "full (69 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_isometrics",
+      "file": "vald_isometrics.pdf",
+      "title": "VALD Practitioner's Guide to Isometrics",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "13qoHl49zUmv8Hcx85b7uYXIEKyfI70o-",
+      "coverage": "full (71 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_acl",
+      "file": "vald_acl.pdf",
+      "title": "VALD Practitioner's Guide to ACL",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1gR8-pXKWwQnBK477xAPX3ShQn4kI2fjp",
+      "coverage": "full (72 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_force_plates",
+      "file": "vald_force_plates.pdf",
+      "title": "VALD Practitioner's Guide to Force Plates",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1lr6Bscq7i0cBposwZCZLedsQVle5VvlZ",
+      "coverage": "full (48 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_force_plates_intermediate",
+      "file": "vald_force_plates_intermediate.pdf",
+      "title": "VALD Practitioner's Intermediate Guide to Force Plates",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "11aQ9bB4N4aAzeCs9pP8Wdn9W_A3pwya9",
+      "coverage": "full (93 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_preseason_2025",
+      "file": "vald_preseason_2025.pdf",
+      "title": "VALD Practitioner's Guide to Preseason (2025 Edition)",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "16r1yeKLz4kbdsFIN1ELrxZqBNkr2CFOn",
+      "coverage": "full (49 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_roi",
+      "file": "vald_roi.pdf",
+      "title": "VALD Practitioner's Guide to ROI",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1hB3mZXXbABwBL8zPN_d4McEZCK8Ztmfq",
+      "coverage": "full (50 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_calf_achilles",
+      "file": "vald_calf_achilles.pdf",
+      "title": "VALD Practitioner's Guide to the Calf and Achilles Complex",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1CAeRF65UkN7TDvgn6PVpcOJnXNNm3FUA",
+      "coverage": "full (37 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_speed_testing",
+      "file": "vald_speed_testing.pdf",
+      "title": "VALD Practitioner's Guide to Speed Testing",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "10N72J9Q-nLhbu97zk_16Ns6DJKLBfokO",
+      "coverage": "full (38 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_shoulders",
+      "file": "vald_shoulders.pdf",
+      "title": "VALD Practitioner's Guide to Shoulders",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1_72pz6MFfb9RsF1YqOBMJQF3QRjhp3rJ",
+      "coverage": "full (66 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_healthy_aging",
+      "file": "vald_healthy_aging.pdf",
+      "title": "VALD Practitioner's Guide to Healthy Aging",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1AZFZDHNewq6thTVE_z0v7qr4QSDIcEJK",
+      "coverage": "full (41 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
+    },
+    {
+      "id": "vald_movement_analysis",
+      "file": "vald_movement_analysis.pdf",
+      "title": "VALD Practitioner's Guide to Movement Analysis",
+      "author": "VALD Performance",
+      "year": "",
+      "coach": "library",
+      "drive_id": "1h6WCFzHwlUlJH6_Ssz37_h-dwpoSgaJC",
+      "coverage": "full (49 PDF pages, the PDF's own text layer). Page numbers are PDF pages, so links open the exact page. From Dvir's Drive folder 'מדריכים' (VALD guides, downloaded 2026-12-16)."
     }
   ],
   "not_imported": [

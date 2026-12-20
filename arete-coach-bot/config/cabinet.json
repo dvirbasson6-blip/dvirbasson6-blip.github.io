@@ -49,6 +49,17 @@
         "jamieson",
         "daru"
       ]
+    },
+    {
+      "id": "physio",
+      "he": "שולחן פיזיו",
+      "members": [
+        "horschig",
+        "reinold",
+        "starrett",
+        "rusin",
+        "meakins"
+      ]
     }
   ],
   "also": {
@@ -73,5 +84,28 @@
       "hypertrophy"
     ]
   },
-  "_taste": "Dvir dislikes kettlebell and 'functional movement' style training: don't propose such coaches."
+  "_taste": "Dvir dislikes kettlebell and 'functional movement' style training: don't propose such coaches.",
+  "tables": {
+    "_note": "Two circles (Dvir, 2026-12-20). 'coaches' is the default for the cabinet command and keeps its old behaviour; 'physio' is asked with --table physio (or the 'physio' command), both together with --table all. 'library' limits which books the table quotes beside its members: a list of book-id prefixes from config/library.json; missing = all books.",
+    "coaches": {
+      "he": "קבינט המאמנים",
+      "groups": [
+        "research",
+        "strength",
+        "hypertrophy",
+        "nutrition",
+        "combat"
+      ]
+    },
+    "physio": {
+      "he": "שולחן פיזיו",
+      "groups": [
+        "physio"
+      ],
+      "library": [
+        "vald_"
+      ],
+      "disclaimer": "תוכן חינוכי כללי שפיזיותרפיסטים פרסמו לציבור, לא אבחון ולא תוכנית טיפול. בפציעה קיימת, הפיזיותרפיסט שבודק אותך מחליט."
+    }
+  }
 }

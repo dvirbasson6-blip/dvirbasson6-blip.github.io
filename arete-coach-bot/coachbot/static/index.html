@@ -36,13 +36,14 @@ nav.tabs{display:flex;gap:6px}nav.tabs button{background:transparent;color:var(-
 </head>
 <body>
 <header><b>ARETE · בוט ידע למאמנים</b><span>כוח · פיתוח גוף · תזונה. תשובות מתוך מקורות בלבד</span>
-<nav class="tabs" style="margin-inline-start:auto"><button id="tAsk" class="on">שאלה למאגר</button><button id="tCab">קבינט המאמנים</button></nav>
+<nav class="tabs" style="margin-inline-start:auto"><button id="tAsk" class="on">שאלה למאגר</button><button id="tCab">קבינט המאמנים</button><button id="tPhy">שולחן פיזיו</button></nav>
 <button class="ghost" id="rep">דוח כיסוי</button></header>
 <main id="vCab" hidden>
 <div class="card">
   <b>קבינט המאמנים</b> <span class="meta">שולחן עגול: כל חבר מוצג לפי המקורות שלו, בגוף שלישי. פרופיל = תקציר מחקרי (מקור משני) עם קישור לכל טענה.</span>
   <textarea id="cq" placeholder="למשל: כמה סטים בשבוע לשריר אם יש לי 3 אימוני MMA? / איך לחתוך משקל לקרב בלי לאבד כוח?"></textarea>
-  <div class="row" id="cmembers"><span class="meta">חברים (ריק = כל הקבינט):</span></div>
+  <div class="row" id="ctable"><span class="meta">מעגל:</span><label class="chip"><input type="radio" name="ctable" value="coaches" checked>מאמנים</label><label class="chip"><input type="radio" name="ctable" value="physio">שולחן פיזיו</label><label class="chip"><input type="radio" name="ctable" value="all">שניהם יחד</label></div>
+  <div class="row" id="cmembers"><span class="meta">חברים (ריק = כל המעגל שנבחר):</span></div>
   <div class="row"><label class="chip"><input type="checkbox" id="cllm">סינתזה: הסכמות ומחלוקות (Claude, בתשלום לפי תקציב)</label><button id="cgo">שאל את הקבינט</button><button class="ghost" id="cclear">נקה בחירה</button></div>
 </div>
 <div class="card ans" id="cout" hidden></div>
@@ -98,7 +99,8 @@ async function openItem(id){
   $("#dlg").showModal();
 }
 function tab(c){$("#vCab").hidden=!c;$("#vAsk").hidden=c;$("#tCab").classList.toggle("on",c);$("#tAsk").classList.toggle("on",!c);try{localStorage.setItem("tab",c?"cab":"ask")}catch(e){}}
-$("#tAsk").onclick=()=>tab(false);$("#tCab").onclick=()=>tab(true);
+function setTable(t){document.querySelectorAll("#ctable input").forEach(i=>i.checked=i.value===t);}
+$("#tAsk").onclick=()=>tab(false);$("#tCab").onclick=()=>{tab(true);setTable("coaches");};$("#tPhy").onclick=()=>{tab(true);setTable("physio");};
 try{if(localStorage.getItem("tab")==="cab")tab(true)}catch(e){}
 let MEM=[];
 fetch("/api/cabinet/members").then(r=>r.json()).then(ms=>{MEM=ms;
@@ -115,7 +117,7 @@ async function askCab(){
   const q=$("#cq").value.trim(); if(!q) return;
   $("#cout").hidden=false; $("#cout").textContent="הקבינט מתכנס…";
   const r=await (await fetch("/api/cabinet",{method:"POST",headers:{"Content-Type":"application/json"},
-    body:JSON.stringify({q,members:[...document.querySelectorAll("#cmembers input:checked")].map(i=>i.value),llm:$("#cllm").checked})})).json();
+    body:JSON.stringify({q,table:(document.querySelector("#ctable input:checked")||{}).value||"coaches",members:[...document.querySelectorAll("#cmembers input:checked")].map(i=>i.value),llm:$("#cllm").checked})})).json();
   $("#cout").innerHTML=md(r.answer_md||"").replace(/<div>• 🥊/g,'<div class="app">• 🥊')+(r.cost_usd?`<p class="meta">עלות: $${r.cost_usd}</p>`:"")
     +`<p class="meta">מונחים: ${esc([...(r.terms_en||[]),...(r.terms_he||[])].join(", "))} · מצב: ${esc(r.mode)}</p>`;
 }

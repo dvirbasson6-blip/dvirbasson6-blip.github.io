@@ -39,6 +39,10 @@ def main(argv=None):
     a = sub.add_parser("ask", help="ask from the terminal"); a.add_argument("q"); a.add_argument("--coach", nargs="*"); a.add_argument("--llm", action="store_true"); a.add_argument("--json", action="store_true")
     cb = sub.add_parser("cabinet", help="ask the coaches cabinet (round table over all profiles)")
     cb.add_argument("q"); cb.add_argument("--member", nargs="*"); cb.add_argument("--llm", action="store_true"); cb.add_argument("--json", action="store_true")
+    cb.add_argument("--table", choices=["coaches", "physio", "all"], default="coaches", help="coaches (default), physio, or all = both circles")
+    ph = sub.add_parser("physio", help="ask the physio table (same as: cabinet --table physio)")
+    ph.add_argument("q"); ph.add_argument("--member", nargs="*"); ph.add_argument("--llm", action="store_true"); ph.add_argument("--json", action="store_true")
+    ph.add_argument("--with-coaches", action="store_true", help="ask both circles (= cabinet --table all)")
     sub.add_parser("import-library", help="index the books listed in config/library.json (files in data/library/)")
     sub.add_parser("cabinet-lint", help="check every profile: sources on every bullet, labelled applications, empty sections")
     s = sub.add_parser("serve", help="open the chat UI"); s.add_argument("--port", type=int, default=8765); s.add_argument("--host", default="127.0.0.1")
@@ -107,9 +111,10 @@ def main(argv=None):
             print(json.dumps(res, ensure_ascii=False, indent=2))
         else:
             print(res["answer_md"])
-    elif args.cmd == "cabinet":
+    elif args.cmd in ("cabinet", "physio"):
         from .cabinet import ask_cabinet
-        res = ask_cabinet(con, args.q, args.member, use_llm=args.llm or None)
+        table = args.table if args.cmd == "cabinet" else ("all" if args.with_coaches else "physio")
+        res = ask_cabinet(con, args.q, args.member, use_llm=args.llm or None, table=table)
         print(json.dumps(res, ensure_ascii=False, indent=2) if args.json else res["answer_md"])
     elif args.cmd == "import-library":
         from .library import import_all

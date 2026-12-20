@@ -78,7 +78,8 @@ class H(BaseHTTPRequestHandler):
             return self._send(400, {"error": "empty question"})
         if path == "/api/cabinet":
             from .cabinet import ask_cabinet
-            return self._send(200, ask_cabinet(connect(), q, member_ids=body.get("members") or None, use_llm=body.get("llm")))
+            table = body.get("table") if body.get("table") in ("coaches", "physio", "all") else "coaches"
+            return self._send(200, ask_cabinet(connect(), q, member_ids=body.get("members") or None, use_llm=body.get("llm"), table=table))
         res = answer(connect(), q, coach_ids=body.get("coaches") or None, use_llm=body.get("llm"),
                      source_types=body.get("types") or None, date_from=body.get("from") or None, date_to=body.get("to") or None)
         for s in res["sources"]:
