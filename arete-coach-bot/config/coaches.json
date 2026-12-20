@@ -1656,6 +1656,133 @@
         }
       ],
       "added": "physio_circle"
+    },
+    {
+      "id": "starrett",
+      "name": "Kelly Starrett",
+      "name_he": "קלי סטארט",
+      "seat": "physio",
+      "aliases": [
+        "kelly starrett",
+        "dr. kelly starrett",
+        "dr kelly starrett",
+        "starrett",
+        "k-starr",
+        "kstarr",
+        "the ready state",
+        "mobilitywod",
+        "mobility wod",
+        "supple leopard",
+        "קלי סטארט",
+        "סטארט",
+        "קלי סטארט הפיזיותרפיסט",
+        "דר קלי סטארט"
+      ],
+      "domain": "Physical therapy (DPT), mobility and movement for athletes: hip and spine mechanics, squat/hinge positions, self-mobilisation (banded distraction, tissue smashing), pain self-management (D2R2, desensitise-restore-prevent)",
+      "notes": "Co-founder of The Ready State (formerly MobilityWOD) and San Francisco CrossFit. Books (Becoming a Supple Leopard, Built to Move, Deskbound, Ready to Run) are paid and not used. The newer Ready State YouTube uploads include many videos led by TRS coaches Diane Fu and Sean McBride without Kelly; only passages where Kelly speaks are attributed to him. Blog posts on thereadystate.com carry his byline box, but some are signed by staff (e.g. '~Kingsley') or written by Juliet Starrett; those are not attributed to Kelly.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@TheReadyState",
+          "channel_id": "UCnnB4zDBqZHhQ4uLTAX8eYA",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Channel name 'The Ready State'; video descriptions say 'The Ready State is the new home of MobilityWOD' and name Dr. Kelly Starrett; channel hosts the re-uploaded MobilityWOD episodes ('Feat. Kelly Starrett | MobilityWOD')."
+        },
+        {
+          "platform": "web",
+          "handle": "thereadystate.com",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Company site co-founded by Kelly and Juliet Starrett; bio pages and bylined articles (blogs, The Ambush newsletter, TRS Podcast pages)."
+        },
+        {
+          "platform": "instagram",
+          "handle": "@thereadystate",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Public profile meta shows 'drkellystarrett (@thereadystate)'; posts need login, not used."
+        }
+      ],
+      "rejected_identities": [
+        "Juliet Starrett (co-founder/CEO, co-host; different person)",
+        "Diane Fu and Sean McBride (Ready State coaches who lead many channel videos)"
+      ],
+      "youtube_queries": [
+        "Kelly Starrett hip impingement",
+        "The Ready State hip capsule mobilization",
+        "Kelly Starrett labrum",
+        "Kelly Starrett deadlift low back",
+        "MobilityWOD hip"
+      ],
+      "web_seeds": [
+        "https://thereadystate.com/blogs-sitemap.xml",
+        "https://thereadystate.com/ambush-sitemap.xml",
+        "https://thereadystate.com/mwod_podcast-sitemap.xml",
+        "https://tim.blog/2023/04/01/kelly-starrett-transcript/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "mobilitywod",
+        "the ready state",
+        "supple leopard",
+        "banded distraction",
+        "hip capsule mobilization",
+        "hip capsule mob",
+        "couch stretch",
+        "smash",
+        "tissue mashing",
+        "voodoo floss",
+        "rotation window",
+        "hip rotation window",
+        "knee behind butt",
+        "organized not braced",
+        "braced neutral",
+        "tail wagging the dog",
+        "butt squeeze test",
+        "foot pressure",
+        "d2r2",
+        "desensitize decongest reperfuse",
+        "desensitize restore prevent",
+        "position of restriction",
+        "test and retest",
+        "end range isometrics",
+        "point isometrics",
+        "vector isometrics",
+        "27 squats",
+        "10 minute squat test",
+        "four horsemen",
+        "pelvic fault",
+        "snowflake hip",
+        "movement vital signs",
+        "archetypes",
+        "extension sensitive"
+      ],
+      "credentials_verified": [
+        {
+          "claim": "Doctor of Physical Therapy",
+          "source": "https://thereadystate.com/the-trs-difference/",
+          "how": "Official company bio: 'Dr. Kelly Starrett is a Doctor of Physical Therapy'. Same statement in the author box of his bylined articles."
+        },
+        {
+          "claim": "DPT, Samuel Merritt College/University (Oakland, CA), 2007",
+          "source": "https://en.wikipedia.org/wiki/Kelly_Starrett",
+          "how": "Secondary source (Wikipedia). The Samuel Merritt alumni news page ('Kelly Starrett, DPT '07') appears in search results but returned 404 when fetched. Not confirmed on a state licence register (California Physical Therapy Board lookup is an interactive search, not reachable without a browser session)."
+        },
+        {
+          "claim": "Co-founder of The Ready State (formerly MobilityWOD, 2008) and San Francisco CrossFit (21st affiliate, 2005)",
+          "source": "https://thereadystate.com/the-trs-difference/",
+          "how": "Official company page; founding years from Wikipedia (secondary)."
+        },
+        {
+          "claim": "Former US whitewater paddler, two national titles",
+          "source": "https://en.wikipedia.org/wiki/Kelly_Starrett",
+          "how": "Secondary source only."
+        }
+      ],
+      "added": "physio_circle"
     }
   ],
   "replacement_candidates": [
