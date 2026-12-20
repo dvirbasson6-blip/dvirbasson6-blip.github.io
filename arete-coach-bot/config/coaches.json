@@ -1707,8 +1707,14 @@
         }
       ],
       "rejected_identities": [
-        "Juliet Starrett (co-founder/CEO, co-host; different person)",
-        "Diane Fu and Sean McBride (Ready State coaches who lead many channel videos)"
+        {
+          "name": "Juliet Starrett (co-founder/CEO, co-host; different person)",
+          "reason": "Juliet Starrett (co-founder/CEO, co-host; different person)"
+        },
+        {
+          "name": "Diane Fu and Sean McBride (Ready State coaches who lead many channel videos)",
+          "reason": "Diane Fu and Sean McBride (Ready State coaches who lead many channel videos)"
+        }
       ],
       "youtube_queries": [
         "Kelly Starrett hip impingement",

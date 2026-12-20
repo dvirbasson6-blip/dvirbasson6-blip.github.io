@@ -91,3 +91,20 @@ python -m coachbot cabinet-lint     # בקרת איכות: מקור לכל נק�
 - Extractive mode shows each group's positions with a source for every point. Agreement and disagreement *between* groups are written only in synthesis mode (LLM), because finding consensus needs comprehension and the matching engine has none.
 - Book citations name the title, chapter (only when found in the text) and page or approximate segment, with a Drive link to the page. A chapter is never invented: a chunk with no chapter heading shows no chapter.
 - Library (Dvir, 2026-12-15): Ultimate MMA Conditioning (Jamieson), Science and Practice of Strength Training (Zatsiorsky), Basics of Strength and Conditioning Manual, Children Moving, The Art of Mental Training. Books he removed are listed under `removed` in `config/library.json`, and `import-library` deletes their passages from the index. The Drive files are not touched.
+
+## שולחן פיזיו (נוסף ב-20.12.2026)
+מעגל נפרד של פיזיותרפיסטים, בנוי כמו קבינט המאמנים: פרופיל עברי לכל חבר ב-`profiles/<id>.md`, מקור לכל נקודה, וייחוס מאומת (ערוצים ואתרים של החבר עצמו; ההסמכות נבדקו ונרשמו תחת `credentials_verified` ב-`config/coaches.json`).
+- **חברים:** Aaron Horschig (Squat University), Mike Reinold, Kelly Starrett (The Ready State), John Rusin, Adam Meakins (The Sports Physio).
+- **מקור קליני:** מדריכי VALD מהספרייה (בעיקר Hip and Groin). השולחן מצטט רק אותם מתוך הספרייה, עם קישור לעמוד ב-PDF.
+- **שאילה:**
+
+| מטרה | פקודה |
+|---|---|
+| רק שולחן הפיזיו | `python -m coachbot physio "אילו שרירים לחזק סביב ירך עם קרע בלברום?"` |
+| שני המעגלים יחד | `python -m coachbot physio "..." --with-coaches` או `python -m coachbot cabinet "..." --table all` |
+| חבר אחד | `python -m coachbot physio "..." --member meakins` |
+
+- ברירת המחדל של `cabinet` נשארה קבינט המאמנים בלבד. שאלה על כאב או פציעה שם מציעה לשאול גם את שולחן הפיזיו.
+- בממשק: לשונית "שולחן פיזיו", ובלשונית הקבינט בורר "מעגל: מאמנים / שולחן פיזיו / שניהם יחד".
+- **גבול:** זה תוכן חינוכי כללי שהם פרסמו לציבור, לא אבחון ולא תוכנית טיפול. כל תשובה של השולחן פותחת בהערה הזו.
+- **אינסטגרם ופייסבוק** לא נאספו אוטומטית (דורשים התחברות). מה שנחסם רשום בסעיף "מגבלות הפרופיל" של כל חבר וב-`data/physio/<id>/report.md` (מקומי).
