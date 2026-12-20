@@ -30,8 +30,8 @@ class PhysioTable(unittest.TestCase):
         phys = C.ask_cabinet(self.con, "כאב בירך בדדליפט", use_llm=False, table="physio")
         both = C.ask_cabinet(self.con, "כאב בירך בדדליפט", use_llm=False, table="all")
         ids = lambda a: {m["id"] for m in a["members"]}
-        self.assertFalse(ids(default) & {"horschig", "reinold", "starrett", "rusin", "meakins"})
-        self.assertTrue(ids(phys) <= {"horschig", "reinold", "starrett", "rusin", "meakins"})
+        self.assertFalse(ids(default) & {"horschig", "reinold", "starrett", "rusin", "meakins", "physio_evidence"})
+        self.assertTrue(ids(phys) <= {"horschig", "reinold", "starrett", "rusin", "meakins", "physio_evidence"})
         self.assertEqual(ids(both), ids(default) | ids(phys))
         self.assertIn("פיזיו", default["hint"])  # a pain question at the coaches table points to the physio table
         self.assertEqual(phys["hint"], "")

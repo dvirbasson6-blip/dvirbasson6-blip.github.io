@@ -1789,6 +1789,36 @@
         }
       ],
       "added": "physio_circle"
+    },
+    {
+      "id": "physio_evidence",
+      "kind": "research",
+      "name": "Physio evidence desk",
+      "name_he": "שולחן הראיות הקליניות (לא פיזיותרפיסט)",
+      "seat": "physio",
+      "aliases": [
+        "ראיות",
+        "שולחן הראיות",
+        "קונצנזוס",
+        "קו מנחה",
+        "סקירה שיטתית פיזיו"
+      ],
+      "domain": "research_topics",
+      "notes": "Not a physio: open-access consensus statements, clinical practice guidelines and SR/MA on hip (FAI, labrum, ligamentum teres, groin pain in athletes) and shoulder (rotator cuff, scapular dyskinesis, instability). Legal free full text only (PMC / journal OA). Built 2026-12-21 at Dvir's request.",
+      "channels": [],
+      "rejected_identities": [],
+      "youtube_queries": [],
+      "web_seeds": [],
+      "feeds": [],
+      "method_terms": [
+        "FAI",
+        "labral",
+        "hip",
+        "groin",
+        "rotator cuff",
+        "shoulder",
+        "scapular"
+      ]
     }
   ],
   "replacement_candidates": [
