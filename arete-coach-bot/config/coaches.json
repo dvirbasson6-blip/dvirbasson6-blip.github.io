@@ -1401,6 +1401,139 @@
         }
       ],
       "added": "physio_circle"
+    },
+    {
+      "id": "rusin",
+      "name": "Dr. John Rusin",
+      "name_he": "ג'ון רוסין",
+      "seat": "physio",
+      "aliases": [
+        "john rusin",
+        "dr. john rusin",
+        "dr john rusin",
+        "rusin",
+        "the strength doc",
+        "ג'ון רוסין",
+        "רוסין",
+        "ד\"ר ג'ון רוסין"
+      ],
+      "domain": "Physical therapist and strength coach: pain-free performance training, individualized squat and hinge patterns (trap bar, rack pulls, RDL variations, box and goblet squats), pillar bracing, training around back, hip, knee and shoulder pain",
+      "notes": "Own site drjohnrusin.com hosts many guest authors: only articles with the byline 'By Dr. John Rusin' were used (checked per article). T Nation archive author page /author/john-rusin/ (20 pages). Two YouTube channels: current @Dr.JohnRusin (UCk6ug2nulsiXFE0slNCKMUw, mostly shorts, 2025-2026) and the older channel linked from his About page (UCKr7H-UyGCkn8P_dt3VkOUg, ~1,445 short tutorials, many without speech). Paid programs (FHT, PPSC, FPT, book) not used.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@Dr.JohnRusin",
+          "channel_id": "UCk6ug2nulsiXFE0slNCKMUw",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "yt-dlp channel metadata: channel 'Dr. John Rusin', uploader_id @Dr.JohnRusin; videos feature him speaking about his own book Pain-Free Performance and his PPSC courses"
+        },
+        {
+          "platform": "youtube",
+          "handle": "channel/UCKr7H-UyGCkn8P_dt3VkOUg",
+          "channel_id": "UCKr7H-UyGCkn8P_dt3VkOUg",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked as 'YouTube' from https://drjohnrusin.com/about-us/ ; its tutorial videos (e.g. RqAJy9vo4g4 'How to Customize the Deadlift to Fit Your Body') are embedded in his own bylined articles"
+        },
+        {
+          "platform": "web",
+          "handle": "drjohnrusin.com",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Own site; About page names him founder/CEO of PPSC"
+        },
+        {
+          "platform": "web",
+          "handle": "archive.t-nation.com/author/john-rusin",
+          "channel_id": "",
+          "ownership": "brand_affiliated",
+          "verified": true,
+          "evidence": "T Nation author archive; each article's meta author 'Dr John Rusin, T Nation'"
+        },
+        {
+          "platform": "instagram",
+          "handle": "@drjohnrusin",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked from drjohnrusin.com/about-us; public page shows only profile metadata without login (posts blocked, not used)"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "Dr. John Rusin pain-free performance",
+        "John Rusin trap bar deadlift",
+        "John Rusin hip"
+      ],
+      "web_seeds": [
+        "https://drjohnrusin.com/post-sitemap.xml",
+        "https://archive.t-nation.com/author/john-rusin/"
+      ],
+      "feeds": [],
+      "method_terms": [
+        "pain-free performance",
+        "pillar",
+        "pillar complex",
+        "pillar bracing",
+        "double breath technique",
+        "squat-hinge movement spectrum",
+        "6 foundational movement patterns",
+        "6x6 protocol",
+        "6-phase dynamic warm up",
+        "functional hypertrophy training",
+        "fht",
+        "ppsc",
+        "trap bar deadlift",
+        "rack pull",
+        "pull height",
+        "bodyweight hinge test",
+        "hinge back wall test",
+        "dowel test",
+        "hip quadrant test",
+        "hip scour",
+        "reverse band",
+        "reverse method",
+        "box squat",
+        "landmine goblet squat",
+        "bi-phasic stretching",
+        "primer",
+        "earn the right",
+        "force feeding",
+        "neutral-ish spine",
+        "do no harm",
+        "injury prevention pyramid",
+        "days of inactivity"
+      ],
+      "credentials_verified": [
+        {
+          "claim": "Physical therapist with a DPT",
+          "source": "https://drjohnrusin.com/should-you-go-to-physical-therapy-school/",
+          "how": "Self-statement in his own bylined article ('a few days into my first semester of DPT'); About page calls him a physical therapist. No public state licence record located (not verified with a licensing board)."
+        },
+        {
+          "claim": "Founder and CEO of the Pain-Free Performance Specialist Certification (PPSC)",
+          "source": "https://drjohnrusin.com/about-us/",
+          "how": "Own About page"
+        },
+        {
+          "claim": "Former college baseball player (University of Rhode Island), UCL tear, then assistant strength and conditioning coach at the University at Buffalo",
+          "source": "https://www.youtube.com/watch?v=nFOf54Y196U",
+          "how": "His own words in a clip on his channel (self-report)"
+        },
+        {
+          "claim": "Co-authored an NSCA Personal Training Quarterly article (Issue 5.4) on squat stance with Dr. Ryan DeBell",
+          "source": "https://drjohnrusin.com/the-science-of-finding-the-perfect-squat-stance/",
+          "how": "Republication note on his site; NSCA author page returned 403 (not checked directly)"
+        },
+        {
+          "claim": "CSCS",
+          "source": "",
+          "how": "Not verified: not found in his own bios checked; NSCA bio page blocked (403)"
+        }
+      ],
+      "added": "physio_circle"
     }
   ],
   "replacement_candidates": [
