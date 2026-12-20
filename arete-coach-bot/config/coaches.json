@@ -1241,6 +1241,166 @@
         }
       ],
       "added": "physio_circle"
+    },
+    {
+      "id": "meakins",
+      "name": "Adam Meakins",
+      "name_he": "אדם מיקינס",
+      "seat": "physio",
+      "aliases": [
+        "adam meakins",
+        "meakins",
+        "adam c p meakins",
+        "the sports physio",
+        "sports physio",
+        "אדם מיקינס",
+        "מיקינס",
+        "אדם מיקינז"
+      ],
+      "domain": "Physiotherapy (UK, HCPC-registered): upper-limb/shoulder specialist; pain and rehab, loading and strength training, critique of manual therapy, low back pain and deadlifting",
+      "notes": "Outspoken UK physio and S&C coach. Strong on exercise-based rehab, 'you can't go wrong getting strong', loaded spinal flexion, critique of manual therapy and symptom modification tests. Little direct public content on hip FAI/labral tears: hip points are mostly general principles and his reports of others' congress talks. Guest blog posts on his site are not his voice. Podcast transcripts are auto-captions on other channels, without speaker labels.",
+      "channels": [
+        {
+          "platform": "youtube",
+          "handle": "@TheSportsPhysio",
+          "channel_id": "UCo_Tftm72nR8zkxYmfXFgOA",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked from his own site adammeakins.com; channel name 'The Sports Physio' matches his brand"
+        },
+        {
+          "platform": "website",
+          "handle": "adammeakins.com",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "About page 'ABOUT ADAM' describes Adam Meakins; hosts his blog and courses"
+        },
+        {
+          "platform": "website",
+          "handle": "www.thesports.physio",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Blog archive 2012-2022 under his brand The Sports Physio; thesports.physio root redirects to adammeakins.com"
+        },
+        {
+          "platform": "instagram",
+          "handle": "@adammeakins",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked from adammeakins.com; profile name 'The Sports Physio'. Posts need login: not read"
+        },
+        {
+          "platform": "facebook",
+          "handle": "TheSportPhysio",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked from adammeakins.com. Posts need login: not read"
+        },
+        {
+          "platform": "x",
+          "handle": "@AdamMeakins",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked from adammeakins.com. Not read"
+        },
+        {
+          "platform": "podcast",
+          "handle": "NAF Physio Podcast",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "Linked from adammeakins.com (co-host). No public transcript found: not used"
+        }
+      ],
+      "rejected_identities": [
+        {
+          "platform": "instagram",
+          "handle": "@thesports.physio",
+          "reason": "Not his account: about 10 followers, 0 posts; his real account is @adammeakins"
+        },
+        {
+          "platform": "pubmed",
+          "handle": "Meakins A (CCFE / fusion physics papers, e.g. PMID 30184695, 31043003, 34243312, 26636857)",
+          "reason": "A different A. Meakins (plasma physics), not the physiotherapist"
+        }
+      ],
+      "youtube_queries": [
+        "Adam Meakins",
+        "Adam Meakins podcast",
+        "Adam Meakins deadlift",
+        "Adam Meakins manual therapy",
+        "Adam Meakins shoulder",
+        "The Sports Physio"
+      ],
+      "web_seeds": [
+        "https://www.thesports.physio/blogs/",
+        "https://www.thesports.physio/wp-json/wp/v2/posts?per_page=100",
+        "https://www.adammeakins.com/blog",
+        "https://www.adammeakins.com/about",
+        "https://pubmed.ncbi.nlm.nih.gov/?term=Meakins+A%5Bau%5D+physiotherapy"
+      ],
+      "feeds": [
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCo_Tftm72nR8zkxYmfXFgOA",
+        "https://www.thesports.physio/feed/"
+      ],
+      "method_terms": [
+        "you can't go wrong getting strong",
+        "rule of 10",
+        "rehab rules",
+        "avoid or confront",
+        "loading dysfunction",
+        "stiff-stiff",
+        "clinical magic tricks",
+        "symptom modification",
+        "manual therapy sucks",
+        "low-value care",
+        "safety comfort efficiency",
+        "neuromodulation",
+        "graded exposure",
+        "test and re-test",
+        "why so soon",
+        "move it don't mummify it",
+        "loaded spinal flexion",
+        "exercise-based practice"
+      ],
+      "credentials_verified": [
+        {
+          "claim": "HCPC-registered physiotherapist, Adam C P Meakins, PH64947, status Registered",
+          "source": "https://www.hcpc-uk.org/check-the-register/register-results/?query=Meakins&profession=PH",
+          "how": "Public HCPC register search (profession PH, query Meakins), no login, 20.12.2026"
+        },
+        {
+          "claim": "Specialist Physiotherapist, Sport Scientist and S&C Coach; BSc (hons) Physiotherapy and Sports Science; 25+ years",
+          "source": "https://www.adammeakins.com/about",
+          "how": "Read on his own site (self-description, not independently verified)"
+        },
+        {
+          "claim": "Extended Scope Specialist in the Upper Limb, NHS and private practice",
+          "source": "https://the-sports-physio.cademy.io/about",
+          "how": "His own course platform bio (self-description)"
+        },
+        {
+          "claim": "Affiliation West Herts Hospitals Trust, Watford; earlier Spire Bushey Hospital",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110311/",
+          "how": "Author affiliations in PubMed/PMC papers (PMID 38773515; PMID 29682312)"
+        },
+        {
+          "claim": "Peer-reviewed author (manual therapy, frozen shoulder, symptom modification reliability, clinician swearing)",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/?term=Meakins+A%5Bau%5D",
+          "how": "PubMed author search; physics papers by a different A. Meakins excluded"
+        },
+        {
+          "claim": "Former soldier; deadlifting about 30 years",
+          "source": "https://www.youtube.com/watch?v=zgHUHFu3wCA&t=504",
+          "how": "His own statement in a podcast (not independently verified)"
+        }
+      ],
+      "added": "physio_circle"
     }
   ],
   "replacement_candidates": [
