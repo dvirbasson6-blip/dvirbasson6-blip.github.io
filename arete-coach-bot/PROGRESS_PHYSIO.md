@@ -48,3 +48,15 @@
 - ספרייה: Greg Lehman, Recovery Strategies (PDF חינמי מהאתר שלו, באישור דביר), נכנס לשולחן הפיזיו (קידומת lehman_). library.py תומך עכשיו בספר מקישור ציבורי (pdf_url) ולא רק מ-Drive.
 - עדיין חסר: horschig Nj6c9ELsquY, VDd5-bSuRyk, bkoYMJhufOs; starrett j2GhdZ2BPfA; rusin 4 סרטונים (כולם 429).
 - שולחן הראיות הקליניות (physio_evidence, 21.12.2026, באישור דביר "כמה שיותר מידע, העיקר אמין"): 42 מאמרים חינמיים חוקית (PMC): ירך 22 (FAI/לברום 15, ליגמנטום טרס 2, מפשעה בספורטאים 5), כתף 20. 55 נקודות. מה שלא הושג (Warwick, ציריך, Scapular Summit, Vandvik BMJ ועוד): data/physio/evidence/*/not_obtained.md.
+
+## 22.12.2026: שדרוג אוטונומי (דביר: "תבנה את כל זה לבד", תנאים: עד 10% מה-usage השבועי, בלי כסף, כרום כשלא מצליחים להשיג מידע)
+- מגבלת תקציב שקבעתי: לעצור כשה-weekly מגיע ל-18% (התחלה 8%). extraUsage כבוי, אז אין כסף. סינתזת LLM בבוט (API) לא תורץ: עולה כסף.
+- [x] מילון: 42 מונחים (כאב, כתף, ניתוח, ראיות). חיפוש בעברית מוצא את להמן ואת שולחן הראיות.
+- [x] tools/eval_physio.py: 14 שאלות, 14/14, בלי עלות.
+- [x] כרום: 11 מאמרי BJSM חינמיים (Warwick, ציריך x4, Kemp physio-led, Scapular Summit, Hickey, Lähdeoja, Mosler 2015 impairments, Heerey 2018 prevalence, groin prevention) ב-data/physio/evidence/chrome/ (bjsm_<PMID>.txt + ev_griffin2016_warwick.txt). דביר לא מחובר ל-BJSM, אז כל מה שהוצג הוא גישה חופשית.
+  - לא נשמר: BMJ Vandvik (paywall), JOSPT x2 ("FULL ACCESS" לא ברור אם בגלל מנוי), BJSM 25841163, 26130700 (רק תקציר).
+  - טריק: כרום חוסם הורדות מרובות; לאחד הכול לקובץ אחד ב-JS ולפצל מקומית.
+- [x] 11 המאמרים נכנסו לפרופיל physio_evidence (66 נקודות), יובאו, not_obtained עודכן. lint 0, unittest OK, eval 14/14.
+- [ ] אחר כך: לעדכן את data/physio/labrum_answer.md עם החומר החדש (מקומי בלבד, רפואי אישי).
+- [ ] אחר כך: 8 סרטוני יוטיוב חסומים דרך פאנל התמליל בכרום (horschig Nj6c9ELsquY VDd5-bSuRyk bkoYMJhufOs; starrett j2GhdZ2BPfA; rusin 7Wd84ENY7Ho V7iXfwMCX24 bkok5ZazCFc nrHTiI53DTg).
+- [ ] אחר כך: לבדוק מועמד/ת חדש/ה לירך (Joanne Kemp) לפי כמות תוכן פתוח.
