@@ -60,3 +60,4 @@
 - [x] labrum_answer.md עודכן בסעיף "מה אומר המחקר" (7 קישורי BJSM, כולם נבדקו מול הפרופיל) ונשלח לדביר.
 - [x] 8 סרטוני יוטיוב בכרום: אין בהם תוכן שמיש. Nj6c9ELsquY ו-bkoYMJhufOs: רק תמליל אוטומטי משובש (סרטון מוזיקה בלי דיבור). VDd5-bSuRyk: אין תמליל. j2GhdZ2BPfA, 7Wd84ENY7Ho, V7iXfwMCX24, bkok5ZazCFc, nrHTiI53DTg: הדגמות קצרות, 2–5 שורות. סגור, לא לנסות שוב.
 - [x] חברה שביעית: Joanne Kemp (פרופסור ב-La Trobe, עורכת ב-BJSM, נבדק בעמוד האוניברסיטה וב-ORCID). 37 נקודות משתי הרצאות Aspetar שבהן היא הדוברת היחידה (2024, 2015). עוד 4 תמלילים הורדו ל-data/physio/kemp/ts ולא נקראו: 3GSssdbIH_8, SXI4o5Z-FgU, lu_2RfI53Ss, 9oA45adUHHc. רישום AHPRA לא נבדק.
+  - עדכון: +26 נקודות מ-JOSPT Asks (2020) ומ-PT Pro Talk (2025), רק התשובות שלה. סך הכול 63 נקודות. lint 0, eval 16/16.
