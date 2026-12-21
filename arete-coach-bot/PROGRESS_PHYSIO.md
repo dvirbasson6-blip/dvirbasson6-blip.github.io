@@ -57,6 +57,6 @@
   - לא נשמר: BMJ Vandvik (paywall), JOSPT x2 ("FULL ACCESS" לא ברור אם בגלל מנוי), BJSM 25841163, 26130700 (רק תקציר).
   - טריק: כרום חוסם הורדות מרובות; לאחד הכול לקובץ אחד ב-JS ולפצל מקומית.
 - [x] 11 המאמרים נכנסו לפרופיל physio_evidence (66 נקודות), יובאו, not_obtained עודכן. lint 0, unittest OK, eval 14/14.
-- [ ] אחר כך: לעדכן את data/physio/labrum_answer.md עם החומר החדש (מקומי בלבד, רפואי אישי).
-- [ ] אחר כך: 8 סרטוני יוטיוב חסומים דרך פאנל התמליל בכרום (horschig Nj6c9ELsquY VDd5-bSuRyk bkoYMJhufOs; starrett j2GhdZ2BPfA; rusin 7Wd84ENY7Ho V7iXfwMCX24 bkok5ZazCFc nrHTiI53DTg).
-- [ ] אחר כך: לבדוק מועמד/ת חדש/ה לירך (Joanne Kemp) לפי כמות תוכן פתוח.
+- [x] labrum_answer.md עודכן בסעיף "מה אומר המחקר" (7 קישורי BJSM, כולם נבדקו מול הפרופיל) ונשלח לדביר.
+- [x] 8 סרטוני יוטיוב בכרום: אין בהם תוכן שמיש. Nj6c9ELsquY ו-bkoYMJhufOs: רק תמליל אוטומטי משובש (סרטון מוזיקה בלי דיבור). VDd5-bSuRyk: אין תמליל. j2GhdZ2BPfA, 7Wd84ENY7Ho, V7iXfwMCX24, bkok5ZazCFc, nrHTiI53DTg: הדגמות קצרות, 2–5 שורות. סגור, לא לנסות שוב.
+- [x] חברה שביעית: Joanne Kemp (פרופסור ב-La Trobe, עורכת ב-BJSM, נבדק בעמוד האוניברסיטה וב-ORCID). 37 נקודות משתי הרצאות Aspetar שבהן היא הדוברת היחידה (2024, 2015). עוד 4 תמלילים הורדו ל-data/physio/kemp/ts ולא נקראו: 3GSssdbIH_8, SXI4o5Z-FgU, lu_2RfI53Ss, 9oA45adUHHc. רישום AHPRA לא נבדק.

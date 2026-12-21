@@ -1819,6 +1819,48 @@
         "shoulder",
         "scapular"
       ]
+    },
+    {
+      "id": "kemp",
+      "name": "Joanne Kemp",
+      "name_he": "ג'ואן קמפ",
+      "seat": "physio",
+      "aliases": [
+        "joanne kemp",
+        "jo kemp",
+        "kemp",
+        "ג'ואן קמפ",
+        "קמפ",
+        "ג'ו קמפ"
+      ],
+      "domain": "Sport & exercise physiotherapy research (La Trobe, Australia): hip-related pain in young and middle-aged adults, FAI syndrome, labral/chondral pathology, early hip OA, physiotherapist-led rehab",
+      "notes": "Professor at La Trobe SEMRC, BJSM editor (verified on scholars.latrobe.edu.au/jkemp and ORCID 0000-0002-9234-1923, 22.12.2026). Researcher, not a content creator: open content is conference talks and podcast guest spots on other channels. Profile built from two solo Aspetar lectures (2024, 2015). Her papers sit in the physio_evidence desk.",
+      "channels": [
+        {
+          "platform": "website",
+          "handle": "scholars.latrobe.edu.au/jkemp",
+          "channel_id": "",
+          "ownership": "own",
+          "verified": true,
+          "evidence": "University expert profile page"
+        }
+      ],
+      "rejected_identities": [],
+      "youtube_queries": [
+        "Joanne Kemp hip pain"
+      ],
+      "web_seeds": [],
+      "feeds": [],
+      "method_terms": [
+        "FAI",
+        "FAI syndrome",
+        "labral",
+        "hip-related pain",
+        "hip osteoarthritis",
+        "PhysioFIRST",
+        "Zurich",
+        "kinesiophobia"
+      ]
     }
   ],
   "replacement_candidates": [
