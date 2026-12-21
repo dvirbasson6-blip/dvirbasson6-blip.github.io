@@ -660,6 +660,173 @@
     "להתאמן מסביב": [
       "train around",
       "training around"
+    ],
+    "התלקחות": [
+      "flare up",
+      "flare-up",
+      "flareup"
+    ],
+    "התלקחויות": [
+      "flare up",
+      "flare-ups"
+    ],
+    "פחד מתנועה": [
+      "fear of movement",
+      "kinesiophobia",
+      "fear avoidance"
+    ],
+    "קינזיופוביה": [
+      "kinesiophobia"
+    ],
+    "כאב כרוני": [
+      "chronic pain",
+      "persistent pain"
+    ],
+    "כאב מתמשך": [
+      "persistent pain",
+      "chronic pain"
+    ],
+    "רגישות": [
+      "sensitivity",
+      "sensitization"
+    ],
+    "קטסטרופיזציה": [
+      "catastrophizing"
+    ],
+    "קרע חלקי": [
+      "partial tear",
+      "partial thickness"
+    ],
+    "קרע מלא": [
+      "full thickness tear",
+      "complete tear"
+    ],
+    "שרוול מסובב": [
+      "rotator cuff"
+    ],
+    "רוטטור קאף": [
+      "rotator cuff"
+    ],
+    "סופרספינטוס": [
+      "supraspinatus"
+    ],
+    "תת אקרומיאלי": [
+      "subacromial"
+    ],
+    "אימפינג'מנט בכתף": [
+      "subacromial impingement",
+      "subacromial pain"
+    ],
+    "שכמה": [
+      "scapula",
+      "scapular"
+    ],
+    "דיסקינזיס": [
+      "dyskinesis",
+      "scapular dyskinesis"
+    ],
+    "פריקה": [
+      "dislocation",
+      "instability"
+    ],
+    "פריקת כתף": [
+      "shoulder dislocation",
+      "shoulder instability"
+    ],
+    "חוסר יציבות": [
+      "instability"
+    ],
+    "ארתרוסקופיה": [
+      "arthroscopy",
+      "arthroscopic"
+    ],
+    "שמרני": [
+      "conservative",
+      "non-operative",
+      "nonoperative"
+    ],
+    "טיפול שמרני": [
+      "conservative treatment",
+      "non-operative",
+      "physiotherapy"
+    ],
+    "החלפת ירך": [
+      "total hip arthroplasty",
+      "hip replacement",
+      "THA"
+    ],
+    "שחיקה": [
+      "osteoarthritis",
+      "arthritis",
+      "degeneration"
+    ],
+    "שחיקת סחוס": [
+      "cartilage",
+      "osteoarthritis",
+      "chondral"
+    ],
+    "ליגמנטום טרס": [
+      "ligamentum teres"
+    ],
+    "כאב מפשעה": [
+      "groin pain",
+      "adductor-related"
+    ],
+    "חזרה לספורט": [
+      "return to sport",
+      "return to play"
+    ],
+    "חזרה לאימון": [
+      "return to training",
+      "return to sport"
+    ],
+    "ראיות": [
+      "evidence",
+      "systematic review",
+      "meta-analysis"
+    ],
+    "מחקר": [
+      "study",
+      "trial",
+      "review"
+    ],
+    "קו מנחה": [
+      "guideline",
+      "clinical practice guideline"
+    ],
+    "הסכמה": [
+      "consensus"
+    ],
+    "זריקה": [
+      "injection",
+      "corticosteroid"
+    ],
+    "סטרואידים": [
+      "corticosteroid",
+      "steroid"
+    ],
+    "נפיחות": [
+      "swelling",
+      "effusion"
+    ],
+    "מינון": [
+      "dose",
+      "dosage",
+      "volume"
+    ],
+    "עומס יתר": [
+      "overload",
+      "load management"
+    ],
+    "אבחנה": [
+      "diagnosis"
+    ],
+    "הדמיה": [
+      "imaging",
+      "MRI"
+    ],
+    "אם אר איי": [
+      "MRI"
     ]
   }
 }
