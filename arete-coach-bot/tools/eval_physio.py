@@ -22,6 +22,8 @@ CASES = [
     ("Mulligan מוביליזציה לפני אימון", "physio", 2, ["youtube.com"]),
     ("ברייסינג וחגורה בסקוואט", "physio", 3, ["youtube.com"]),
     ("hip airplane", "physio", 1, ["youtube.com"]),
+    ("כאב מותר כשמתאמנים עם כאב בירך, ואיך מעלים עומס", "physio", 2, ["SXI4o5Z-FgU"]),
+    ("חזרה לספורט אחרי ארתרוסקופיה בירך", "physio", 2, ["jJ4M-W2-rEE", "SXI4o5Z-FgU"]),
     ("כמה סטים בשבוע לשריר", "coaches", 3, ["youtube.com", "http"]),
     ("כאב בירך בסקוואט עמוק", "all", 4, ["youtube.com"]),
 ]
